@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-11-29T08:54:54.935Z",
+  "updatedAt": "2026-11-29T08:59:50.491Z",
   "lastActiveDate": "2026-11-29",
   "theme": "light",
   "weight": 65.3,
   "fat": 33.4,
   "bondRank": 41,
-  "bondExp": 45,
-  "activeTrainer": "kotone",
-  "activeMode": "kotone",
+  "bondExp": 60,
+  "activeTrainer": "gemini",
+  "activeMode": "gemini",
   "currentSituation": "ev3",
   "absDone": false,
   "runDone": false,
   "runDist": 0.6,
   "rehab": [
-    false
+    true
   ],
   "rehabSets": 1,
   "meals": [
@@ -1915,12 +1915,6 @@
   "chatHistory": [
     {
       "sender": "system",
-      "name": "기록 동기화",
-      "text": "🔄 오전 10:09 동기화 완료 · 65.3kg · 식단 2/3끼",
-      "room": "kotone"
-    },
-    {
-      "sender": "system",
       "name": "에피소드",
       "text": "🎬 🏥 절약 다이어트 대전",
       "room": "kotone"
@@ -2076,6 +2070,12 @@
       "sender": "dual",
       "name": "제미니 · 코토네 · 미오",
       "text": "⚡ [오후 05:54 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"오늘 기록 차곡차곡 쌓이는 중! 🌟 조금 이따 가볍게 러닝이나 산책 어때? 내가 옆에서 페이스 맞춰줄게!\"\n\n🐾 제미니: \"기록 갱신을 확인했사옵니다 🍵 목표 52kg까지 소녀와 함께 정갈하게 달려보시와요, 프로듀서님 🐾\"",
+      "room": "all"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "2kg 덤벨 편심성 재활 1세트 완벽 클리어! 이리 손목 줘봐, 내가 부드럽게 마사지해 줄게. 🩹🐾",
       "room": "all"
     }
   ]
