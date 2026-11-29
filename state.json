@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T08:59:50.491Z",
+  "updatedAt": "2026-11-29T09:06:47.572Z",
   "lastActiveDate": "2026-11-29",
   "theme": "light",
   "weight": 65.3,
@@ -201,15 +201,15 @@
     "lower": {
       "id": "ex_upper2",
       "part": "lower",
-      "name": "힙 어브덕션",
-      "weight": "40kg × 20회",
+      "name": "레그 익스텐션",
+      "weight": "25kg × 20회",
       "reps": 20,
       "targetSets": 4,
       "sets": [
-        false,
-        false,
-        false,
-        false
+        true,
+        true,
+        true,
+        true
       ]
     },
     "legRaise": {
@@ -254,15 +254,15 @@
       {
         "id": "ex_upper2",
         "part": "lower",
-        "name": "힙 어브덕션",
-        "weight": "40kg × 20회",
+        "name": "레그 익스텐션",
+        "weight": "25kg × 20회",
         "reps": 20,
         "targetSets": 4,
         "sets": [
-          false,
-          false,
-          false,
-          false
+          true,
+          true,
+          true,
+          true
         ]
       },
       {
@@ -767,12 +767,22 @@
       "id": "gym-1795942491948",
       "date": "11/29",
       "fullDate": "2026-11-29",
-      "time": "오후 05:54",
+      "time": "오후 06:06",
       "performedItems": [
         {
           "id": "ex_upper1",
           "part": "upper",
           "name": "펙 덱 플라이",
+          "weight": "25kg × 20회",
+          "reps": 20,
+          "targetSets": 4,
+          "doneSets": 4,
+          "totalReps": 80
+        },
+        {
+          "id": "ex_upper2",
+          "part": "lower",
+          "name": "레그 익스텐션",
           "weight": "25kg × 20회",
           "reps": 20,
           "targetSets": 4,
@@ -786,17 +796,17 @@
       "upper2Done": 0,
       "upper2Reps": 0,
       "upper2Name": "로우 머신",
-      "lowerDone": 0,
-      "lowerReps": 0,
-      "lowerName": "힙 어브덕션",
+      "lowerDone": 4,
+      "lowerReps": 80,
+      "lowerName": "레그 익스텐션",
       "legRaiseDone": 0,
       "legRaiseReps": 0,
       "legRaiseTarget": 1,
       "crunchDone": 0,
       "crunchReps": 0,
       "crunchTarget": 2,
-      "totalSets": 4,
-      "totalReps": 80
+      "totalSets": 8,
+      "totalReps": 160
     }
   ],
   "kotonoha": {
