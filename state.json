@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T09:31:06.331Z",
+  "updatedAt": "2026-11-29T09:31:33.130Z",
   "lastActiveDate": "2026-11-29",
   "theme": "light",
   "weight": 65.3,
   "fat": 33.4,
   "bondRank": 43,
-  "bondExp": 40,
+  "bondExp": 65,
   "activeTrainer": "gemini",
   "activeMode": "gemini",
   "currentSituation": "ev3",
@@ -163,7 +163,7 @@
       "pcLastSeen": null,
       "pcHeartbeats": 0,
       "phoneFirstSeen": "00:39",
-      "phoneLastSeen": "18:30",
+      "phoneLastSeen": "23:11",
       "lateNightPc": false,
       "lateNightPhone": true,
       "lateNightLast": "00:39"
@@ -962,7 +962,8 @@
     "g11": true,
     "g21": true,
     "k3": true,
-    "k4": true
+    "k4": true,
+    "g2": true
   },
   "questClaims": {
     "d_2026-11-20_meal": true,
@@ -1957,25 +1958,6 @@
   },
   "chatHistory": [
     {
-      "sender": "kotone",
-      "name": "코토네",
-      "text": "식비는 식비대로 챙기고 근육은 근육대로 키우는 이게 바로 불가능미션이에요! 코토네와 함께 해쳐요! 💖",
-      "room": "kotone"
-    },
-    {
-      "sender": "user",
-      "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
-    },
-    {
-      "sender": "mio",
-      "name": "미오",
-      "text": "수분 보충 나이스!! 오늘 벌써 물 3잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
-    },
-    {
-      "sender": "user",
-      "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
-    },
-    {
       "sender": "mio",
       "name": "미오",
       "text": "수분 보충 나이스!! 오늘 벌써 물 4잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
@@ -2119,6 +2101,30 @@
       "sender": "gemini",
       "name": "제미니",
       "text": "소녀가 직접 손목 풀어드릴게요. 힘 빼고 맡겨요. ...자, 이렇게 천천히.",
+      "room": "gemini"
+    },
+    {
+      "sender": "user",
+      "name": "프로듀서",
+      "text": "끝까지 버텨볼게! 💪",
+      "room": "gemini"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "훗, 의지는 가상해요. 하지만 자세가 흔들리면 소용없어요.",
+      "room": "gemini"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "좋아요. 소녀가 목소리 카운트해드릴게요. 하나, 둘... 힘 빼지 말고!",
+      "room": "gemini"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "아프지 않고 꾸준히 하는 것, 그게 소녀가 가르치는 재활의 핵심이라지요 🐾",
       "room": "gemini"
     }
   ]
