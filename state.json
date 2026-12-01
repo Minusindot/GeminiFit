@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T12:02:29.046Z",
-  "lastActiveDate": "2026-12-01",
+  "updatedAt": "2026-12-01T15:06:32.540Z",
+  "lastActiveDate": "2026-12-02",
   "theme": "light",
   "weight": 65.3,
   "fat": 33.4,
@@ -8,12 +8,12 @@
   "bondExp": 35,
   "activeTrainer": "mio",
   "activeMode": "mio",
-  "currentSituation": "ev1",
+  "currentSituation": "ev5",
   "absDone": false,
-  "runDone": true,
+  "runDone": false,
   "runDist": 6.12,
   "rehab": [
-    true
+    false
   ],
   "rehabSets": 1,
   "meals": [
@@ -23,23 +23,15 @@
   ],
   "mealLogs": [],
   "teaLog": {
-    "water": 3,
-    "matcha": 1,
-    "espresso": 1,
+    "water": 0,
+    "matcha": 0,
+    "espresso": 0,
     "tea": 0
   },
   "teaTimes": {
-    "water": [
-      "21:02",
-      "21:02",
-      "21:02"
-    ],
-    "matcha": [
-      "21:02"
-    ],
-    "espresso": [
-      "21:02"
-    ],
+    "water": [],
+    "matcha": [],
+    "espresso": [],
     "tea": []
   },
   "conditionTags": [],
@@ -177,10 +169,20 @@
       "pcLastSeen": null,
       "pcHeartbeats": 0,
       "phoneFirstSeen": "10:54",
-      "phoneLastSeen": "21:01",
+      "phoneLastSeen": "21:11",
       "lateNightPc": false,
       "lateNightPhone": false,
       "lateNightLast": null
+    },
+    "2026-12-02": {
+      "pcFirstSeen": null,
+      "pcLastSeen": null,
+      "pcHeartbeats": 0,
+      "phoneFirstSeen": "00:06",
+      "phoneLastSeen": "00:06",
+      "lateNightPc": false,
+      "lateNightPhone": true,
+      "lateNightLast": "00:06"
     }
   },
   "gymRoutine": {
@@ -192,10 +194,10 @@
       "reps": 20,
       "targetSets": 4,
       "sets": [
-        true,
-        true,
-        true,
-        true
+        false,
+        false,
+        false,
+        false
       ]
     },
     "upper2": {
@@ -220,10 +222,10 @@
       "reps": 20,
       "targetSets": 4,
       "sets": [
-        true,
-        true,
-        true,
-        true
+        false,
+        false,
+        false,
+        false
       ]
     },
     "legRaise": {
@@ -234,7 +236,7 @@
       "reps": 50,
       "targetSets": 1,
       "sets": [
-        true
+        false
       ]
     },
     "crunch": {
@@ -245,11 +247,11 @@
       "reps": 50,
       "targetSets": 2,
       "sets": [
-        true,
-        true
+        false,
+        false
       ]
     },
-    "allDone": true,
+    "allDone": false,
     "items": [
       {
         "id": "ex_upper1",
@@ -259,10 +261,10 @@
         "reps": 20,
         "targetSets": 4,
         "sets": [
-          true,
-          true,
-          true,
-          true
+          false,
+          false,
+          false,
+          false
         ]
       },
       {
@@ -273,10 +275,10 @@
         "reps": 20,
         "targetSets": 4,
         "sets": [
-          true,
-          true,
-          true,
-          true
+          false,
+          false,
+          false,
+          false
         ]
       },
       {
@@ -287,7 +289,7 @@
         "reps": 50,
         "targetSets": 1,
         "sets": [
-          true
+          false
         ]
       },
       {
@@ -298,8 +300,8 @@
         "reps": 50,
         "targetSets": 2,
         "sets": [
-          true,
-          true
+          false,
+          false
         ]
       }
     ]
@@ -931,7 +933,7 @@
       "day15"
     ],
     "customAiLessons": [],
-    "activeLessonIdx": 14,
+    "activeLessonIdx": 15,
     "showPron": true,
     "quizStats": {
       "total": 97,
