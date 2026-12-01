@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:06:32.540Z",
+  "updatedAt": "2026-12-01T15:07:00.629Z",
   "lastActiveDate": "2026-12-02",
   "theme": "light",
   "weight": 65.3,
@@ -911,8 +911,8 @@
     }
   ],
   "kotonoha": {
-    "coins": 3275,
-    "kotodama": 1637,
+    "coins": 3285,
+    "kotodama": 1642,
     "streak": 8,
     "lastStudyDate": "2026-11-27",
     "completedLessons": [
@@ -963,13 +963,13 @@
           "total": 3
         },
         "checkpoint": {
-          "ok": 4,
-          "total": 4
+          "ok": 5,
+          "total": 5
         }
       },
       "slowListens": 0,
       "pronHiddenSolves": 0,
-      "totalTrackedSolves": 16,
+      "totalTrackedSolves": 17,
       "masteredPhrases": [
         "知らんけど",
         "熱いうちに食べはる？",
