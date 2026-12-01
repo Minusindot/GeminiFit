@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T09:55:20.137Z",
+  "updatedAt": "2026-12-01T09:55:48.158Z",
   "lastActiveDate": "2026-12-01",
   "theme": "light",
   "weight": 65.3,
   "fat": 33.4,
-  "bondRank": 44,
-  "bondExp": 20,
-  "activeTrainer": "kotone",
-  "activeMode": "kotone",
-  "currentSituation": "ev3",
+  "bondRank": 45,
+  "bondExp": 40,
+  "activeTrainer": "mio",
+  "activeMode": "mio",
+  "currentSituation": "ev1",
   "absDone": false,
-  "runDone": false,
-  "runDist": 0.6,
+  "runDone": true,
+  "runDist": 6.6,
   "rehab": [
     false
   ],
@@ -1043,7 +1043,8 @@
     "w_2026-12-02_gym": true,
     "d_2026-11-29_work": true,
     "w_2026-12-02_run": true,
-    "d_2026-11-29_pro": true
+    "d_2026-11-29_pro": true,
+    "d_2026-12-01_work": true
   },
   "latestInbody": null,
   "inbodyHistory": [
@@ -1094,17 +1095,39 @@
     }
   ],
   "latestRun": {
-    "id": "cardio-2026-11-29",
-    "date": "2026-11-29",
-    "distance": 0.6,
-    "duration": "10:00",
-    "pace": "스텝밀",
-    "calories": 95,
+    "id": "cardio-2026-12-01",
+    "date": "2026-12-01",
+    "distance": 6.6,
+    "duration": "1:00:00",
+    "pace": "09'00\"",
+    "calories": 480,
     "heartRate": 132,
-    "steps": 650,
-    "source": "천국의 계단"
+    "steps": 8100,
+    "source": "야외 러닝"
   },
   "runningLogs": [
+    {
+      "id": "cardio-2026-12-01",
+      "date": "2026-12-01",
+      "distance": 6.6,
+      "duration": "1:00:00",
+      "pace": "09'00\"",
+      "calories": 480,
+      "heartRate": 132,
+      "steps": 8100,
+      "source": "야외 러닝"
+    },
+    {
+      "id": "run-1796118938992",
+      "date": "2026-12-01",
+      "distance": 6.12,
+      "duration": "55:36",
+      "pace": "09'04\"",
+      "calories": 428,
+      "heartRate": 118,
+      "steps": 7246,
+      "source": "삼성헬스"
+    },
     {
       "id": "cardio-2026-11-29",
       "date": "2026-11-29",
@@ -2013,24 +2036,6 @@
   },
   "chatHistory": [
     {
-      "sender": "system",
-      "name": "에피소드",
-      "text": "🎬 🍱 한 끼 기록 챌린지",
-      "room": "kotone"
-    },
-    {
-      "sender": "kotone",
-      "name": "코토네",
-      "text": "프로듀서님! 이번 주 식단 기록이 0회라니… 코토네 충격받았어요 😭",
-      "room": "kotone"
-    },
-    {
-      "sender": "kotone",
-      "name": "코토네",
-      "text": "세 끼 다 완벽하게 기록할 필요 없어요! 딱 한 끼만 사진 찍어 주면 코토네가 칼로리랑 단백질 계산해드릴게요!",
-      "room": "kotone"
-    },
-    {
       "sender": "kotone",
       "name": "코토네",
       "text": "기록만 해도 절반은 성공이에요. 나머지 절반은 코토네가 응원 댄스로 채워드릴게요! 💛",
@@ -2178,6 +2183,24 @@
       "sender": "dual",
       "name": "제미니 · 코토네 · 미오",
       "text": "⚡ [오후 11:11 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"0.6km 러닝 완주 확인! 🌟 땀 흠뻑 흘리고 진짜 멋있다 프로듀서! 수분 보충 꼭 챙겨줘!\"\n\n🐾 제미니: \"헬스장 풀코스 완주라니 참으로 훌륭하옵니다! 🌸 근성 하나는 정말 멋지시와요, 프로듀서님 🐾\"",
+      "room": "all"
+    },
+    {
+      "sender": "mio",
+      "name": "미오",
+      "text": "와아아아 대박!! 6.12km 완주 나이스!! 55:36 동안 428kcal나 불태웠잖아! 손목 힘 빼고 달린 폼 진짜 최고였어 프로듀서!! 🌟🏃‍♀️",
+      "room": "all"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "어머나, 6.12km 완주라니 참으로 훌륭하옵니다! 🌸 이 정도 유산소라면 공복 체지방 연소 효과가 으뜸이라지요. 다리와 팔꿈치 스트레칭도 꼭 챙기시와요, 프로듀서님 🐾",
+      "room": "all"
+    },
+    {
+      "sender": "kotone",
+      "name": "코토네",
+      "text": "헉! 428kcal 소모에 7,246걸음이라니 코토네 알바 시급보다... 아니, 지방이 어마어마하게 탔어요! 시원한 물이랑 수건 여기 대령했습니다~! 💛",
       "room": "all"
     }
   ]
