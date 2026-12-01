@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T14:11:52.634Z",
-  "lastActiveDate": "2026-11-29",
+  "updatedAt": "2026-12-01T09:55:20.137Z",
+  "lastActiveDate": "2026-12-01",
   "theme": "light",
   "weight": 65.3,
   "fat": 33.4,
@@ -10,10 +10,10 @@
   "activeMode": "kotone",
   "currentSituation": "ev3",
   "absDone": false,
-  "runDone": true,
+  "runDone": false,
   "runDist": 0.6,
   "rehab": [
-    true
+    false
   ],
   "rehabSets": 1,
   "meals": [
@@ -25,19 +25,14 @@
   "teaLog": {
     "water": 0,
     "matcha": 0,
-    "espresso": 2,
-    "tea": 1
+    "espresso": 0,
+    "tea": 0
   },
   "teaTimes": {
     "water": [],
     "matcha": [],
-    "espresso": [
-      "17:54",
-      "23:11"
-    ],
-    "tea": [
-      "23:11"
-    ]
+    "espresso": [],
+    "tea": []
   },
   "conditionTags": [],
   "conditionNote": "",
@@ -168,6 +163,16 @@
       "lateNightPc": false,
       "lateNightPhone": true,
       "lateNightLast": "00:39"
+    },
+    "2026-12-01": {
+      "pcFirstSeen": null,
+      "pcLastSeen": null,
+      "pcHeartbeats": 0,
+      "phoneFirstSeen": "10:54",
+      "phoneLastSeen": "18:54",
+      "lateNightPc": false,
+      "lateNightPhone": false,
+      "lateNightLast": null
     }
   },
   "gymRoutine": {
@@ -202,8 +207,8 @@
     "lower": {
       "id": "ex_upper2",
       "part": "lower",
-      "name": "레그 익스텐션",
-      "weight": "25kg × 20회",
+      "name": "힙 어브덕션",
+      "weight": "40kg × 20회",
       "reps": 20,
       "targetSets": 4,
       "sets": [
@@ -221,7 +226,7 @@
       "reps": 50,
       "targetSets": 1,
       "sets": [
-        true
+        false
       ]
     },
     "crunch": {
@@ -232,11 +237,11 @@
       "reps": 50,
       "targetSets": 2,
       "sets": [
-        true,
-        true
+        false,
+        false
       ]
     },
-    "allDone": true,
+    "allDone": false,
     "items": [
       {
         "id": "ex_upper1",
@@ -255,8 +260,8 @@
       {
         "id": "ex_upper2",
         "part": "lower",
-        "name": "레그 익스텐션",
-        "weight": "25kg × 20회",
+        "name": "힙 어브덕션",
+        "weight": "40kg × 20회",
         "reps": 20,
         "targetSets": 4,
         "sets": [
@@ -274,7 +279,7 @@
         "reps": 50,
         "targetSets": 1,
         "sets": [
-          true
+          false
         ]
       },
       {
@@ -285,8 +290,8 @@
         "reps": 50,
         "targetSets": 2,
         "sets": [
-          true,
-          true
+          false,
+          false
         ]
       }
     ]
@@ -828,6 +833,51 @@
       "crunchTarget": 2,
       "totalSets": 11,
       "totalReps": 310
+    },
+    {
+      "id": "gym-1796118912802",
+      "date": "12/1",
+      "fullDate": "2026-12-01",
+      "time": "오후 06:55",
+      "performedItems": [
+        {
+          "id": "ex_upper1",
+          "part": "upper",
+          "name": "펙 덱 플라이",
+          "weight": "25kg × 20회",
+          "reps": 20,
+          "targetSets": 4,
+          "doneSets": 4,
+          "totalReps": 80
+        },
+        {
+          "id": "ex_upper2",
+          "part": "lower",
+          "name": "힙 어브덕션",
+          "weight": "40kg × 20회",
+          "reps": 20,
+          "targetSets": 4,
+          "doneSets": 4,
+          "totalReps": 80
+        }
+      ],
+      "upper1Done": 4,
+      "upper1Reps": 80,
+      "upper1Name": "펙 덱 플라이",
+      "upper2Done": 0,
+      "upper2Reps": 0,
+      "upper2Name": "로우 머신",
+      "lowerDone": 4,
+      "lowerReps": 80,
+      "lowerName": "힙 어브덕션",
+      "legRaiseDone": 0,
+      "legRaiseReps": 0,
+      "legRaiseTarget": 1,
+      "crunchDone": 0,
+      "crunchReps": 0,
+      "crunchTarget": 2,
+      "totalSets": 8,
+      "totalReps": 160
     }
   ],
   "kotonoha": {
