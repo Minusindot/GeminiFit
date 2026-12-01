@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T15:08:03.824Z",
+  "updatedAt": "2026-12-01T15:08:23.989Z",
   "lastActiveDate": "2026-12-02",
   "theme": "light",
   "weight": 65.3,
   "fat": 33.4,
-  "bondRank": 47,
-  "bondExp": 65,
+  "bondRank": 48,
+  "bondExp": 10,
   "activeTrainer": "mio",
   "activeMode": "mio",
   "currentSituation": "ev5",
@@ -911,10 +911,10 @@
     }
   ],
   "kotonoha": {
-    "coins": 3335,
-    "kotodama": 1675,
-    "streak": 8,
-    "lastStudyDate": "2026-11-27",
+    "coins": 3415,
+    "kotodama": 1718,
+    "streak": 9,
+    "lastStudyDate": "2026-12-02",
     "completedLessons": [
       "day1",
       "day2",
@@ -930,14 +930,15 @@
       "day12",
       "day13",
       "day14",
-      "day15"
+      "day15",
+      "day16"
     ],
     "customAiLessons": [],
     "activeLessonIdx": 15,
     "showPron": true,
     "quizStats": {
-      "total": 100,
-      "correct": 98,
+      "total": 101,
+      "correct": 99,
       "wrongWords": [
         "傘",
         "ええ"
@@ -959,8 +960,8 @@
           "total": 4
         },
         "choice": {
-          "ok": 3,
-          "total": 3
+          "ok": 4,
+          "total": 4
         },
         "checkpoint": {
           "ok": 5,
@@ -969,7 +970,7 @@
       },
       "slowListens": 0,
       "pronHiddenSolves": 0,
-      "totalTrackedSolves": 20,
+      "totalTrackedSolves": 21,
       "masteredPhrases": [
         "知らんけど",
         "熱いうちに食べはる？",
@@ -984,10 +985,23 @@
         "チャージ",
         "ほぐす",
         "肩がカチカチどす",
-        "体をほぐしましょう"
+        "体をほぐしましょう",
+        "〜まひょ"
       ],
       "weakPhrases": {},
       "episodeLogs": [
+        {
+          "id": "day16",
+          "epCode": "2-4",
+          "titleKo": "뭉친 어깨를 부드럽게 풀어드릴게요",
+          "levelBadge": "N3 + 근육 이완 & 줄자 눈바디",
+          "accuracy": 100,
+          "maxCombo": 4,
+          "mistakes": 0,
+          "slowListens": 0,
+          "pronOn": true,
+          "date": "2026-12-02"
+        },
         {
           "id": "day15",
           "epCode": "2-3",
