@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:08:23.989Z",
+  "updatedAt": "2026-12-02T11:03:29.552Z",
   "lastActiveDate": "2026-12-02",
   "theme": "light",
   "weight": 65.3,
@@ -179,7 +179,7 @@
       "pcLastSeen": null,
       "pcHeartbeats": 0,
       "phoneFirstSeen": "00:06",
-      "phoneLastSeen": "00:06",
+      "phoneLastSeen": "20:02",
       "lateNightPc": false,
       "lateNightPhone": true,
       "lateNightLast": "00:06"
@@ -934,7 +934,7 @@
       "day16"
     ],
     "customAiLessons": [],
-    "activeLessonIdx": 15,
+    "activeLessonIdx": 16,
     "showPron": true,
     "quizStats": {
       "total": 101,
