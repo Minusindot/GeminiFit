@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T11:04:59.327Z",
+  "updatedAt": "2026-12-02T11:05:12.101Z",
   "lastActiveDate": "2026-12-02",
   "theme": "light",
   "weight": 65.3,
   "fat": 33.4,
   "bondRank": 48,
-  "bondExp": 40,
+  "bondExp": 85,
   "activeTrainer": "mio",
   "activeMode": "mio",
   "currentSituation": "ev5",
@@ -911,8 +911,8 @@
     }
   ],
   "kotonoha": {
-    "coins": 3475,
-    "kotodama": 1756,
+    "coins": 3555,
+    "kotodama": 1799,
     "streak": 9,
     "lastStudyDate": "2026-12-02",
     "completedLessons": [
@@ -931,14 +931,15 @@
       "day13",
       "day14",
       "day15",
-      "day16"
+      "day16",
+      "day17"
     ],
     "customAiLessons": [],
     "activeLessonIdx": 16,
     "showPron": true,
     "quizStats": {
-      "total": 104,
-      "correct": 102,
+      "total": 105,
+      "correct": 103,
       "wrongWords": [
         "傘",
         "ええ"
@@ -960,8 +961,8 @@
           "total": 5
         },
         "choice": {
-          "ok": 4,
-          "total": 4
+          "ok": 5,
+          "total": 5
         },
         "checkpoint": {
           "ok": 6,
@@ -970,7 +971,7 @@
       },
       "slowListens": 0,
       "pronHiddenSolves": 0,
-      "totalTrackedSolves": 25,
+      "totalTrackedSolves": 26,
       "masteredPhrases": [
         "知らんけど",
         "熱いうちに食べはる？",
@@ -989,10 +990,23 @@
         "〜まひょ",
         "覚える",
         "一緒に覚えまへんか",
-        "ノートに書いて覚える"
+        "ノートに書いて覚える",
+        "照れる"
       ],
       "weakPhrases": {},
       "episodeLogs": [
+        {
+          "id": "day17",
+          "epCode": "2-5",
+          "titleKo": "이 한자, 저와 함께 외우지 않으실래요?",
+          "levelBadge": "N3 + 서점 데이트 & 수줍은 진심",
+          "accuracy": 100,
+          "maxCombo": 4,
+          "mistakes": 0,
+          "slowListens": 0,
+          "pronOn": true,
+          "date": "2026-12-02"
+        },
         {
           "id": "day16",
           "epCode": "2-4",
