@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T11:03:45.328Z",
+  "updatedAt": "2026-12-02T11:04:45.532Z",
   "lastActiveDate": "2026-12-02",
   "theme": "light",
   "weight": 65.3,
   "fat": 33.4,
   "bondRank": 48,
-  "bondExp": 10,
+  "bondExp": 30,
   "activeTrainer": "mio",
   "activeMode": "mio",
   "currentSituation": "ev5",
@@ -911,8 +911,8 @@
     }
   ],
   "kotonoha": {
-    "coins": 3425,
-    "kotodama": 1723,
+    "coins": 3455,
+    "kotodama": 1743,
     "streak": 9,
     "lastStudyDate": "2026-12-02",
     "completedLessons": [
@@ -937,8 +937,8 @@
     "activeLessonIdx": 16,
     "showPron": true,
     "quizStats": {
-      "total": 101,
-      "correct": 99,
+      "total": 103,
+      "correct": 101,
       "wrongWords": [
         "傘",
         "ええ"
@@ -948,12 +948,12 @@
     "learningProfile": {
       "byKind": {
         "match_pairs": {
-          "ok": 4,
-          "total": 4
+          "ok": 5,
+          "total": 5
         },
         "listening": {
-          "ok": 4,
-          "total": 4
+          "ok": 5,
+          "total": 5
         },
         "word_bank": {
           "ok": 4,
@@ -970,7 +970,7 @@
       },
       "slowListens": 0,
       "pronHiddenSolves": 0,
-      "totalTrackedSolves": 22,
+      "totalTrackedSolves": 24,
       "masteredPhrases": [
         "知らんけど",
         "熱いうちに食べはる？",
@@ -986,7 +986,9 @@
         "ほぐす",
         "肩がカチカチどす",
         "体をほぐしましょう",
-        "〜まひょ"
+        "〜まひょ",
+        "覚える",
+        "一緒に覚えまへんか"
       ],
       "weakPhrases": {},
       "episodeLogs": [
