@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:10:37.102Z",
+  "updatedAt": "2026-12-03T05:13:24.880Z",
   "lastActiveDate": "2026-12-03",
   "theme": "light",
   "weight": 65.3,
@@ -246,7 +246,7 @@
       "reps": 50,
       "targetSets": 1,
       "sets": [
-        false
+        true
       ]
     },
     "crunch": {
@@ -299,7 +299,7 @@
         "reps": 50,
         "targetSets": 1,
         "sets": [
-          false
+          true
         ]
       },
       {
@@ -923,7 +923,7 @@
       "id": "gym-1796274596342",
       "date": "12/3",
       "fullDate": "2026-12-03",
-      "time": "오후 02:10",
+      "time": "오후 02:13",
       "performedItems": [
         {
           "id": "ex_upper1",
@@ -944,6 +944,16 @@
           "targetSets": 4,
           "doneSets": 4,
           "totalReps": 80
+        },
+        {
+          "id": "ex_core1",
+          "part": "core",
+          "name": "캡틴스 체어 레그레이즈",
+          "weight": "맨몸 × 50회",
+          "reps": 50,
+          "targetSets": 1,
+          "doneSets": 1,
+          "totalReps": 50
         }
       ],
       "upper1Done": 4,
@@ -955,14 +965,14 @@
       "lowerDone": 4,
       "lowerReps": 80,
       "lowerName": "레그 컬",
-      "legRaiseDone": 0,
-      "legRaiseReps": 0,
+      "legRaiseDone": 1,
+      "legRaiseReps": 50,
       "legRaiseTarget": 1,
       "crunchDone": 0,
       "crunchReps": 0,
       "crunchTarget": 2,
-      "totalSets": 8,
-      "totalReps": 160
+      "totalSets": 9,
+      "totalReps": 210
     }
   ],
   "kotonoha": {
