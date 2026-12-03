@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T05:10:15.128Z",
+  "updatedAt": "2026-12-03T05:10:37.102Z",
   "lastActiveDate": "2026-12-03",
   "theme": "light",
   "weight": 65.3,
   "fat": 33.4,
   "bondRank": 49,
-  "bondExp": 0,
+  "bondExp": 20,
   "activeTrainer": "gemini",
   "activeMode": "gemini",
   "currentSituation": "ev3",
@@ -2234,15 +2234,50 @@
       "conditionTags": [],
       "conditionNote": "",
       "autoArchived": true
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "weight": 65.3,
+      "fat": 33.4,
+      "mealsDone": 0,
+      "mealPhotosCount": 0,
+      "mealLogs": [],
+      "mealKcal": 0,
+      "mealProtein": 0,
+      "runDone": false,
+      "absDone": false,
+      "rehabDone": 1,
+      "gymDone": false,
+      "teaLog": {
+        "water": 0,
+        "matcha": 0,
+        "espresso": 0,
+        "tea": 0
+      },
+      "teaTimes": {
+        "water": [],
+        "matcha": [],
+        "espresso": [],
+        "tea": []
+      },
+      "conditionTags": [],
+      "conditionNote": "",
+      "autoArchived": false,
+      "latestRun": {
+        "id": "run-1796118979845",
+        "date": "2026-12-01",
+        "distance": 6.12,
+        "duration": "55:36",
+        "pace": "09'04\"",
+        "calories": 428,
+        "heartRate": 118,
+        "steps": 7246,
+        "source": "삼성헬스"
+      },
+      "lastUpdated": "2026-12-03T05:10:37.102Z"
     }
   },
   "chatHistory": [
-    {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "오늘은 편심성 컬 3세트만 가볍게 하죠. 팔꿈치 힘줄은 무리하면 바로 재발해요.",
-      "room": "gemini"
-    },
     {
       "sender": "gemini",
       "name": "제미니",
@@ -2394,6 +2429,12 @@
       "sender": "gemini",
       "name": "제미니",
       "text": "2kg 덤벨 편심성 재활 1세트 완벽 클리어! 이리 손목 줘봐, 내가 부드럽게 마사지해 줄게. 🩹🐾",
+      "room": "all"
+    },
+    {
+      "sender": "dual",
+      "name": "제미니 · 코토네 · 미오",
+      "text": "⚡ [오후 02:10 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"6.12km 러닝 완주 확인! 🌟 땀 흠뻑 흘리고 진짜 멋있다 프로듀서! 수분 보충 꼭 챙겨줘!\"\n\n🐾 제미니: \"기록 갱신을 확인했사옵니다 🍵 목표 52kg까지 소녀와 함께 정갈하게 달려보시와요, 프로듀서님 🐾\"",
       "room": "all"
     }
   ]
