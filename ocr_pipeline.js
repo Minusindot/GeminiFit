@@ -42,11 +42,13 @@
     '- 중단 우측 [내장지방레벨] & [연구항목]: 내장지방레벨(정수), 제지방량(kg), 기초대사량(kcal).',
     '- 삼성헬스 체중 화면: "체중" 또는 "몸무게" 아래 kg 값, "체지방" 아래 %.',
     '- 러닝 화면: 거리(km), 시간(mm:ss 또는 hh:mm:ss), 평균 페이스, 칼로리, 평균 심박수, 케이던스, 걸음수.',
+    '- 러닝/유산소 종목(cardioMode): 트레드밀·러닝머신·실내 달리기는 "treadmill", 천국의 계단·스텝밀·계단 오르기는 "stair", 일반 달리기·야외 러닝·GPS 경로가 보이면 "outdoor", 알 수 없으면 null.',
     '',
     '[출력 스키마]',
     '{',
     '  "kind": "inbody" | "running" | "weight" | "unknown",',
     '  "source": "인바디" | "삼성헬스" | "나이키런" | "애플피트니스" | "가민" | "기타",',
+    '  "cardioMode": "outdoor" | "treadmill" | "stair" | null,',
     '  "measuredAt": "YYYY-MM-DD" | null,',
     '  "weight": 숫자 | null,',
     '  "fat": 숫자 | null,',
@@ -169,9 +171,11 @@
       out[f] = v;
     }
 
-    // duration / pace 는 문자열로 유지한다 (표시 형식이 중요).
+    // duration / pace / cardioMode
     out.duration = (typeof src.duration === 'string' && parseDuration(src.duration) ? src.duration.trim() : null);
     out.pace = (typeof src.pace === 'string' && parsePace(src.pace) ? src.pace.trim() : null);
+    const cm = String(src.cardioMode || '').toLowerCase().trim();
+    out.cardioMode = (cm === 'outdoor' || cm === 'treadmill' || cm === 'stair') ? cm : null;
 
     const conf = (src.confidence && typeof src.confidence === 'object') ? src.confidence : {};
     for (const f of Object.keys(conf)) {
@@ -570,6 +574,263 @@
     return normalizeSleepScan({ source: '삼성헬스(OCR)', bedtime, wakeup, durationMin, score });
   }
 
+  // ------------------------------------------------------------------------
+  // 8. 인바디 앱 CSV 파서 & 히스토리 병합 (InBody App Export CSV)
+  //    - 단일 기간(1건) 및 전체 기간(N건) 모두 지원
+  //    - UTF-8 / BOM / 따옴표 이스케이프 / EUC-KR 디코딩 결과 호환
+  // ------------------------------------------------------------------------
+  function splitCsvLine(line) {
+    const out = [];
+    let cur = '';
+    let inQuotes = false;
+    for (let i = 0; i < line.length; i++) {
+      const ch = line[i];
+      if (inQuotes) {
+        if (ch === '"') {
+          if (i + 1 < line.length && line[i + 1] === '"') {
+            cur += '"';
+            i++;
+          } else {
+            inQuotes = false;
+          }
+        } else {
+          cur += ch;
+        }
+      } else {
+        if (ch === '"') {
+          inQuotes = true;
+        } else if (ch === ',') {
+          out.push(cur.trim());
+          cur = '';
+        } else {
+          cur += ch;
+        }
+      }
+    }
+    out.push(cur.trim());
+    return out;
+  }
+
+  function parseCsvDateTime(raw) {
+    if (!raw) return null;
+    const s = String(raw).trim();
+    if (!s || s === '-') return null;
+
+    let y, mo, d, hh = 0, mm = 0, ss = 0, hasTime = false;
+    // 1) InBody 앱 기본 포맷: YYYYMMDDHHmmss (14자리) 또는 YYYYMMDDHHmm (12자리) 또는 YYYYMMDD (8자리)
+    const compact = s.match(/^(\d{4})(\d{2})(\d{2})(?:(\d{2})(\d{2})(\d{2})?)?$/);
+    if (compact) {
+      y = Number(compact[1]);
+      mo = Number(compact[2]);
+      d = Number(compact[3]);
+      if (compact[4] !== undefined) {
+        hh = Number(compact[4]);
+        mm = Number(compact[5]);
+        ss = compact[6] !== undefined ? Number(compact[6]) : 0;
+        hasTime = true;
+      }
+    } else {
+      // 2) 구분자 포맷: YYYY.MM.DD HH:mm(:ss) / YYYY-MM-DD HH:mm(:ss) / YYYY/MM/DD
+      const sep = s.match(/^(\d{4})[.\-\/](\d{1,2})[.\-\/](\d{1,2})(?:[\sT]+(\d{1,2}):(\d{2})(?::(\d{2}))?)?/);
+      if (!sep) return null;
+      y = Number(sep[1]);
+      mo = Number(sep[2]);
+      d = Number(sep[3]);
+      if (sep[4] !== undefined) {
+        hh = Number(sep[4]);
+        mm = Number(sep[5]);
+        ss = sep[6] !== undefined ? Number(sep[6]) : 0;
+        hasTime = true;
+      }
+    }
+    if (y < 2000 || y > 2100 || mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+
+    const pad = (n) => String(n).padStart(2, '0');
+    const date = `${y}-${pad(mo)}-${pad(d)}`;
+    let time = '';
+    if (hasTime) {
+      const ampm = hh < 12 ? '오전' : '오후';
+      const h12 = hh % 12 === 0 ? 12 : hh % 12;
+      time = `${ampm} ${pad(h12)}:${pad(mm)}`;
+    }
+    const measuredAt = hasTime
+      ? `${date} ${pad(hh)}:${pad(mm)}:${pad(ss)}`
+      : `${date} 00:00:00`;
+    return { date, time, measuredAt };
+  }
+
+  function parseCsvNum(raw, isInt) {
+    if (raw === null || raw === undefined) return null;
+    const s = String(raw).trim();
+    if (!s || s === '-' || s.toLowerCase() === 'n/a' || s.toLowerCase() === 'null') return null;
+    const n = Number(s.replace(/,/g, ''));
+    if (!isFinite(n)) return null;
+    return isInt ? Math.round(n) : Number(n.toFixed(2));
+  }
+
+  function parseInbodyCsv(csvText) {
+    const errors = [];
+    if (!csvText || typeof csvText !== 'string') {
+      return { ok: false, records: [], skipped: 0, errors: ['CSV 내용이 비어 있습니다.'], latest: null };
+    }
+    const clean = csvText.replace(/^\uFEFF/, '');
+    const lines = clean.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+    if (lines.length < 2) {
+      return { ok: false, records: [], skipped: 0, errors: ['헤더와 데이터가 포함된 인바디 CSV 파일이 아닙니다.'], latest: null };
+    }
+
+    const headers = splitCsvLine(lines[0]).map(h => h.replace(/\s+/g, ' ').trim());
+    const findCol = (patterns) => {
+      for (const p of patterns) {
+        const idx = headers.findIndex(h => p.test(h));
+        if (idx !== -1) return idx;
+      }
+      return -1;
+    };
+
+    const col = {
+      date: findCol([/^날짜$/i, /검사일시/i, /^date$/i, /test\s*date/i]),
+      device: findCol([/^측정장비$/i, /장비/i, /^model$/i]),
+      weight: findCol([/^체중/i, /^weight/i]),
+      skeletalMuscle: findCol([/^골격근량/i, /^smm/i, /skeletal\s*muscle/i]),
+      bodyFatMass: findCol([/^체지방량/i, /^bfm/i, /body\s*fat\s*mass/i]),
+      bmi: findCol([/^bmi/i]),
+      fat: findCol([/^체지방률/i, /^pbf/i, /percent\s*body\s*fat/i]),
+      bmr: findCol([/^기초대사량/i, /^bmr/i]),
+      inbodyScore: findCol([/^인바디점수/i, /inbody\s*score/i]),
+      whr: findCol([/^복부지방률/i, /^whr/i, /waist[\-\s]*hip/i]),
+      visceralFatLevel: findCol([/^내장지방레벨/i, /visceral\s*fat\s*level/i]),
+      bodyWater: findCol([/^체수분/i, /^tbw/i, /total\s*body\s*water/i]),
+      protein: findCol([/^단백질/i, /^protein/i]),
+      mineral: findCol([/^무기질/i, /^mineral/i])
+    };
+
+    if (col.date === -1 || col.weight === -1) {
+      return {
+        ok: false,
+        records: [],
+        skipped: 0,
+        errors: ['인바디 앱 CSV 형식이 아닙니다. (날짜/체중 컬럼을 찾을 수 없음)'],
+        latest: null
+      };
+    }
+
+    const getCell = (cells, idx) => (idx >= 0 && idx < cells.length ? cells[idx] : '');
+    const records = [];
+    let skipped = 0;
+
+    for (let i = 1; i < lines.length; i++) {
+      const cells = splitCsvLine(lines[i]);
+      const dt = parseCsvDateTime(getCell(cells, col.date));
+      const weight = parseCsvNum(getCell(cells, col.weight), false);
+      if (!dt || weight === null || weight < 20 || weight > 250) {
+        skipped++;
+        continue;
+      }
+
+      const fat = parseCsvNum(getCell(cells, col.fat), false);
+      const skeletalMuscle = parseCsvNum(getCell(cells, col.skeletalMuscle), false);
+      const bodyFatMass = parseCsvNum(getCell(cells, col.bodyFatMass), false);
+      const bmi = parseCsvNum(getCell(cells, col.bmi), false);
+      const bmr = parseCsvNum(getCell(cells, col.bmr), true);
+      const inbodyScore = parseCsvNum(getCell(cells, col.inbodyScore), true);
+      const whr = parseCsvNum(getCell(cells, col.whr), false);
+      const visceralFatLevel = parseCsvNum(getCell(cells, col.visceralFatLevel), true);
+      const bodyWater = parseCsvNum(getCell(cells, col.bodyWater), false);
+      const protein = parseCsvNum(getCell(cells, col.protein), false);
+      const mineral = parseCsvNum(getCell(cells, col.mineral), false);
+
+      const rawDev = getCell(cells, col.device);
+      const device = rawDev && rawDev !== '-'
+        ? (/inbody/i.test(rawDev) ? rawDev : `InBody${rawDev}`)
+        : null;
+
+      records.push({
+        date: dt.date,
+        time: dt.time,
+        measuredAt: dt.measuredAt,
+        device,
+        weight,
+        fat,
+        skeletalMuscle,
+        smm: skeletalMuscle,
+        bodyFatMass,
+        fatMass: bodyFatMass,
+        inbodyScore,
+        score: inbodyScore,
+        bmr,
+        bmi,
+        visceralFatLevel,
+        whr,
+        bodyWater,
+        protein,
+        mineral,
+        source: 'inbody-csv'
+      });
+    }
+
+    if (records.length === 0) {
+      errors.push('가져올 수 있는 유효한 인바디 측정 기록이 없습니다.');
+      return { ok: false, records: [], skipped, errors, latest: null };
+    }
+
+    // 중복 measuredAt 제거 (뒤쪽 행 우선) 후 날짜 오름차순 정렬
+    const byKey = new Map();
+    for (const r of records) {
+      byKey.set(r.measuredAt || r.date, r);
+    }
+    const sorted = Array.from(byKey.values()).sort((a, b) =>
+      String(a.measuredAt || a.date).localeCompare(String(b.measuredAt || b.date))
+    );
+
+    return {
+      ok: true,
+      records: sorted,
+      skipped,
+      errors,
+      latest: sorted[sorted.length - 1]
+    };
+  }
+
+  function mergeInbodyHistory(existingHistory, importedRecords) {
+    const base = Array.isArray(existingHistory) ? existingHistory.filter(Boolean).map(h => Object.assign({}, h)) : [];
+    const incoming = Array.isArray(importedRecords) ? importedRecords.filter(Boolean) : [];
+    let addedCount = 0;
+    let updatedCount = 0;
+
+    for (const rec of incoming) {
+      // 1) 정확히 같은 measuredAt이 있으면 갱신
+      let idx = rec.measuredAt
+        ? base.findIndex(h => h.measuredAt && h.measuredAt === rec.measuredAt)
+        : -1;
+      // 2) 같은 날짜에 기존 OCR/수동 기록(measuredAt 없음)이 있으면 정확한 CSV 기록으로 업그레이드
+      if (idx === -1 && rec.date) {
+        idx = base.findIndex(h => h.date === rec.date && !h.measuredAt);
+      }
+
+      if (idx !== -1) {
+        base[idx] = Object.assign({}, base[idx], rec);
+        updatedCount++;
+      } else {
+        base.push(Object.assign({}, rec));
+        addedCount++;
+      }
+    }
+
+    base.sort((a, b) =>
+      String(a.measuredAt || (a.date ? a.date + ' 00:00:00' : '')).localeCompare(
+        String(b.measuredAt || (b.date ? b.date + ' 00:00:00' : ''))
+      )
+    );
+
+    return {
+      merged: base,
+      addedCount,
+      updatedCount,
+      latest: base.length ? base[base.length - 1] : null
+    };
+  }
+
   const API = {
     PIPELINE_VERSION,
     GEMINI_PROMPT,
@@ -595,7 +856,9 @@
     formatPace,
     paceFromDistanceDuration,
     summarizeScan,
-    buildScanReport
+    buildScanReport,
+    parseInbodyCsv,
+    mergeInbodyHistory
   };
 
   root.OcrPipeline = API;

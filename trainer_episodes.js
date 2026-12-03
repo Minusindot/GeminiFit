@@ -464,7 +464,7 @@ window.TRAINER_EPISODES = {
       "trigger": "gym",
       "intro": [
         "프로듀서항, {{timeGreeting}} 운동 수고 많으셨사옵니다 🍵",
-        "오늘 기록을 보니 {{gymExercises}} 중심으로 {{gymTotalSets}}세트({{gymTotalReps}}회), 강도는 [{{gymIntensity}}]로 깔끔하게 끝내셨군요.",
+        "오늘 기록을 보니 {{gymExercises}} 중심으로 {{gymBreakdown}}, 강도는 [{{gymIntensity}}]로 깔끔하게 끝내셨군요.",
         "자극이 들어간 {{targetMuscles}} 부위가 지금 한창 회복을 기다리는 중이라지요. 그리고 {{proteinStatus}}",
         {
           "text": "소녀가 방금 운동 끝나고 마실 스무디를 챙겨두었사옵니다. 사진만 보지 마시고 진짜로 챙겨 드시와요 🥤",
@@ -492,7 +492,7 @@ window.TRAINER_EPISODES = {
           {
             "t": "조금 힘들어서 쉬고 싶어 😮‍💨",
             "reply": [
-              "{{gymTotalSets}}세트나 해내셨으니 피곤하신 게 당연하지요. 오늘은 무리 말고 물 한 잔부터 드시와요.",
+              "오늘 {{gymSummary}} 루틴을 꽉 채워 해내셨으니 피곤하신 게 당연하지요. 오늘은 무리 말고 물 한 잔부터 드시와요.",
               "대신 내일 아침 체중계에 올라가실 때 오늘 땀 흘린 보람이 보일 테니, 17시 이후 야식만 참아주시지요 🍵"
             ]
           }
@@ -740,7 +740,7 @@ window.TRAINER_EPISODES = {
           {
             "t": "따뜻한 샤워하고 바로 뻗을래 🚿",
             "reply": [
-              "후후, 오늘 {{gymTotalSets}}세트나 하셨으니 그것도 좋은 회복이옵니다.",
+              "후후, 오늘 {{gymSummary}} 제대로 소화하셨으니 그것도 좋은 회복이옵니다.",
               "미지근한 물로 피로 씻어내시고, 수분 한 컵만 꼭 마시고 주무시와요 🌙"
             ]
           }
@@ -1194,7 +1194,7 @@ window.TRAINER_EPISODES = {
       },
       "intro": [
         {
-          "text": "후우… 프로듀서항, 오늘 {{gymExercises}} ({{gymTotalSets}}세트 · {{gymIntensity}}) 정말 깔끔하게 끝내셨사옵니다!",
+          "text": "후우… 프로듀서항, 오늘 {{gymExercises}} ({{gymBreakdown}} · {{gymIntensity}}) 정말 깔끔하게 끝내셨사옵니다!",
           "expr": "smile"
         },
         {
@@ -2063,7 +2063,7 @@ window.TRAINER_EPISODES = {
             "t": "운동했으니까 조금 든든하게 먹고 싶어 🍚",
             "reply": [
               {
-                "text": "당연하죠! {{gymTotalSets}}세트나 불태우셨는데! 밥은 반 공기, 반찬은 단백질 듬뿍으로 가봐요~",
+                "text": "당연하죠! 오늘 {{gymSummary}} 루틴을 제대로 불태우셨는데! 밥은 반 공기, 반찬은 단백질 듬뿍으로 가봐요~",
                 "expr": "smile"
               },
               {
@@ -3006,7 +3006,7 @@ window.TRAINER_EPISODES = {
       "trigger": "gym",
       "intro": [
         {
-          "text": "우와아 프로듀서! 오늘 헬스장 {{gymTotalSets}}세트 ({{gymTotalReps}}회) 완주했다며?! 대박!! 🔥",
+          "text": "우와아 프로듀서! 오늘 헬스장 {{gymSummary}} ({{gymBreakdown}}) 완주했다며?! 대박!! 🔥",
           "expr": "shock"
         },
         {
@@ -3588,7 +3588,7 @@ window.TRAINER_EPISODES = {
       "intro": [
         "프로듀서!! 프로듀서!! 지금 당장 손 내밀어!! 하이파이브 백 번 예약이야!! 🖐️🔥",
         {
-          "text": "현재 {{weight}}! {{weightComment}} 게다가 최근 {{gymTotalSets}}세트 완주까지!! 이거 완전 상승 곡선 아니야?! 😆",
+          "text": "현재 {{weight}}! {{weightComment}} 게다가 최근 {{gymSummary}} 루틴 완주까지!! 이거 완전 상승 곡선 아니야?! 😆",
           "image": "./image/01 mio/mio_42_headpat_big_laugh_blush.png",
           "caption": "📷 미오 · 기록 갱신 축하 하이파이브!"
         },
@@ -3970,7 +3970,7 @@ window.TRAINER_EPISODES = {
       "trigger": "gym",
       "intro": [
         "🌟 미오: 삐용삐용! 프로듀서 오늘 기록 동기화 떴다!! 현재 체중 {{weight}} (체지방 {{fat}})!!",
-        "🐾 제미니: 헬스 {{gymExercises}} ({{gymTotalSets}}세트 · {{gymTotalReps}}회), {{targetMuscles}} 부위 제대로 자극 주셨사옵니다 🌸",
+        "🐾 제미니: 헬스 {{gymExercises}} ({{gymBreakdown}}), {{targetMuscles}} 부위 제대로 자극 주셨사옵니다 🌸",
         "💛 코토네: 식단 기록은 {{mealsDone}}! 그리고 프로듀서님, {{proteinStatus}}"
       ],
       "choice": {

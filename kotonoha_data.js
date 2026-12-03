@@ -4604,14 +4604,14 @@ window.KOTONOHA_LESSONS = [
     "episode": 3,
     "epCode": "3-3",
     "dayNum": 21,
-    "dateLabel": "제3-3화 · 🦉 듀오형 인터랙티브",
-    "levelBadge": "N5~N4 · 실전 편의점 & 듀오링고형",
+    "dateLabel": "제3-3화 · 이야기",
+    "levelBadge": "N5~N4 · 일본 편의점 생존 회화",
     "titleJp": "コンビニでプロテイン、なんぼどす？",
     "titlePron": "콘비니데 푸로테인, 난보 도스?",
     "titleKo": "편의점에서 프로틴, 얼마이온지요?",
     "bgImage": "./image/02 kotone/kotone_25_night_convenience_chat.png",
     "grammarTip": {
-      "title": "🦉 듀오링고형 실전 노트 #3-3 · 일본 편의점 생존 회화",
+      "title": "🌸 제미니의 실전 노트 #3-3 · 일본 편의점 생존 회화",
       "content": "일본 편의점(<b>コンビニ</b>) 계산대에서 가장 자주 듣는 2가지! 점원이 <b>「<ruby>温<rt>あたた</rt></ruby>めますか？ (아타타메마스카 / 데워 드릴까요?)」</b>, <b>「<ruby>袋<rt>ふくろ</rt></ruby>はいりますか？ (후쿠로와 이리마스카 / 봉투 필요하세요?)」</b>라고 물을 때, 필요 없으면 <b>「<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です」</b> 또는 <b>「<ruby>袋<rt>ふくろ</rt></ruby>はいりません (봉투는 필요 없어요)」</b>로 깔끔하게 답할 수 있어요! 물건 주문은 <b>「〜を<ruby>一<rt>ひと</rt></ruby>つください (~ 하나 주세요)」</b>, 간사이벤 가격 질문 <b>「なんぼ (얼마)」</b>와 감사 인사 <b>「おおきに」</b>까지 한 번에 마스터해 봅시다 🏪💪"
     },
     "story": [

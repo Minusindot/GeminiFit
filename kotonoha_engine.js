@@ -2053,7 +2053,7 @@ function renderKotonohaView() {
           <div class="mt-3 space-y-2">
             <!-- Header with AI Button -->
             <div class="flex items-center justify-between">
-              <span class="text-xs font-black text-[#d9c3bd]">📚 커리큘럼 선택 (세로 목록)</span>
+              <span class="text-xs font-black text-[#d9c3bd]">📚 커리큘럼 선택</span>
               <div class="flex items-center gap-1.5">
                 ${isSeasonFullyCached(activeSeason) ? `
                   <span class="px-2 py-1 rounded-lg bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-[10px] font-black flex items-center gap-1">🎙️ 시즌 ${activeSeason} 음성 준비완료</span>
@@ -2081,17 +2081,17 @@ function renderKotonohaView() {
               <button onclick="switchKotonohaSeason(2)" class="p-2 rounded-xl border text-center transition-all ${activeSeason === 2 ? 'bg-[#3e242f] border-[#e0465a] text-white shadow-md font-black ring-1 ring-[#e0465a]/60' : 'bg-[#21181c] border-[#38282f] text-[#a8908b] hover:text-white'}">
                 <div class="text-[11px] font-black flex items-center justify-center gap-1">
                   <span>🌸 시즌 2</span>
-                  <span class="text-[9px] px-1.5 py-0.2 rounded-full bg-[#1f3b2e] text-[#6ee7b7]">🦉 2-1~6</span>
+                  <span class="text-[9px] px-1.5 py-0.2 rounded-full bg-[#1f3b2e] text-[#6ee7b7]">2-1 ~ 6</span>
                 </div>
-                <div class="text-[10px] opacity-80 mt-0.5">듀오형 & 카메오</div>
+                <div class="text-[10px] opacity-80 mt-0.5">실전 회화 & 카메오</div>
               </button>
 
               <button onclick="switchKotonohaSeason(3)" class="p-2 rounded-xl border text-center transition-all ${activeSeason === 3 ? 'bg-[#3e242f] border-[#e0465a] text-white shadow-md font-black ring-1 ring-[#e0465a]/60' : 'bg-[#21181c] border-[#38282f] text-[#a8908b] hover:text-white'}">
                 <div class="text-[11px] font-black flex items-center justify-center gap-1">
                   <span>🍁 시즌 3</span>
-                  <span class="text-[9px] px-1.5 py-0.2 rounded-full bg-[#1f3b2e] text-[#6ee7b7]">3-1 ~ 3</span>
+                  <span class="text-[9px] px-1.5 py-0.2 rounded-full bg-[#1f3b2e] text-[#6ee7b7]">3-1 ~ 4</span>
                 </div>
-                <div class="text-[10px] opacity-80 mt-0.5">재출발 & 듀오형</div>
+                <div class="text-[10px] opacity-80 mt-0.5">재출발 & 실전 복습</div>
               </button>
             </div>
 
@@ -2113,7 +2113,6 @@ function renderKotonohaView() {
                       <div class="min-w-0">
                         <div class="text-xs font-bold ${isActive ? 'text-white' : 'text-[#e6d6d2]'} truncate flex items-center gap-1.5">
                           <span class="truncate">${item.titleKo}</span>
-                          ${isDuo ? '<span class="px-1.5 py-0.2 rounded-full bg-emerald-500/20 border border-emerald-400/60 text-[9px] font-black text-emerald-300 shrink-0">🦉 듀오형</span>' : ''}
                         </div>
                         <div class="text-[10px] text-[#9c847f] truncate mt-0.5">${item.titleJp.replace(/<[^>]+>/g, '')}</div>
                       </div>
@@ -2135,7 +2134,7 @@ function renderKotonohaView() {
                 <img src="./image/03 gemini/avatar_gemini.png" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover ring-2 ring-[#e0465a] shrink-0">
                 <div class="min-w-0">
                   <div class="text-[10px] font-bold text-[#c7aca5] truncate">ジェミニ (제미니) · ${isCurrentCached ? '⚡ 보이스 준비완료' : '🎙️ 풀보이스 자동합성'}</div>
-                  <div class="text-xs font-black text-white truncate">${Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? '인터랙티브 스토리 시작 🦉' : '오늘 수업 준비됐어! 이야기 보기'}</div>
+                  <div class="text-xs font-black text-white truncate">${Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? '이야기 시작하기' : '오늘 수업 준비됐어! 이야기 보기'}</div>
                 </div>
               </div>
               <span class="text-[#e0465a] text-sm font-black group-hover:translate-x-1 transition-transform pl-1 shrink-0">▶</span>
@@ -2143,10 +2142,10 @@ function renderKotonohaView() {
 
             <button onclick="startKotonohaQuiz()" class="w-full p-2.5 sm:p-3 rounded-2xl ${Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? 'bg-gradient-to-r from-emerald-700 to-teal-800 border-emerald-400/70' : 'bg-gradient-to-r from-[#632230] to-[#451a24] border-[#8f3548]'} hover:opacity-95 border flex items-center justify-between transition-all shadow-md group">
               <div class="flex items-center gap-2.5 text-left min-w-0">
-                <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-full ${Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? 'bg-emerald-400/20 border-emerald-300' : 'bg-[#e0465a]/25 border-[#e0465a]'} border flex items-center justify-center text-sm shrink-0">${Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? '🦉' : '🎯'}</span>
+                <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-full ${Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? 'bg-emerald-400/20 border-emerald-300' : 'bg-[#e0465a]/25 border-[#e0465a]'} border flex items-center justify-center text-sm shrink-0">${Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? '✨' : '🎯'}</span>
                 <div class="min-w-0">
                   <div class="text-[10px] font-bold ${Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? 'text-emerald-200' : 'text-[#f7b2be]'} truncate">${Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? '짝맞추기 · 문장조립 · 리스닝 · 오답복습' : '채팅형 4지선다 테스트'}</div>
-                  <div class="text-xs font-black text-white truncate">${Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? `듀오링고식 실전 훈련 (${lesson.duolingoExercises.length}단계)` : `데일리 퀴즈 바로 풀기 (${lesson.quizzes.length}문항)`}</div>
+                  <div class="text-xs font-black text-white truncate">${Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? `실전 훈련 (${lesson.duolingoExercises.length}단계)` : `데일리 퀴즈 바로 풀기 (${lesson.quizzes.length}문항)`}</div>
                 </div>
               </div>
               <span class="${Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? 'text-emerald-200' : 'text-[#ff8da1]'} text-sm font-black group-hover:translate-x-1 transition-transform pl-1 shrink-0">▶</span>
@@ -2273,7 +2272,7 @@ function renderKotonohaView() {
               return `
                 <div onclick="event.stopPropagation()" class="mt-2 p-2.5 rounded-xl bg-[#15221d]/95 border ${solved ? 'border-emerald-400/70' : 'border-emerald-500/40'} space-y-2 shadow-lg">
                   <div class="flex items-center justify-between gap-2">
-                    <span class="text-[11px] font-black text-emerald-300">🦉 스토리 체크포인트 · ${cp.question}</span>
+                    <span class="text-[11px] font-black text-emerald-300">✨ 스토리 체크포인트 · ${cp.question}</span>
                     ${solved ? '<span class="text-[10px] font-black text-emerald-300 bg-emerald-500/20 px-2 py-0.5 rounded-full">✓ +5 언령</span>' : '<span class="text-[10px] text-emerald-200/70 font-bold">맞히고 계속 진행!</span>'}
                   </div>
                   <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
@@ -2316,11 +2315,11 @@ function renderKotonohaView() {
           </button>
           <span class="text-xs text-[#b09690] font-bold">
             ${step.checkpoint && !(kotonohaRuntime.storyCheckpoints && kotonohaRuntime.storyCheckpoints[curIdx] && kotonohaRuntime.storyCheckpoints[curIdx].isCorrect)
-              ? '체크포인트 정답을 선택하세요 🦉'
-              : (curIdx + 1 < steps.length ? '화면을 누르면 다음 대사' : (Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? '누르면 듀오링고식 실전 훈련 시작! 🦉' : '누르면 오늘의 퀴즈 시작! 🎯'))}
+              ? '체크포인트 정답을 선택하세요'
+              : (curIdx + 1 < steps.length ? '화면을 누르면 다음 대사' : (Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? '누르면 실전 훈련 시작! ✨' : '누르면 오늘의 퀴즈 시작! 🎯'))}
           </span>
           <button onclick="stepKotonohaStory(1)" ${step.checkpoint && !(kotonohaRuntime.storyCheckpoints && kotonohaRuntime.storyCheckpoints[curIdx] && kotonohaRuntime.storyCheckpoints[curIdx].isCorrect) ? 'disabled' : ''} class="px-3.5 py-1.5 rounded-xl ${step.checkpoint && !(kotonohaRuntime.storyCheckpoints && kotonohaRuntime.storyCheckpoints[curIdx] && kotonohaRuntime.storyCheckpoints[curIdx].isCorrect) ? 'bg-[#3b2a32] text-[#8f757b] cursor-not-allowed' : 'bg-[#e0465a] hover:bg-[#eb576b] text-white shadow'} text-xs font-black transition-all">
-            ${curIdx + 1 < steps.length ? '다음 →' : (Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? '실전 훈련 🦉' : '퀴즈 풀기 🎯')}
+            ${curIdx + 1 < steps.length ? '다음 →' : (Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? '실전 훈련 →' : '퀴즈 풀기 🎯')}
           </button>
         </div>
       </div>
@@ -3084,7 +3083,7 @@ function renderDuolingoDrillView(container, lesson, showPron) {
       <div class="rounded-3xl bg-[#161215] text-[#f5ebe6] border border-emerald-500/40 shadow-2xl overflow-hidden p-5 sm:p-6 space-y-5">
         <div class="text-center space-y-2">
           <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/50 text-emerald-300 text-[11px] font-black">
-            <span>🦉</span><span>듀오링고형 실전 훈련 완료!</span>
+            <span>✨</span><span>실전 훈련 완료!</span>
           </div>
           <div class="flex justify-center pt-1">
             <img src="./image/03 gemini/avatar_gemini.png" class="w-16 h-16 rounded-full object-cover ring-4 ring-emerald-400/70 shadow-xl">
@@ -3254,7 +3253,7 @@ function renderDuolingoDrillView(container, lesson, showPron) {
     bodyHtml = `
       <div class="space-y-3.5">
         <div class="flex items-center justify-between">
-          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[10px] font-black">🧱 문장 조립 (Word Bank)</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[10px] font-black">🧱 문장 조립</span>
           ${pickedTiles.length && !d.feedback ? `<button onclick="duoClearTiles()" class="text-[11px] font-bold text-[#c7a59f] hover:text-white">↺ 비우기</button>` : ''}
         </div>
         <div class="p-3.5 rounded-2xl bg-[#231a1f] border border-[#3f2c35] flex items-center gap-3">
@@ -3365,7 +3364,7 @@ function renderDuolingoDrillView(container, lesson, showPron) {
 
         ${d.isReviewRound ? `
           <div class="px-3 py-1 rounded-xl bg-amber-500/15 border border-amber-400/40 text-amber-200 text-[11px] font-black flex items-center justify-between">
-            <span>🔄 틀린 문제 정복 라운드 (Mistake Review)</span>
+            <span>🔄 틀린 문제 복습</span>
             <span>${d.currentIdx + 1} / ${d.queue.length}</span>
           </div>
         ` : ''}
@@ -3503,7 +3502,7 @@ function computeKotonohaAdaptiveSummary() {
     ? Math.round(((lp.pronHiddenSolves || 0) / lp.totalTrackedSolves) * 100)
     : 0;
 
-  let recommendation = '시즌 2~3 듀오형 에피소드를 1화 이상 풀면 맞춤형 난이도·약점 진단이 자동으로 생성됩니다!';
+  let recommendation = '시즌 2~3 에피소드를 1화 이상 풀면 맞춤형 난이도·약점 진단이 자동으로 생성됩니다!';
   let nextLevelTag = '진단 대기 중';
   if (totalAll >= 4) {
     if (overallAcc >= 90 && pronFreeRate >= 30) {
@@ -3631,7 +3630,7 @@ function buildKotonohaFeedbackPrompt() {
 
   return `[言の葉茶屋(코토노하 차야) 일본어 학습 피드백 리포트]
 - 완료 레슨 수: ${completed.length}개 (${completed.join(', ') || '없음'})
-- 누적 듀오형 훈련 정확도: ${s.overallAcc === null ? '미측정' : s.overallAcc + '%'} (${s.totalAll}문항)
+- 누적 실전 훈련 정확도: ${s.overallAcc === null ? '미측정' : s.overallAcc + '%'} (${s.totalAll}문항)
 - 🐢 거북이(0.72x) 저속 리스닝 사용: ${s.slowListens}회
 - 발음표기(Aa) 끄고 정답 비율: ${s.pronFreeRate}%
 - 시스템 추천 방향: ${s.nextLevelTag}
@@ -3648,7 +3647,7 @@ ${masteredSample}
 [최근 에피소드 플레이 로그]
 ${recentLogs}
 
-위 학습 데이터를 바탕으로 내 약점을 보강하고 실력에 딱 맞는 다음 시즌(또는 신규 에피소드) 일본어 듀오링고형 커리큘럼과 카메오 시나리오를 설계해 주세요!`;
+위 학습 데이터를 바탕으로 내 약점을 보강하고 실력에 딱 맞는 다음 시즌(또는 신규 에피소드) 일본어 실전 커리큘럼과 카메오 시나리오를 설계해 주세요!`;
 }
 
 function copyKotonohaFeedbackPrompt() {
@@ -3657,7 +3656,7 @@ function copyKotonohaFeedbackPrompt() {
     navigator.clipboard.writeText(text).then(() => {
       playBeep(880, 0.08);
       if (typeof showFloatingToast === 'function') {
-        showFloatingToast('다음 시즌 맞춤 설계용 학습 리포트가 복사됐어요! 📋', '🦉');
+        showFloatingToast('다음 시즌 맞춤 설계용 학습 리포트가 복사됐어요! 📋', '🍵');
       }
     }).catch(() => {
       window.prompt('아래 리포트를 복사해 붙여넣어 주세요:', text);

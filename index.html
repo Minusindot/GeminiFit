@@ -528,9 +528,14 @@
           <div class="text-[11px] text-slate-600 dark:text-slate-300 mt-0.5">오늘 측정 후 스캔하면 인연 경험치가 2배 적립됩니다!</div>
         </div>
       </div>
-      <label for="inbodyOcrInput" class="px-2.5 py-1.5 rounded-xl bg-amber-400 text-slate-950 text-xs font-black shrink-0 cursor-pointer hover:bg-amber-300 shadow-sm">
-        측정 스캔
-      </label>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <label for="inbodyCsvInput" class="px-2 py-1.5 rounded-xl bg-emerald-500 text-white text-xs font-black shrink-0 cursor-pointer hover:bg-emerald-400 shadow-sm" title="인바디 앱 CSV 불러오기 (오차 0%)">
+          📄 CSV
+        </label>
+        <label for="inbodyOcrInput" class="px-2.5 py-1.5 rounded-xl bg-amber-400 text-slate-950 text-xs font-black shrink-0 cursor-pointer hover:bg-amber-300 shadow-sm">
+          측정 스캔
+        </label>
+      </div>
     </div>
 
     <!-- PWA Smart Install Banner (like unspecialty.com) -->
@@ -562,7 +567,7 @@
         <div class="flex items-center gap-1 min-w-0">
           <h1 class="text-xs sm:text-sm font-black tracking-tight text-slate-800 dark:text-slate-100 whitespace-nowrap flex items-center gap-1">
             Gemini Fit
-            <span class="text-[9px] font-black text-rose-500 bg-rose-50 dark:bg-rose-950/60 border border-rose-200 dark:border-rose-800 px-1.5 py-0.5 rounded-full inline-block">v4.8.00</span>
+            <span class="text-[9px] font-black text-rose-500 bg-rose-50 dark:bg-rose-950/60 border border-rose-200 dark:border-rose-800 px-1.5 py-0.5 rounded-full inline-block">v4.8.02</span>
           </h1>
           <span id="headerTodayDate" class="text-[9px] font-extrabold text-pink-500 dark:text-pink-400 bg-pink-500/10 px-1.5 py-0.5 rounded-full border border-pink-500/20 whitespace-nowrap inline-block">10.24 (토)</span>
         </div>
@@ -575,6 +580,7 @@
           <span id="inbodyScanBtnText" class="text-xs font-black">스캔</span>
         </label>
         <input type="file" id="inbodyOcrInput" accept="image/*" class="hidden" onchange="handleInbodyScan(event)">
+        <input type="file" id="inbodyCsvInput" accept=".csv,text/csv,text/plain" class="hidden" onchange="handleInbodyCsvImport(event)">
 
         <!-- GitHub Cloud Sync Button -->
         <button onclick="openGithubSyncModal()" id="githubSyncHeaderBtn" class="p-1.5 px-2 rounded-lg sub-box text-xs font-bold flex items-center gap-1 hover:border-emerald-400 transition-all shadow-xs" title="PC ↔ 폰 GitHub 실시간 연동">
@@ -1019,9 +1025,15 @@
               <span id="inbodyReportDate" class="text-[9px] text-indigo-500 font-bold block">최근 측정: 2026.10.24</span>
             </div>
           </div>
-          <span id="inbodyScoreBadge" class="text-xs font-black px-2 py-0.5 rounded-full bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 border border-indigo-400/30">
-            인바디 63점
-          </span>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <label for="inbodyCsvInput" class="text-[10px] font-black px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-400/40 cursor-pointer hover:bg-emerald-500/25 active:scale-95 transition-all flex items-center gap-1" title="인바디 앱 CSV(기간/전체) 불러오기 — 오차 0%">
+              <span>📄</span>
+              <span>CSV</span>
+            </label>
+            <span id="inbodyScoreBadge" class="text-xs font-black px-2 py-0.5 rounded-full bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 border border-indigo-400/30">
+              인바디 63점
+            </span>
+          </div>
         </div>
 
         <div class="grid grid-cols-3 gap-2 text-center">
@@ -1910,15 +1922,25 @@
           </div>
         </div>
 
-        <!-- Optional Source Select & Raw Text -->
-        <div class="p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/60 text-[10px] flex items-center justify-between">
-          <span class="text-slate-500 font-bold">기록 소스:</span>
-          <select id="ocrRunAppSource" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg px-2 py-1 text-[11px] font-bold">
-            <option value="삼성헬스">📱 삼성헬스 (Galaxy Watch)</option>
-            <option value="나이키런">👟 나이키 런 클럽 (NRC)</option>
-            <option value="애플피트니스">🍎 애플 피트니스 / 가민</option>
-            <option value="직접입력">✏️ 직접 수기 입력</option>
-          </select>
+        <!-- Cardio Mode & Source Select -->
+        <div class="grid grid-cols-2 gap-2">
+          <div class="p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/60 text-[10px] space-y-1">
+            <span class="text-slate-500 font-bold block">유산소 종목:</span>
+            <select id="ocrRunCardioMode" class="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg px-2 py-1 text-[11px] font-bold">
+              <option value="outdoor">🏃 야외 러닝</option>
+              <option value="treadmill">🏃‍♂️ 러닝머신</option>
+              <option value="stair">🪜 천국의 계단</option>
+            </select>
+          </div>
+          <div class="p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/60 text-[10px] space-y-1">
+            <span class="text-slate-500 font-bold block">기록 소스:</span>
+            <select id="ocrRunAppSource" class="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg px-2 py-1 text-[11px] font-bold">
+              <option value="삼성헬스">📱 삼성헬스</option>
+              <option value="나이키런">👟 나이키 런 클럽</option>
+              <option value="애플피트니스">🍎 애플 피트니스 / 가민</option>
+              <option value="직접입력">✏️ 직접 수기 입력</option>
+            </select>
+          </div>
         </div>
 
         <details class="text-[11px] text-slate-500 sub-box p-2">
@@ -2026,9 +2048,9 @@
   <script src="./weekly_reports.js?v=4.6.02"></script>
   <script src="./dialogue_pool.js?v=4.6.02"></script>
   <script src="./trainer_episodes.js?v=4.6.02"></script>
-  <script src="./kotonoha_data.js?v=4.7.10"></script>
-  <script src="./kotonoha_engine.js?v=4.7.10"></script>
-  <script src="./ocr_pipeline.js?v=4.7.04"></script>
+  <script src="./kotonoha_data.js?v=4.7.11"></script>
+  <script src="./kotonoha_engine.js?v=4.7.11"></script>
+  <script src="./ocr_pipeline.js?v=4.8.02"></script>
   <script>
     const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
     function playBeep(freq, duration = 0.07) {
@@ -4422,6 +4444,7 @@
           ...mergedHistory,
           kotonoha: mergeKotonohaProgress(local.kotonoha, remote.kotonoha),
           trainerEpisodesDone: { ...(remote.trainerEpisodesDone || {}), ...(local.trainerEpisodesDone || {}) },
+          exerciseSavedWeights: { ...(remote.exerciseSavedWeights || {}), ...(local.exerciseSavedWeights || {}) },
           latestInbody: local.latestInbody || remote.latestInbody || null,
           inbodyHistory: (local.inbodyHistory && local.inbodyHistory.length >= (remote.inbodyHistory || []).length)
             ? local.inbodyHistory
@@ -4441,6 +4464,7 @@
           kotonoha: mergeKotonohaProgress(local.kotonoha, remote.kotonoha),
           trainerEpisodesDone: { ...(remote.trainerEpisodesDone || {}), ...(local.trainerEpisodesDone || {}) },
           questClaims: { ...(remote.questClaims || {}), ...(local.questClaims || {}) },
+          exerciseSavedWeights: { ...(local.exerciseSavedWeights || {}), ...(remote.exerciseSavedWeights || {}) },
           latestInbody: remote.latestInbody || local.latestInbody || null,
           inbodyHistory: (remote.inbodyHistory && remote.inbodyHistory.length >= (local.inbodyHistory || []).length)
             ? remote.inbodyHistory
@@ -4595,6 +4619,8 @@
           deviceActivity: state.deviceActivity || {},
           gymRoutine: state.gymRoutine,
           gymHistory: state.gymHistory,
+          exerciseSavedWeights: state.exerciseSavedWeights || {},
+          exerciseList: state.exerciseList || null,
           kotonoha: state.kotonoha,
           trainerEpisodesDone: state.trainerEpisodesDone || {},
           questClaims: state.questClaims || {},
@@ -5405,27 +5431,80 @@
       const gymCountWeek = String(gymHist.length);
       const runCountWeek = String(runHist.length);
 
-      // Today or latest gym session details
+      // Today or latest gym session details (per-part breakdown instead of raw summed sets/reps)
       const gr = state.gymRoutine || {};
-      const exNames = [];
-      let totalSets = 0;
-      let totalReps = 0;
-      ['upper1', 'upper2', 'lower', 'legRaise', 'crunch'].forEach(k => {
-        const ex = gr[k];
-        if (!ex) return;
-        const done = (ex.sets || []).filter(Boolean).length;
-        if (done > 0) {
-          if (ex.name) exNames.push(ex.name);
-          totalSets += done;
-          totalReps += done * (ex.reps || 20);
-        }
-      });
-      if (totalSets === 0 && gymHist.length > 0) {
-        const lastG = gymHist[gymHist.length - 1];
-        totalSets = lastG.totalSets || 0;
-        totalReps = lastG.totalReps || 0;
-        [lastG.upper1Name, lastG.upper2Name, lastG.lowerName].filter(Boolean).forEach(n => exNames.push(n));
+      const performed = [];
+      if (Array.isArray(gr.items) && gr.items.length > 0) {
+        gr.items.forEach(ex => {
+          if (!ex) return;
+          const done = (ex.sets || []).filter(Boolean).length;
+          if (done > 0) {
+            performed.push({
+              part: ex.part || 'upper',
+              name: ex.name || '',
+              doneSets: done,
+              totalReps: done * (ex.reps || (ex.part === 'core' ? 50 : 20))
+            });
+          }
+        });
+      } else {
+        const legacyPartMap = { upper1: 'upper', upper2: 'upper', lower: 'lower', legRaise: 'core', crunch: 'core' };
+        ['upper1', 'upper2', 'lower', 'legRaise', 'crunch'].forEach(k => {
+          const ex = gr[k];
+          if (!ex) return;
+          const done = (ex.sets || []).filter(Boolean).length;
+          if (done > 0) {
+            performed.push({
+              part: ex.part || legacyPartMap[k],
+              name: ex.name || '',
+              doneSets: done,
+              totalReps: done * (ex.reps || (legacyPartMap[k] === 'core' ? 50 : 20))
+            });
+          }
+        });
       }
+      if (performed.length === 0 && gymHist.length > 0) {
+        const lastG = gymHist[gymHist.length - 1];
+        if (Array.isArray(lastG.performedItems) && lastG.performedItems.length > 0) {
+          lastG.performedItems.forEach(it => {
+            if (it && (it.doneSets || 0) > 0) {
+              performed.push({
+                part: it.part || 'upper',
+                name: it.name || '',
+                doneSets: it.doneSets,
+                totalReps: it.totalReps || 0
+              });
+            }
+          });
+        } else {
+          if ((lastG.upper1Done || 0) > 0) performed.push({ part: 'upper', name: lastG.upper1Name || '상체', doneSets: lastG.upper1Done, totalReps: lastG.upper1Reps || 0 });
+          if ((lastG.upper2Done || 0) > 0) performed.push({ part: 'upper', name: lastG.upper2Name || '상체', doneSets: lastG.upper2Done, totalReps: lastG.upper2Reps || 0 });
+          if ((lastG.lowerDone || 0) > 0) performed.push({ part: 'lower', name: lastG.lowerName || '하체', doneSets: lastG.lowerDone, totalReps: lastG.lowerReps || 0 });
+          if ((lastG.legRaiseDone || 0) > 0) performed.push({ part: 'core', name: '레그레이즈', doneSets: lastG.legRaiseDone, totalReps: lastG.legRaiseReps || 0 });
+          if ((lastG.crunchDone || 0) > 0) performed.push({ part: 'core', name: '크런치', doneSets: lastG.crunchDone, totalReps: lastG.crunchReps || 0 });
+        }
+      }
+      const exNames = performed.map(p => p.name).filter(Boolean);
+      const totalSets = performed.reduce((s, p) => s + p.doneSets, 0);
+      const totalReps = performed.reduce((s, p) => s + p.totalReps, 0);
+      const partSets = { upper: 0, lower: 0, core: 0 };
+      performed.forEach(p => {
+        if (p.part === 'lower') partSets.lower += p.doneSets;
+        else if (p.part === 'core') partSets.core += p.doneSets;
+        else partSets.upper += p.doneSets;
+      });
+      const partOrder = [
+        { key: 'upper', label: '상체' },
+        { key: 'lower', label: '하체' },
+        { key: 'core', label: '코어' }
+      ];
+      const activeParts = partOrder.filter(p => partSets[p.key] > 0);
+      const gymBreakdown = activeParts.length
+        ? activeParts.map(p => `${p.label} ${partSets[p.key]}세트`).join(' · ')
+        : '전신 근력 루틴';
+      const gymSummary = activeParts.length && performed.length > 0
+        ? `${activeParts.map(p => p.label).join('·')} ${performed.length}종목`
+        : '전신 근력 루틴';
       const gymExercises = exNames.length ? exNames.slice(0, 3).join(' · ') : '전신 근력 루틴';
       const targetMuscles = inferTargetMusclesFromNames(exNames.length ? exNames : ['랫 풀 다운', 'EZ바', 'V 스쿼트', '크런치']);
       const gymIntensity = totalSets >= 12 ? '풀코스 고강도 🔥' : totalSets >= 6 ? '집중 중강도 💪' : '가벼운 컨디셔닝 🌱';
@@ -5469,6 +5548,8 @@
         runCountWeek,
         gymTotalSets: String(totalSets || 15),
         gymTotalReps: String(totalReps || 390),
+        gymSummary,
+        gymBreakdown,
         gymExercises,
         gymIntensity,
         targetMuscles,
@@ -6455,7 +6536,7 @@
 
       if (key === 'gym' || gymDone) {
         return [
-          { text: `어머나, ${ctx.gymExercises} (${ctx.gymTotalSets}세트 · ${ctx.gymTotalReps}회 / ${ctx.gymIntensity}) 완주하셨사와요 🌸` },
+          { text: `어머나, ${ctx.gymExercises} (${ctx.gymBreakdown} / ${ctx.gymIntensity}) 깔끔하게 소화하셨사와요 🌸` },
           { text: `자극 들어간 ${ctx.targetMuscles} 부위가 기분 좋게 뻐근하시지요? 현재 ${ctx.weight}(${ctx.fat}) — ${ctx.weightComment}` },
           {
             text: `${ctx.proteinStatus} 손목 재활(${ctx.rehabStatus})도 잊지 마시고, 잠깐 소녀와 대화 나누시와요 🍵`,
@@ -6535,7 +6616,7 @@
         {
           label: '오늘 진짜 땀 뺐어, 고생했지? 💪',
           replies: [
-            { text: `어머나, ${ctx.gymExercises} (${ctx.gymTotalSets}세트) 완주하신 거 소녀가 다 지켜보았사옵니다 🌸` },
+            { text: `어머나, 오늘 ${ctx.gymSummary} (${ctx.gymBreakdown}) 깔끔하게 끝내신 거 소녀가 다 지켜보았사옵니다 🌸` },
             { text: `자극 들어간 ${ctx.targetMuscles} 부위 뭉치지 않게 어깨부터 천천히 풀어주시와요 🍵` }
           ]
         },
@@ -8556,8 +8637,9 @@ ${err.message}
       }).join('');
     }
 
-    // ---------- Flexible Indoor/Outdoor Cardio Mode (러닝머신 / 천국의 계단 / 야외 러닝, v4.7.03) ----------
+    // ---------- Flexible Indoor/Outdoor Cardio Mode (러닝머신 / 천국의 계단 / 야외 러닝, v4.7.03+) ----------
     const CARDIO_LABELS = { treadmill: '🏃‍♂️ 러닝머신', stair: '🪜 천국의 계단', outdoor: '🏃 야외 러닝' };
+    const CARDIO_SHORT_LABELS = { treadmill: '러닝머신', stair: '천국의 계단', outdoor: '야외 러닝' };
 
     function formatCardioDurationKo(mins) {
       const m = Math.max(0, Math.round(Number(mins) || 0));
@@ -8567,11 +8649,72 @@ ${err.message}
       return r > 0 ? `${h}시간 ${r}분` : `${h}시간`;
     }
 
+    function parseCardioDurationMins(durStr) {
+      if (durStr === null || durStr === undefined) return 0;
+      const s = String(durStr).trim();
+      if (!s) return 0;
+      const parts = s.replace(/[^\d:]/g, '').split(':').filter(Boolean);
+      if (parts.length === 3) {
+        const h = parseInt(parts[0], 10) || 0;
+        const m = parseInt(parts[1], 10) || 0;
+        const sec = parseInt(parts[2], 10) || 0;
+        return Math.max(1, Math.round(h * 60 + m + sec / 60));
+      }
+      if (parts.length === 2) {
+        const m = parseInt(parts[0], 10) || 0;
+        const sec = parseInt(parts[1], 10) || 0;
+        return Math.max(1, Math.round(m + sec / 60));
+      }
+      const n = parseInt(s.replace(/[^\d]/g, ''), 10);
+      return Number.isFinite(n) && n > 0 ? n : 0;
+    }
+
+    function inferCardioModeFromText(text, fallback) {
+      const t = String(text || '');
+      if (/트레드밀|러닝머신|실내\s*달리기|treadmill|indoor/i.test(t)) return 'treadmill';
+      if (/천국의\s*계단|스텝밀|계단\s*오르기|stair/i.test(t)) return 'stair';
+      if (/야외|달리기|러닝|running|outdoor|nike|nrc|지도|gps/i.test(t)) return 'outdoor';
+      return CARDIO_LABELS[fallback] ? fallback : 'outdoor';
+    }
+
+    function getTodayCardioBreakdown(dateStr) {
+      const todayStr = dateStr || getLocalDateString();
+      const entryId = 'cardio-' + todayStr;
+      const logs = Array.isArray(state.runningLogs) ? state.runningLogs : [];
+      const scannedEntries = logs.filter(r => r && r.date === todayStr && String(r.id || '') !== entryId);
+      const manualEntry = logs.find(r => r && r.id === entryId) || null;
+      const scannedMins = scannedEntries.reduce((sum, r) => sum + parseCardioDurationMins(r.duration), 0);
+      const scannedKcal = scannedEntries.reduce((sum, r) => sum + (Number(r.calories) || 0), 0);
+      const manualMins = manualEntry ? parseCardioDurationMins(manualEntry.duration) : 0;
+      const manualKcal = manualEntry ? (Number(manualEntry.calories) || 0) : 0;
+      return {
+        todayStr,
+        entryId,
+        scannedEntries,
+        manualEntry,
+        scannedMins,
+        scannedKcal,
+        manualMins,
+        manualKcal,
+        totalMins: scannedMins + manualMins,
+        totalKcal: scannedKcal + manualKcal
+      };
+    }
+
     function selectCardioMode(mode) {
-      state.cardioMode = CARDIO_LABELS[mode] ? mode : 'treadmill';
+      const nextMode = CARDIO_LABELS[mode] ? mode : 'treadmill';
+      state.cardioMode = nextMode;
       playBeep(640, 0.04);
-      if ((state.todayCardioMins || 0) > 0) {
-        upsertTodayCardioEntry(state.todayCardioMins, false);
+      const bd = getTodayCardioBreakdown();
+      if (bd.manualEntry && bd.manualMins > 0) {
+        upsertTodayCardioEntry(bd.manualMins, false);
+      } else if (bd.scannedEntries.length > 0) {
+        // 오늘 캡처 스캔 기록이 있으면 새 수동 기록을 만들지 않고 스캔 기록의 종목 태그만 갱신
+        const latestScanned = bd.scannedEntries[0];
+        latestScanned.cardioMode = nextMode;
+        if (state.latestRun && state.latestRun.id === latestScanned.id) {
+          state.latestRun.cardioMode = nextMode;
+        }
       }
       saveState(true);
       renderCardioModeUI();
@@ -8579,6 +8722,14 @@ ${err.message}
     }
 
     function renderCardioModeUI() {
+      const bd = getTodayCardioBreakdown();
+      // 오늘 스캔/수동 기록과 state.todayCardioMins를 항상 동기화
+      if (bd.totalMins > 0) {
+        state.todayCardioMins = bd.totalMins;
+      } else if (bd.scannedEntries.length === 0 && !bd.manualEntry && (state.todayCardioMins || 0) > 0) {
+        // legacy fallback: runningLogs 없이 todayCardioMins만 있는 경우 유지
+      }
+
       const mode = state.cardioMode || 'treadmill';
       ['treadmill', 'stair', 'outdoor'].forEach(k => {
         const b = document.getElementById('cardioBtn_' + k);
@@ -8588,39 +8739,58 @@ ${err.message}
           : 'py-1 rounded-lg text-[10px] font-bold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 text-center transition-all';
       });
       const titleEl = document.getElementById('cardioCheckTitle');
-      if (titleEl) titleEl.textContent = `오늘 유산소 완주 체크 (${CARDIO_LABELS[mode] || '유산소'})`;
+      if (titleEl) {
+        const syncedTag = bd.scannedEntries.length > 0 ? ' · 📷 캡처 연동' : '';
+        titleEl.textContent = `오늘 유산소 완주 체크 (${CARDIO_LABELS[mode] || '유산소'}${syncedTag})`;
+      }
 
-      const mins = Math.max(0, Number(state.todayCardioMins) || 0);
+      const mins = bd.totalMins > 0 ? bd.totalMins : Math.max(0, Number(state.todayCardioMins) || 0);
       const minEl = document.getElementById('cardioTodayMinsLabel');
       const kcalEl = document.getElementById('cardioTodayKcalLabel');
       if (minEl) minEl.textContent = formatCardioDurationKo(mins);
       if (kcalEl) {
-        const estKcal = Math.round(mins * (mode === 'stair' ? 9.5 : 8.0));
-        kcalEl.textContent = mins > 0 ? `(약 ${estKcal}kcal)` : '';
+        if (bd.scannedEntries.length > 0) {
+          const detail = bd.manualMins > 0
+            ? `📷 ${formatCardioDurationKo(bd.scannedMins)} + 수동 ${formatCardioDurationKo(bd.manualMins)} · ${bd.totalKcal}kcal`
+            : `📷 캡처 연동 · ${bd.scannedKcal}kcal`;
+          kcalEl.textContent = `(${detail})`;
+        } else {
+          const estKcal = Math.round(mins * (mode === 'stair' ? 9.5 : 8.0));
+          kcalEl.textContent = mins > 0 ? `(약 ${estKcal}kcal)` : '';
+        }
       }
     }
 
-    function upsertTodayCardioEntry(minutes, awardExp) {
+    function upsertTodayCardioEntry(manualMinutes, awardExp) {
       const mode = state.cardioMode || 'treadmill';
-      const label = mode === 'stair' ? '천국의 계단' : mode === 'treadmill' ? '러닝머신' : '야외 러닝';
+      const label = CARDIO_SHORT_LABELS[mode] || '러닝머신';
       const todayStr = getLocalDateString();
       const entryId = 'cardio-' + todayStr;
       if (!Array.isArray(state.runningLogs)) state.runningLogs = [];
 
-      if (minutes <= 0) {
+      const scannedToday = state.runningLogs.filter(r => r && r.date === todayStr && String(r.id || '') !== entryId);
+
+      if (manualMinutes <= 0) {
         state.runningLogs = state.runningLogs.filter(r => r && r.id !== entryId);
-        state.runDone = false;
-        if (state.latestRun && state.latestRun.id === entryId) {
-          state.latestRun = state.runningLogs[0] || null;
+        if (scannedToday.length > 0) {
+          state.runDone = true;
+          if (!state.latestRun || state.latestRun.id === entryId) {
+            state.latestRun = scannedToday[0];
+          }
+        } else {
+          state.runDone = false;
+          if (state.latestRun && state.latestRun.id === entryId) {
+            state.latestRun = state.runningLogs[0] || null;
+          }
         }
         return;
       }
 
-      const h = Math.floor(minutes / 60);
-      const m = minutes % 60;
+      const h = Math.floor(manualMinutes / 60);
+      const m = manualMinutes % 60;
       const durStr = h > 0 ? `${h}:${String(m).padStart(2, '0')}:00` : `${String(m).padStart(2, '0')}:00`;
-      const estKcal = Math.round(minutes * (mode === 'stair' ? 9.5 : 8.0));
-      const estDist = mode === 'stair' ? Number((minutes * 0.06).toFixed(2)) : Number((minutes * 0.11).toFixed(2));
+      const estKcal = Math.round(manualMinutes * (mode === 'stair' ? 9.5 : 8.0));
+      const estDist = mode === 'stair' ? Number((manualMinutes * 0.06).toFixed(2)) : Number((manualMinutes * 0.11).toFixed(2));
       const entry = {
         id: entryId,
         date: todayStr,
@@ -8629,29 +8799,56 @@ ${err.message}
         pace: mode === 'stair' ? '스텝밀' : "09'00\"",
         calories: estKcal,
         heartRate: 132,
-        steps: Math.round(minutes * (mode === 'stair' ? 65 : 135)),
-        source: label
+        steps: Math.round(manualMinutes * (mode === 'stair' ? 65 : 135)),
+        source: label,
+        cardioMode: mode
       };
       const idx = state.runningLogs.findIndex(r => r && r.id === entryId);
       if (idx >= 0) state.runningLogs[idx] = entry;
       else state.runningLogs.unshift(entry);
-      state.latestRun = entry;
+
+      // 오늘 실측 캡처 기록이 이미 있으면 상단 하이라이트(latestRun)는 실측 기록을 유지
+      if (scannedToday.length === 0) {
+        state.latestRun = entry;
+        state.runDist = estDist;
+      }
       state.runDone = true;
-      state.runDist = estDist;
       markWorkoutFocus('run');
       if (awardExp) addBondExp(50);
     }
 
     function adjustTodayCardioMinutes(delta) {
-      const prev = Math.max(0, Number(state.todayCardioMins) || 0);
-      const next = Math.max(0, Math.min(300, prev + delta));
-      state.todayCardioMins = next;
-      upsertTodayCardioEntry(next, prev === 0 && next > 0);
+      const bd = getTodayCardioBreakdown();
+      const hasScanned = bd.scannedEntries.length > 0;
+
+      // 캡처 기록만 있고 수동 추가 시간이 없을 때
+      if (hasScanned && bd.manualMins === 0) {
+        if (delta < 0) {
+          showFloatingToast('캡처 스캔 기록은 상단 ✏️ 직접입력에서 수정할 수 있어요', '📷');
+          return;
+        }
+        const ok = confirm(
+          `오늘 이미 캡처 스캔 기록(${formatCardioDurationKo(bd.scannedMins)})이 연동되어 있습니다.\n` +
+          `추가 유산소(+${formatCardioDurationKo(delta)})를 별도로 더 기록할까요?`
+        );
+        if (!ok) return;
+      }
+
+      const prevManual = bd.manualMins;
+      const nextManual = Math.max(0, Math.min(300, prevManual + delta));
+      const wasAnyDone = bd.totalMins > 0 || Boolean(state.runDone);
+
+      upsertTodayCardioEntry(nextManual, !wasAnyDone && nextManual > 0);
+      state.todayCardioMins = bd.scannedMins + nextManual;
       playBeep(delta > 0 ? 780 : 460, 0.06);
       saveState(true);
       syncUI();
-      if (next > 0) {
-        showFloatingToast(`${CARDIO_LABELS[state.cardioMode || 'treadmill']} ${formatCardioDurationKo(next)} 기록됨!`, '🔥');
+
+      if (nextManual > 0) {
+        const prefix = hasScanned ? '추가 유산소 ' : '';
+        showFloatingToast(`${prefix}${CARDIO_LABELS[state.cardioMode || 'treadmill']} ${formatCardioDurationKo(nextManual)} 기록됨!`, '🔥');
+      } else if (hasScanned) {
+        showFloatingToast(`수동 추가 시간을 초기화했어요 (캡처 ${formatCardioDurationKo(bd.scannedMins)} 유지)`, '↩️');
       } else {
         showFloatingToast('오늘 유산소 시간을 0분으로 초기화했어요', '↩️');
       }
@@ -10151,6 +10348,13 @@ ${err.message}
       if (parsed.source) {
         document.getElementById('ocrRunAppSource').value = parsed.source;
       }
+      const modeEl = document.getElementById('ocrRunCardioMode');
+      if (modeEl) {
+        const detectedMode = (parsed.cardioMode && CARDIO_LABELS[parsed.cardioMode])
+          ? parsed.cardioMode
+          : inferCardioModeFromText(`${rawText || ''} ${parsed.notes || ''} ${parsed.source || ''}`, state.cardioMode || 'outdoor');
+        modeEl.value = detectedMode;
+      }
       document.getElementById('runningResultModal').classList.remove('hidden');
     }
 
@@ -10163,6 +10367,8 @@ ${err.message}
       document.getElementById('ocrRunHeartRate').value = lr.heartRate || 130;
       document.getElementById('ocrRunSteps').value = lr.steps || 9206;
       document.getElementById('ocrRunAppSource').value = lr.source || "삼성헬스";
+      const modeEl = document.getElementById('ocrRunCardioMode');
+      if (modeEl) modeEl.value = (lr.cardioMode && CARDIO_LABELS[lr.cardioMode]) ? lr.cardioMode : (state.cardioMode || 'outdoor');
       document.getElementById('runSourceBadge').textContent = "수기 입력 / 수정";
       document.getElementById('runningResultModal').classList.remove('hidden');
       playBeep(700, 0.08);
@@ -10186,8 +10392,11 @@ ${err.message}
       const heartRate = parseInt(document.getElementById('ocrRunHeartRate').value, 10) || 135;
       const steps = parseInt(document.getElementById('ocrRunSteps').value, 10) || Math.round(dist * 1300);
       const source = document.getElementById('ocrRunAppSource').value || "삼성헬스";
+      const modeEl = document.getElementById('ocrRunCardioMode');
+      const cardioMode = (modeEl && CARDIO_LABELS[modeEl.value]) ? modeEl.value : (state.cardioMode || 'outdoor');
       const todayStr = getLocalDateString();
       const curTime = getKakaoTimeStr();
+      const wasRunDone = Boolean(state.runDone);
 
       const runEntry = {
         id: 'run-' + Date.now(),
@@ -10198,7 +10407,8 @@ ${err.message}
         calories: calories,
         heartRate: heartRate,
         steps: steps,
-        source: source
+        source: source,
+        cardioMode: cardioMode
       };
 
       state.latestRun = runEntry;
@@ -10206,10 +10416,17 @@ ${err.message}
       state.runningLogs.unshift(runEntry);
       state.runDone = true;
       state.runDist = dist;
+      state.cardioMode = cardioMode;
 
-      addBondExp(50);
-      saveState();
+      // 하단 유산소 위젯의 오늘 시간도 캡처 기록과 자동 동기화
+      const bd = getTodayCardioBreakdown(todayStr);
+      state.todayCardioMins = bd.totalMins > 0 ? bd.totalMins : (parseCardioDurationMins(duration) || Math.round(dist * 9));
+      markWorkoutFocus('run');
+
+      if (!wasRunDone) addBondExp(50);
+      saveState(true);
       renderRunningUI();
+      renderCardioModeUI();
 
       // Switch stage to Mio (running partner)
       setTrainerMode('mio', 'ev1');
@@ -10264,7 +10481,13 @@ ${err.message}
       if (calEl) calEl.textContent = `${lr.calories} kcal`;
       if (hrEl) hrEl.textContent = `${lr.heartRate} bpm`;
       if (stepEl) stepEl.textContent = `${Number(lr.steps || 0).toLocaleString()}보`;
-      if (srcEl) srcEl.textContent = lr.source || '삼성헬스';
+      if (srcEl) {
+        const srcName = lr.source || '삼성헬스';
+        const modeTag = (lr.cardioMode && CARDIO_SHORT_LABELS[lr.cardioMode] && CARDIO_SHORT_LABELS[lr.cardioMode] !== srcName)
+          ? ` · ${CARDIO_SHORT_LABELS[lr.cardioMode]}`
+          : '';
+        srcEl.textContent = srcName + modeTag;
+      }
       if (dateEl) dateEl.textContent = lr.date || '오늘';
       if (chkRun) chkRun.checked = Boolean(state.runDone);
     }
@@ -10307,12 +10530,52 @@ ${err.message}
       applyGymWeight(exKey, value);
     }
 
+    function rememberExerciseSetting(name, part, weightStr, reps) {
+      if (!name || !weightStr) return;
+      if (!state.exerciseSavedWeights || typeof state.exerciseSavedWeights !== 'object') {
+        state.exerciseSavedWeights = {};
+      }
+      const cleanReps = Number.isFinite(Number(reps)) && Number(reps) > 0 ? Number(reps) : null;
+      state.exerciseSavedWeights[name] = {
+        weight: weightStr,
+        ...(cleanReps ? { reps: cleanReps } : {}),
+        updatedAt: Date.now()
+      };
+      // 운동 목록 카탈로그의 기본값도 최신 설정으로 동기화
+      const info = findExerciseInfo(name, part || null);
+      if (info) {
+        info.defaultWeight = weightStr;
+        if (cleanReps) info.defaultReps = cleanReps;
+      }
+    }
+
+    function getSavedExerciseSetting(name, part = null) {
+      const saved = (state.exerciseSavedWeights && name) ? state.exerciseSavedWeights[name] : null;
+      const info = findExerciseInfo(name, part);
+      const fallbackReps = part === 'core' ? 30 : 20;
+      if (saved && saved.weight) {
+        const reps = Number.isFinite(Number(saved.reps)) && Number(saved.reps) > 0
+          ? Number(saved.reps)
+          : parseDefaultReps({ defaultWeight: saved.weight, defaultReps: info?.defaultReps }, fallbackReps);
+        return { weight: saved.weight, reps, defaultSets: info?.defaultSets };
+      }
+      if (info && info.defaultWeight) {
+        return {
+          weight: info.defaultWeight,
+          reps: parseDefaultReps(info, fallbackReps),
+          defaultSets: info.defaultSets
+        };
+      }
+      return null;
+    }
+
     function applyGymWeight(exKey, weightKg) {
       initGymRoutine();
       const ex = getGymItem(exKey);
       if (!ex) return;
       const curReps = ex.reps || 20;
       ex.weight = `${weightKg} × ${curReps}회`;
+      rememberExerciseSetting(ex.name, ex.part, ex.weight, curReps);
       syncLegacyGymFields();
       playBeep(680, 0.06);
       saveState();
@@ -10333,6 +10596,7 @@ ${err.message}
 
       const currentWeightOnly = (ex.weight || (ex.part === 'core' ? '맨몸' : '40kg')).split('×')[0].trim() || (ex.part === 'core' ? '맨몸' : '40kg');
       ex.weight = `${currentWeightOnly} × ${curReps}회`;
+      rememberExerciseSetting(ex.name, ex.part, ex.weight, curReps);
       syncLegacyGymFields();
 
       playBeep(delta > 0 ? 800 : 450, 0.06);
@@ -10454,11 +10718,15 @@ ${err.message}
       }
       if (!ex) return;
 
+      // 다른 운동으로 바꾸기 전에 현재 운동의 kg/횟수 설정을 기억해 둔다
+      if (ex.name && ex.weight) {
+        rememberExerciseSetting(ex.name, part, ex.weight, ex.reps);
+      }
       ex.name = value;
-      const info = findExerciseInfo(value, part);
-      if (info && info.defaultWeight) {
-        ex.weight = info.defaultWeight;
-        ex.reps = parseDefaultReps(info, part === 'core' ? 30 : 20);
+      const saved = getSavedExerciseSetting(value, part);
+      if (saved) {
+        ex.weight = saved.weight;
+        ex.reps = saved.reps;
       }
       syncLegacyGymFields();
       saveState();
@@ -10738,11 +11006,14 @@ ${err.message}
       initGymRoutine();
       const target = (state.gymRoutine.items || []).find(it => it.part === part);
       if (target) {
+        if (target.name && target.weight) {
+          rememberExerciseSetting(target.name, target.part || part, target.weight, target.reps);
+        }
         target.name = name;
-        const info = findExerciseInfo(name, part);
-        if (info && info.defaultWeight) {
-          target.weight = info.defaultWeight;
-          target.reps = parseDefaultReps(info, part === 'core' ? 30 : 20);
+        const saved = getSavedExerciseSetting(name, part);
+        if (saved) {
+          target.weight = saved.weight;
+          target.reps = saved.reps;
         }
         syncLegacyGymFields();
         saveState();
@@ -11215,13 +11486,14 @@ ${err.message}
       let picked = forcedName ? findExerciseInfo(forcedName, part) : catalog.find(e => !usedNames.has(e.name));
       if (!picked) picked = catalog[0] || { name: part === 'lower' ? '레그 프레스' : part === 'core' ? '플랭크' : '체스트 프레스', defaultWeight: part === 'core' ? '맨몸 × 30회' : '40kg × 20회' };
       const exName = forcedName || picked.name;
-      const defaultReps = parseDefaultReps(picked, part === 'core' ? 30 : 20);
+      const saved = getSavedExerciseSetting(exName, part);
+      const defaultReps = saved ? saved.reps : parseDefaultReps(picked, part === 'core' ? 30 : 20);
       const defaultSets = Number.isFinite(Number(picked.defaultSets)) ? Number(picked.defaultSets) : (part === 'core' ? 2 : 4);
       const newCard = normalizeGymItem({
         id: 'ex_' + Date.now() + '_' + Math.random().toString(36).slice(2, 5),
         part,
         name: exName,
-        weight: picked.defaultWeight || (part === 'core' ? `맨몸 × ${defaultReps}회` : `40kg × ${defaultReps}회`),
+        weight: (saved && saved.weight) || picked.defaultWeight || (part === 'core' ? `맨몸 × ${defaultReps}회` : `40kg × ${defaultReps}회`),
         reps: defaultReps,
         targetSets: defaultSets,
         sets: Array(defaultSets).fill(false)
@@ -11290,11 +11562,15 @@ ${err.message}
       const usedNames = new Set(gr.items.filter(it => it.id !== exId).map(it => it.name));
       const picked = catalog.find(e => !usedNames.has(e.name)) || catalog[0];
 
+      if (ex.name && ex.weight) {
+        rememberExerciseSetting(ex.name, ex.part, ex.weight, ex.reps);
+      }
       ex.part = newPart;
       if (picked) {
         ex.name = picked.name;
-        ex.reps = parseDefaultReps(picked, newPart === 'core' ? 30 : 20);
-        ex.weight = picked.defaultWeight || (newPart === 'core' ? `맨몸 × ${ex.reps}회` : `40kg × ${ex.reps}회`);
+        const saved = getSavedExerciseSetting(picked.name, newPart);
+        ex.reps = saved ? saved.reps : parseDefaultReps(picked, newPart === 'core' ? 30 : 20);
+        ex.weight = (saved && saved.weight) || picked.defaultWeight || (newPart === 'core' ? `맨몸 × ${ex.reps}회` : `40kg × ${ex.reps}회`);
         if (Number.isFinite(Number(picked.defaultSets))) {
           ex.targetSets = picked.defaultSets;
           ex.sets = Array(picked.defaultSets).fill(false);
@@ -12007,6 +12283,116 @@ ${err.message}
         try { showFloatingToast(`체중 반영 오류: ${err.message}`, '⚠️'); } catch(e){}
       } finally {
         closeOcrModal(); // Guaranteed to close even on unexpected error
+      }
+    }
+
+    async function handleInbodyCsvImport(e) {
+      const file = e && e.target && e.target.files ? e.target.files[0] : null;
+      if (!file) return;
+      try {
+        const pipe = window.OcrPipeline;
+        if (!pipe || typeof pipe.parseInbodyCsv !== 'function') {
+          showFloatingToast('CSV 파서 모듈을 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.', '⚠️');
+          return;
+        }
+
+        const buf = await file.arrayBuffer();
+        let text = new TextDecoder('utf-8').decode(buf);
+        // 한국어 Excel 저장 등으로 EUC-KR/CP949 인코딩인 경우 자동 폴백
+        if (text.includes('\uFFFD') || (!/체중|날짜|weight|date/i.test(text.split(/\r?\n/)[0] || ''))) {
+          try {
+            const alt = new TextDecoder('euc-kr').decode(buf);
+            if (/체중|날짜|weight|date/i.test(alt.split(/\r?\n/)[0] || '')) {
+              text = alt;
+            }
+          } catch (_) {}
+        }
+
+        const parsed = pipe.parseInbodyCsv(text);
+        if (!parsed.ok) {
+          showFloatingToast(parsed.errors[0] || '인바디 CSV 파싱에 실패했습니다.', '⚠️');
+          return;
+        }
+
+        const prevWeight = prevRealValue('weight');
+        const { merged, addedCount, updatedCount, latest } = pipe.mergeInbodyHistory(state.inbodyHistory, parsed.records);
+        state.inbodyHistory = merged;
+
+        if (latest) {
+          state.latestInbody = latest;
+          state.latestInBody = latest;
+          if (typeof latest.weight === 'number') {
+            state.weight = latest.weight;
+            const cw = document.getElementById('currentWeightInput');
+            if (cw) cw.value = state.weight;
+          }
+          if (typeof latest.fat === 'number') {
+            state.fat = latest.fat;
+            const cf = document.getElementById('currentFatInput');
+            if (cf) cf.value = state.fat;
+          }
+          if (typeof latest.inbodyScore === 'number') state.inbodyScore = latest.inbodyScore;
+          if (typeof latest.skeletalMuscle === 'number') state.skeletalMuscle = latest.skeletalMuscle;
+          if (typeof latest.bodyFatMass === 'number') state.bodyFatMass = latest.bodyFatMass;
+          if (typeof latest.bmr === 'number') state.bmr = latest.bmr;
+          if (typeof latest.visceralFatLevel === 'number') state.visceralFatLevel = latest.visceralFatLevel;
+          if (typeof latest.bmi === 'number') state.bmi = latest.bmi;
+          if (typeof latest.bodyWater === 'number') state.bodyWater = latest.bodyWater;
+          if (typeof latest.protein === 'number') state.protein = latest.protein;
+          if (typeof latest.mineral === 'number') state.mineral = latest.mineral;
+        }
+
+        renderInbodyCardUI();
+        try { updateMetrics(false); } catch (err) { console.warn(err); }
+
+        const isWed = (new Date().getDay() === 3);
+        if (addedCount > 0 || updatedCount > 0) {
+          try { addBondExp(isWed ? 40 : 20); } catch (_) {}
+        }
+
+        saveState(true);
+
+        const totalImported = parsed.records.length;
+        const summaryParts = [];
+        if (latest) {
+          if (typeof latest.weight === 'number') summaryParts.push(`체중 ${latest.weight}kg`);
+          if (typeof latest.skeletalMuscle === 'number') summaryParts.push(`골격근 ${latest.skeletalMuscle}kg`);
+          if (typeof latest.fat === 'number') summaryParts.push(`체지방 ${latest.fat}%`);
+          if (typeof latest.inbodyScore === 'number') summaryParts.push(`${latest.inbodyScore}점`);
+        }
+
+        const curTime = getKakaoTimeStr();
+        const deltaW = (typeof prevWeight === 'number' && latest && typeof latest.weight === 'number')
+          ? Math.round((latest.weight - prevWeight) * 10) / 10
+          : null;
+        const deltaTxt = deltaW !== null
+          ? ` (직전 대비 ${deltaW > 0 ? '+' : ''}${deltaW}kg)`
+          : '';
+        const countTag = totalImported > 1
+          ? `인바디 CSV ${totalImported}건 일괄 반영 (신규 ${addedCount} · 갱신 ${updatedCount})`
+          : `인바디 CSV 반영 완료 (${latest ? latest.date : ''})`;
+
+        if (Array.isArray(state.chatHistory)) {
+          state.chatHistory.push({
+            room: 'all',
+            sender: 'gemini',
+            name: '제미니',
+            text: `[📄 ${countTag}]\n${summaryParts.join(' · ')}${deltaTxt}\n오차 0% 원본 데이터로 정확하게 기록해 뒀어! 이 숫자는 거짓말 안 하니까 다음 측정까지 제대로 관리하자~ 🐾`,
+            time: curTime
+          });
+          try { renderChat(); } catch (_) {}
+        }
+        try { playBeep(900, 0.16); } catch (_) {}
+
+        const toastMsg = totalImported > 1
+          ? `인바디 CSV ${totalImported}건 반영 완료! (신규 ${addedCount} · 갱신 ${updatedCount})`
+          : `인바디 CSV 반영 완료! (${summaryParts.slice(0, 3).join(' · ')})`;
+        showFloatingToast(toastMsg, '📄');
+      } catch (err) {
+        console.error('handleInbodyCsvImport error:', err);
+        try { showFloatingToast(`CSV 불러오기 오류: ${err.message}`, '⚠️'); } catch (_) {}
+      } finally {
+        if (e && e.target) e.target.value = '';
       }
     }
 
@@ -13334,7 +13720,7 @@ ${sleepSummaryBlock}
 
         <div class="p-2.5 rounded-xl bg-[#22181d] border border-[#3b272f] text-[11px] text-[#e0cfca] space-y-1">
           <div class="flex items-center justify-between font-bold text-[#f29aa8]">
-            <span>현재 앱 버전: v4.8.00 (言の葉茶屋)</span>
+            <span>현재 앱 버전: v4.8.02 (言の葉茶屋)</span>
             <span id="updateReminderDayBadge" class="text-[10px] text-[#b89d97]">매주 수요일</span>
           </div>
           <div class="text-[10px] text-[#9e847e]">아래 <strong>요청문 복사</strong>를 눌러 에이전트에 붙여넣으면 즉시 업데이트가 시작됩니다.</div>
@@ -13485,9 +13871,17 @@ ${sleepSummaryBlock}
     let deferredPwaPrompt = null;
 
     if ('serviceWorker' in navigator) {
+      let swRefreshing = false;
+      const hadController = !!navigator.serviceWorker.controller;
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (!hadController || swRefreshing) return;
+        swRefreshing = true;
+        window.location.reload();
+      });
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js?v=4.0').then((reg) => {
+        navigator.serviceWorker.register('./sw.js?v=4.8.02').then((reg) => {
           console.log('Gemini Fit PWA Service Worker ready:', reg.scope);
+          reg.update().catch(() => {});
         }).catch((err) => {
           console.warn('PWA SW register error:', err);
         });

@@ -1,5 +1,5 @@
-// Gemini Fit Progressive Web App (PWA) Service Worker v4.8.00
-const CACHE_NAME = 'geminifit-pwa-v4.8.00';
+// Gemini Fit Progressive Web App (PWA) Service Worker v4.8.02
+const CACHE_NAME = 'geminifit-pwa-v4.8.02';
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();
