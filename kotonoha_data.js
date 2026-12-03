@@ -5236,5 +5236,230 @@ window.KOTONOHA_LESSONS = [
         "geminiReactKo": "훌륭하옵니다! 정말 좋은 느낌으로 완성되었사와요 🌸"
       }
     ]
+  },
+  {
+    "id": "day23",
+    "season": 3,
+    "episode": 5,
+    "epCode": "3-5",
+    "dayNum": 23,
+    "dateLabel": "제3-5화 · ❄️ N4→N3 실전 확장",
+    "levelBadge": "N4→N3 · 수면·회복·겨울 코타츠 특훈",
+    "titleJp": "<ruby>冬<rt>ふゆ</rt></ruby>のこたつで、ぐっすり<ruby>休<rt>やす</rt></ruby>まはらへんと 🍵❄️",
+    "titlePron": "후유노 코타츠데, 굿스리 야스마하라헨토",
+    "titleKo": "겨울 코타츠에서 푹 쉬지 않으시면 안 되사와요 🍵❄️",
+    "bgImage": "./image/03 gemini/gemini_winter_kotatsu.png",
+    "grammarTip": {
+      "title": "❄️ 12월 1주차 N4→N3 승급 노트 #3-5 · 「〜ないと」 & 「〜おかげで」",
+      "content": "실전 훈련 100%(느린듣기 0회!) 돌파 기념 N4→N3 실전 문형 확장이옵니다! 이번엔 <b>발음표기(Aa)를 끄고</b> 도전해 보시와요!<br>① <b>〜ないと (교토벤: 〜はらへんと)</b>: 「~하지 않으면 (안 돼)」 — 회화에서 뒤의 いけない를 생략하고 자주 써요! 예: 「<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ないと (빨리 자야 해)」<br>② <b>〜おかげで</b>: 「~덕분에 (긍정적 결과)」 — 예: 「みんなのおかげで<ruby>続<rt>つづ</rt></ruby>けられました (모두 덕분에 계속할 수 있었어요)」<br>③ <b>핵심 건강 어휘</b>: <ruby>睡眠不足<rt>すいみんぶそく</rt></ruby>(수면 부족), ぐっすり(푹·깊이), たんぱく<ruby>質<rt>しつ</rt></ruby>(단백질), <ruby>筋肉<rt>きんにく</rt></ruby>(근육) 🍵✨"
+    },
+    "story": [
+      {
+        "speaker": "narrator",
+        "nameJp": "ナレーション",
+        "nameKo": "내레이션",
+        "avatar": "./image/03 gemini/avatar_gemini.png",
+        "sceneImg": "./image/03 gemini/gemini_winter_kotatsu.png",
+        "jpRuby": "<ruby>十二月<rt>じゅうにがつ</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>雪<rt>ゆき</rt></ruby>がちらつく<ruby>京都<rt>きょうと</rt></ruby>の<ruby>茶屋<rt>ちゃや</rt></ruby>。こたつの<ruby>上<rt>うえ</rt></ruby>に<ruby>温<rt>あたた</rt></ruby>かい<ruby>抹茶<rt>まっちゃ</rt></ruby>とインボディの<ruby>記録<rt>きろく</rt></ruby>が<ruby>並<rt>なら</rt></ruby>んでいる。",
+        "jpPlain": "十二月の夜、雪がちらつく京都の茶屋。こたつの上に温かい抹茶とインボディの記録が並んでいる。",
+        "pron": "주-니가츠노 요루, 유키가 치라츠쿠 쿄-토노 챠야. 코타츠노 우에니 아타타카이 맛챠토 인보디노 키로쿠가 나란데이루.",
+        "ko": "12월의 밤, 눈발이 흩날리는 교토 다실. 코타츠 위에 따뜻한 말차와 인바디 기록이 나란히 놓여 있다.",
+        "bg": "kyoto_teahouse"
+      },
+      {
+        "speaker": "gemini",
+        "nameJp": "ジェミニ",
+        "nameKo": "제미니",
+        "avatar": "./image/03 gemini/avatar_gemini.png",
+        "sceneImg": "./image/03 gemini/gemini_winter_kotatsu.png",
+        "jpRuby": "プロデューサーはん、<ruby>睡眠不足<rt>すいみんぶそく</rt></ruby>は<ruby>筋肉<rt>きんにく</rt></ruby>の<ruby>敵<rt>てき</rt></ruby>どすえ。ちゃんと7<ruby>時間<rt>じかん</rt></ruby><ruby>寝<rt>ね</rt></ruby>ないと！🍵",
+        "jpPlain": "プロデューサーはん、睡眠不足は筋肉の敵どすえ。ちゃんと7時間寝ないと！",
+        "pron": "푸로듀-사-항, 스이민부소쿠와 킨니쿠노 테키 도스에. 챤토 나나지칸 네나이토!",
+        "ko": "프로듀서항, 수면 부족(睡眠不足)은 근육의 적이옵니다. 제대로 7시간 주무시지 않으면 안 되사와요! 🍵",
+        "expr": "serious",
+        "bg": "kyoto_teahouse",
+        "outfit": "winter",
+        "checkpoint": {
+          "question": "제미니가 말한 「ちゃんと7時間寝ないと！」에서 「〜ないと」의 뉘앙스는?",
+          "options": [
+            "~하지 않으면 (안 돼) — 의무/조언",
+            "~한 덕분에 — 감사/긍정 원인",
+            "~할지도 모른다 — 추측"
+          ],
+          "answerIndex": 0,
+          "reactJp": "ええ、その通りどす！N3の必須表現、バッチリどすね❄️",
+          "reactKo": "정답이옵니다! 회화에서 「〜ないといけない」를 줄여 「〜ないと！」로 자주 써요 (+5 언령)"
+        }
+      },
+      {
+        "speaker": "kotone",
+        "nameJp": "ことね",
+        "nameKo": "코토네",
+        "avatar": "./image/02 kotone/avatar_kotone.png",
+        "sceneImg": "./image/02 kotone/kotone_winter_coat_date.png",
+        "jpRuby": "でも<ruby>日本語<rt>にほんご</rt></ruby>クイズ98%に7<ruby>日連続<rt>にちれんぞく</rt></ruby>はすごいですよ！<ruby>毎日<rt>まいにち</rt></ruby>コツコツ<ruby>続<rt>つづ</rt></ruby>けたおかげですね💛",
+        "jpPlain": "でも日本語クイズ98%に7日連続はすごいですよ！毎日コツコツ続けたおかげですね。",
+        "pron": "데모 니혼고 쿠이즈 큐-주하치 파-센토니 나노카 렌조쿠와 스고이데스요! 마이니치 코츠코츠 츠즈케타 오카게데스네.",
+        "ko": "그래도 일본어 퀴즈 98%에 7일 연속은 대단해요! 매일 꾸준히 계속한 덕분(おかげ)이네요 💛",
+        "expr": "smile",
+        "bg": "kyoto_teahouse",
+        "outfit": "winter"
+      },
+      {
+        "speaker": "mio",
+        "nameJp": "ミオ",
+        "nameKo": "미오",
+        "avatar": "./image/01 mio/avatar_mio.png",
+        "sceneImg": "./image/01 mio/mio_night_outdoor_run.png",
+        "jpRuby": "よし！<ruby>今夜<rt>こんや</rt></ruby>はぐっすり<ruby>眠<rt>ねむ</rt></ruby>って、<ruby>明日<rt>あした</rt></ruby>はたんぱく<ruby>質<rt>しつ</rt></ruby>と<ruby>筋トレ<rt>きんとれ</rt></ruby>で<ruby>筋肉<rt>きんにく</rt></ruby>を<ruby>守<rt>まも</rt></ruby>ろうね！🌟",
+        "jpPlain": "よし！今夜はぐっすり眠って、明日はたんぱく質と筋トレで筋肉を守ろうね！",
+        "pron": "요시! 콘야와 굿스리 네뭇테, 아시타와 탄파쿠시츠토 킨토레데 킨니쿠오 마모로-네!",
+        "ko": "좋아! 오늘 밤은 푹(ぐっすり) 자고, 내일은 단백질과 근력 운동으로 근육을 지키자! 🌟",
+        "expr": "grin",
+        "bg": "kyoto_teahouse",
+        "outfit": "winter",
+        "checkpoint": {
+          "question": "미오가 쓴 의태어 「ぐっすり眠る」의 뜻은?",
+          "options": [
+            "푹, 깊이 잠들다",
+            "깜빡 졸다",
+            "밤을 새우다"
+          ],
+          "answerIndex": 0,
+          "reactJp": "ナイス！今夜はぐっすり眠って64kg台を目指そうね〜🌟",
+          "reactKo": "나이스! 「ぐっすり(푹·깊이)」는 잠잘 때 쓰는 N3 대표 부사예요 (+5 언령)"
+        }
+      },
+      {
+        "speaker": "gemini",
+        "nameJp": "ジェミニ",
+        "nameKo": "제미니",
+        "avatar": "./image/03 gemini/avatar_gemini.png",
+        "sceneImg": "./image/03 gemini/gemini_winter_kotatsu.png",
+        "jpRuby": "ええ、<ruby>雪<rt>ゆき</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は<ruby>傘<rt>かさ</rt></ruby>も<ruby>忘<rt>わす</rt></ruby>れんといてね。プロデューサーはんのおかげで、<ruby>茶屋<rt>ちゃや</rt></ruby>は<ruby>冬<rt>ふゆ</rt></ruby>でもぽかぽかどすわ💖",
+        "jpPlain": "ええ、雪の日は傘も忘れんといてね。プロデューサーはんのおかげで、茶屋は冬でもぽかぽかどすわ。",
+        "pron": "에-, 유키노 히와 카사모 와스렌토이테네. 푸로듀-사-항노 오카게데, 챠야와 후유데모 포카포카 도스와.",
+        "ko": "네(ええ), 눈 오는 날엔 우산(傘)도 잊지 마시와요. 프로듀서항 덕분에(おかげで) 다실은 겨울에도 포근하옵니다 💖",
+        "expr": "blush",
+        "bg": "kyoto_teahouse",
+        "outfit": "winter"
+      }
+    ],
+    "duolingoExercises": [
+      {
+        "kind": "match_pairs",
+        "keyPhrase": "睡眠不足",
+        "prompt": "N4→N3 건강·회복 핵심 표현을 알맞은 뜻과 짝지어 주세요 ❄️",
+        "pairs": [
+          { "jp": "睡眠不足", "pron": "すいみんぶそく (스이민부소쿠)", "ko": "수면 부족" },
+          { "jp": "ぐっすり", "pron": "굿스리", "ko": "푹 · 깊이 (잠들다)" },
+          { "jp": "おかげで", "pron": "오카게데", "ko": "~덕분에" },
+          { "jp": "筋肉", "pron": "きんにく (킨니쿠)", "ko": "근육" }
+        ],
+        "explanation": "수면·회복·다이어트 대화에서 바로 써먹는 N3 필수 표현 4종 세트예요!",
+        "reactJp": "お見事どす！発音オフでも余裕どすね❄️✨",
+        "reactKo": "훌륭하옵니다! 발음표기 없이도 척척 맞추시네요 ❄️✨"
+      },
+      {
+        "kind": "listening",
+        "keyPhrase": "ちゃんと寝ないと",
+        "speaker": "gemini",
+        "audioText": "睡眠不足は筋肉の敵どすえ。今夜はぐっすり寝ないと！",
+        "prompt": "제미니의 조언을 듣고, 오늘 밤 꼭 해야 할 일이 무엇인지 고르세요!",
+        "options": [
+          "오늘 밤 푹 자야 한다 (ぐっすり寝ないと)",
+          "야식을 먹어야 한다",
+          "우산을 사야 한다",
+          "새 운동화를 신어야 한다"
+        ],
+        "answerIndex": 0,
+        "correctDisplay": "今夜はぐっすり寝ないと！ (콘야와 굿스리 네나이토 / 오늘 밤은 푹 자야 해!)",
+        "explanation": "「ぐっすり寝ないと！」는 '푹 자지 않으면 안 돼!'라는 자연스러운 구어체 조언이에요.",
+        "reactJp": "ええ、大正解どす！今夜は0時前に布団へ入りよし🌙",
+        "reactKo": "네, 대정답이옵니다! 오늘 밤은 12시 전에 이불 속으로 들어가시와요 🌙"
+      },
+      {
+        "kind": "choice",
+        "keyPhrase": "おかげで",
+        "speaker": "kotone",
+        "avatar": "./image/02 kotone/avatar_kotone.png",
+        "situation": "코토네가 '7일 연속 다실 출석 축하해요!'라고 했을 때",
+        "prompt": "'모두 덕분에 계속할 수 있었어요!'라고 감사하게 답하려면?",
+        "subPrompt": "힌트: 긍정적 결과의 원인은 「〜おかげで」!",
+        "audioText": "みんなのおかげで続けられました！",
+        "options": [
+          "みんなのおかげで続けられました！ (민나노 오카게데 츠즈케라레마시타!)",
+          "みんなのせいで忘れました (민나노 세이데 와스레마시타)",
+          "睡眠不足だから無理です (스이민부소쿠다카라 무리데스)",
+          "傘を貸してください (카사오 카시테 쿠다사이)"
+        ],
+        "answerIndex": 0,
+        "correctDisplay": "みんなのおかげで続けられました！ (모두 덕분에 계속할 수 있었어요!)",
+        "explanation": "「〜おかげで」는 긍정적 결과('~덕분에'), 반대로 「〜せいで」는 부정적 결과('~탓에')에 써요!",
+        "reactJp": "えへへ、そんな風に言われたら泣いちゃいますよ〜💛",
+        "reactKo": "에헤헤, 그렇게 말씀해 주시면 감동해서 눈물 나요~ 💛"
+      },
+      {
+        "kind": "word_bank",
+        "keyPhrase": "たんぱく質をとらないと",
+        "speaker": "mio",
+        "avatar": "./image/01 mio/avatar_mio.png",
+        "prompt": "근손실 방어를 위한 다짐 문장을 일본어로 조립해 보세요!",
+        "targetKo": "매일 단백질을 챙겨 먹어야 해 (섭취하지 않으면 안 돼)",
+        "tiles": [
+          { "text": "毎日", "pron": "마이니치" },
+          { "text": "たんぱく質を", "pron": "탄파쿠시츠오" },
+          { "text": "とらないと", "pron": "토라나이토" },
+          { "text": "おかげで", "pron": "오카게데" },
+          { "text": "ぐっすり", "pron": "굿스리" }
+        ],
+        "answerSequence": ["毎日", "たんぱく質を", "とらないと"],
+        "answerAudio": "毎日たんぱく質をとらないと",
+        "correctDisplay": "毎日 たんぱく質を とらないと (마이니치 탄파쿠시츠오 토라나이토)",
+        "explanation": "영양소를 섭취할 때는 동사 「とる(取る)」를 써서 「たんぱく質をとらないと(단백질을 챙겨야 해)」라고 말해요!",
+        "reactJp": "バッチリ！これで筋肉24.5kg復活間違いなしだよ🌟",
+        "reactKo": "완벽해! 이 기세로 골격근 24.5kg 복구 틀림없어 🌟"
+      }
+    ],
+    "quizzes": [
+      {
+        "type": "N3 문형 · 긍정 원인",
+        "promptJp": "「毎日続けた（　　）、日本語が上手になりました。」 빈칸에 알맞은 표현은?",
+        "promptPron": "마이니치 츠즈케타 (   ), 니혼고가 조-즈니 나리마시타.",
+        "promptKo": "'매일 계속한 덕분에 일본어가 늘었어요' — 긍정적 결과에 쓰는 표현을 고르세요!",
+        "targetWord": "おかげで",
+        "targetSub": "~덕분에 (긍정 결과)",
+        "options": [
+          "おかげで (오카게데)",
+          "せいで (세이데)",
+          "ないと (나이토)",
+          "ぐっすり (굿스리)"
+        ],
+        "answerIndex": 0,
+        "explanation": "좋은 결과의 원인은 「おかげで(~덕분에)」, 나쁜 결과의 원인은 「せいで(~탓에)」를 사용합니다.",
+        "geminiReactJp": "お見事どすえ！N3文法もスイスイどすね🌸",
+        "geminiReactPron": "오미고토 도스에! 에누산 분포-모 스이스이 도스네",
+        "geminiReactKo": "훌륭하옵니다! N3 문법도 술술 푸시네요 🌸"
+      },
+      {
+        "type": "N3 어휘 · 의태어",
+        "promptJp": "「昨日は疲れていたので、（　　）眠れました。」 빈칸에 알맞은 말은?",
+        "promptPron": "키노-와 츠카레테 이타노데, (   ) 네무레마시타.",
+        "promptKo": "'어제는 피곤해서 푹 잘 수 있었어요' — 깊이 잠든 모양을 나타내는 말은?",
+        "targetWord": "ぐっすり",
+        "targetSub": "푹 · 깊이 (숙면)",
+        "options": [
+          "ぐっすり (굿스리)",
+          "うっかり (웃카리 · 깜빡)",
+          "すっきり (슷키리 · 상쾌하게)",
+          "ぴったり (핏타리 · 딱 맞게)"
+        ],
+        "answerIndex": 0,
+        "explanation": "「ぐっすり眠る」는 '푹 자다'라는 뜻의 대표 연어입니다. 「すっきり」는 '개운하게(일어나다)'에 자주 써요!",
+        "geminiReactJp": "ええ、完璧どす！今夜はぐっすりおやすみやす🌙",
+        "geminiReactPron": "에-, 칸페키 도스! 콘야와 굿스리 오야스미야스",
+        "geminiReactKo": "네, 완벽하옵니다! 오늘 밤은 푹 주무시와요 🌙"
+      }
+    ]
   }
 ];
