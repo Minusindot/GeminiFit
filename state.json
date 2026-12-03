@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-03T05:09:57.580Z",
+  "updatedAt": "2026-12-03T05:10:15.128Z",
   "lastActiveDate": "2026-12-03",
   "theme": "light",
   "weight": 65.3,
   "fat": 33.4,
-  "bondRank": 48,
-  "bondExp": 85,
-  "activeTrainer": "mio",
-  "activeMode": "mio",
-  "currentSituation": "ev1",
+  "bondRank": 49,
+  "bondExp": 0,
+  "activeTrainer": "gemini",
+  "activeMode": "gemini",
+  "currentSituation": "ev3",
   "absDone": false,
   "runDone": false,
   "runDist": 6.12,
   "rehab": [
-    false
+    true
   ],
   "rehabSets": 1,
   "meals": [
@@ -227,15 +227,15 @@
     "lower": {
       "id": "ex_upper2",
       "part": "lower",
-      "name": "힙 어브덕션",
-      "weight": "40kg × 20회",
+      "name": "레그 컬",
+      "weight": "25kg × 20회",
       "reps": 20,
       "targetSets": 4,
       "sets": [
-        false,
-        false,
-        false,
-        false
+        true,
+        true,
+        true,
+        true
       ]
     },
     "legRaise": {
@@ -280,15 +280,15 @@
       {
         "id": "ex_upper2",
         "part": "lower",
-        "name": "힙 어브덕션",
-        "weight": "40kg × 20회",
+        "name": "레그 컬",
+        "weight": "25kg × 20회",
         "reps": 20,
         "targetSets": 4,
         "sets": [
-          false,
-          false,
-          false,
-          false
+          true,
+          true,
+          true,
+          true
         ]
       },
       {
@@ -923,12 +923,22 @@
       "id": "gym-1796274596342",
       "date": "12/3",
       "fullDate": "2026-12-03",
-      "time": "오후 02:09",
+      "time": "오후 02:10",
       "performedItems": [
         {
           "id": "ex_upper1",
           "part": "upper",
           "name": "펙 덱 플라이",
+          "weight": "25kg × 20회",
+          "reps": 20,
+          "targetSets": 4,
+          "doneSets": 4,
+          "totalReps": 80
+        },
+        {
+          "id": "ex_upper2",
+          "part": "lower",
+          "name": "레그 컬",
           "weight": "25kg × 20회",
           "reps": 20,
           "targetSets": 4,
@@ -942,17 +952,17 @@
       "upper2Done": 0,
       "upper2Reps": 0,
       "upper2Name": "로우 머신",
-      "lowerDone": 0,
-      "lowerReps": 0,
-      "lowerName": "힙 어브덕션",
+      "lowerDone": 4,
+      "lowerReps": 80,
+      "lowerName": "레그 컬",
       "legRaiseDone": 0,
       "legRaiseReps": 0,
       "legRaiseTarget": 1,
       "crunchDone": 0,
       "crunchReps": 0,
       "crunchTarget": 2,
-      "totalSets": 4,
-      "totalReps": 80
+      "totalSets": 8,
+      "totalReps": 160
     }
   ],
   "kotonoha": {
@@ -2230,12 +2240,6 @@
     {
       "sender": "gemini",
       "name": "제미니",
-      "text": "프로듀서항, 손목 상태가 어떤지요? 어깨 뭉친 거 다 보여요.",
-      "room": "gemini"
-    },
-    {
-      "sender": "gemini",
-      "name": "제미니",
       "text": "오늘은 편심성 컬 3세트만 가볍게 하죠. 팔꿈치 힘줄은 무리하면 바로 재발해요.",
       "room": "gemini"
     },
@@ -2385,6 +2389,12 @@
       "sender": "mio",
       "name": "미오",
       "text": "수분 보충 나이스!! 오늘 벌써 물 3잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "2kg 덤벨 편심성 재활 1세트 완벽 클리어! 이리 손목 줘봐, 내가 부드럽게 마사지해 줄게. 🩹🐾",
+      "room": "all"
     }
   ]
 }
