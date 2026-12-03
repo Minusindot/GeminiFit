@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T05:13:24.880Z",
+  "updatedAt": "2026-12-03T12:01:56.320Z",
   "lastActiveDate": "2026-12-03",
   "theme": "light",
   "weight": 65.3,
   "fat": 33.4,
-  "bondRank": 49,
-  "bondExp": 20,
+  "bondRank": 50,
+  "bondExp": 50,
   "activeTrainer": "gemini",
   "activeMode": "gemini",
-  "currentSituation": "ev3",
+  "currentSituation": "ev5",
   "absDone": false,
-  "runDone": false,
-  "runDist": 6.12,
+  "runDone": true,
+  "runDist": 0.6,
   "rehab": [
     true
   ],
@@ -189,7 +189,7 @@
       "pcLastSeen": null,
       "pcHeartbeats": 0,
       "phoneFirstSeen": "14:08",
-      "phoneLastSeen": "14:08",
+      "phoneLastSeen": "21:01",
       "lateNightPc": false,
       "lateNightPhone": false,
       "lateNightLast": null
@@ -257,11 +257,11 @@
       "reps": 50,
       "targetSets": 2,
       "sets": [
-        false,
-        false
+        true,
+        true
       ]
     },
-    "allDone": false,
+    "allDone": true,
     "items": [
       {
         "id": "ex_upper1",
@@ -310,8 +310,8 @@
         "reps": 50,
         "targetSets": 2,
         "sets": [
-          false,
-          false
+          true,
+          true
         ]
       }
     ]
@@ -923,7 +923,7 @@
       "id": "gym-1796274596342",
       "date": "12/3",
       "fullDate": "2026-12-03",
-      "time": "오후 02:13",
+      "time": "오후 09:01",
       "performedItems": [
         {
           "id": "ex_upper1",
@@ -954,6 +954,16 @@
           "targetSets": 1,
           "doneSets": 1,
           "totalReps": 50
+        },
+        {
+          "id": "ex_core2",
+          "part": "core",
+          "name": "크런치",
+          "weight": "맨몸 × 50회",
+          "reps": 50,
+          "targetSets": 2,
+          "doneSets": 2,
+          "totalReps": 100
         }
       ],
       "upper1Done": 4,
@@ -968,11 +978,11 @@
       "legRaiseDone": 1,
       "legRaiseReps": 50,
       "legRaiseTarget": 1,
-      "crunchDone": 0,
-      "crunchReps": 0,
+      "crunchDone": 2,
+      "crunchReps": 100,
       "crunchTarget": 2,
-      "totalSets": 9,
-      "totalReps": 210
+      "totalSets": 11,
+      "totalReps": 310
     }
   ],
   "kotonoha": {
@@ -1175,7 +1185,8 @@
     "d_2026-11-29_pro": true,
     "d_2026-12-01_work": true,
     "w_2026-12-02_rehab": true,
-    "d_2026-12-01_water": true
+    "d_2026-12-01_water": true,
+    "d_2026-12-03_work": true
   },
   "latestInbody": null,
   "inbodyHistory": [
@@ -1226,17 +1237,28 @@
     }
   ],
   "latestRun": {
-    "id": "run-1796118979845",
-    "date": "2026-12-01",
-    "distance": 6.12,
-    "duration": "55:36",
-    "pace": "09'04\"",
-    "calories": 428,
-    "heartRate": 118,
-    "steps": 7246,
-    "source": "삼성헬스"
+    "id": "cardio-2026-12-03",
+    "date": "2026-12-03",
+    "distance": 0.6,
+    "duration": "10:00",
+    "pace": "스텝밀",
+    "calories": 95,
+    "heartRate": 132,
+    "steps": 650,
+    "source": "천국의 계단"
   },
   "runningLogs": [
+    {
+      "id": "cardio-2026-12-03",
+      "date": "2026-12-03",
+      "distance": 0.6,
+      "duration": "10:00",
+      "pace": "스텝밀",
+      "calories": 95,
+      "heartRate": 132,
+      "steps": 650,
+      "source": "천국의 계단"
+    },
     {
       "id": "run-1796118979845",
       "date": "2026-12-01",
@@ -2254,10 +2276,10 @@
       "mealLogs": [],
       "mealKcal": 0,
       "mealProtein": 0,
-      "runDone": false,
+      "runDone": true,
       "absDone": false,
       "rehabDone": 1,
-      "gymDone": false,
+      "gymDone": true,
       "teaLog": {
         "water": 0,
         "matcha": 0,
@@ -2274,54 +2296,20 @@
       "conditionNote": "",
       "autoArchived": false,
       "latestRun": {
-        "id": "run-1796118979845",
-        "date": "2026-12-01",
-        "distance": 6.12,
-        "duration": "55:36",
-        "pace": "09'04\"",
-        "calories": 428,
-        "heartRate": 118,
-        "steps": 7246,
-        "source": "삼성헬스"
+        "id": "cardio-2026-12-03",
+        "date": "2026-12-03",
+        "distance": 0.6,
+        "duration": "10:00",
+        "pace": "스텝밀",
+        "calories": 95,
+        "heartRate": 132,
+        "steps": 650,
+        "source": "천국의 계단"
       },
-      "lastUpdated": "2026-12-03T05:10:37.102Z"
+      "lastUpdated": "2026-12-03T12:01:54.350Z"
     }
   },
   "chatHistory": [
-    {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "소녀가 직접 손목 풀어드릴게요. 힘 빼고 맡겨요. ...자, 이렇게 천천히.",
-      "room": "gemini"
-    },
-    {
-      "sender": "user",
-      "name": "프로듀서",
-      "text": "끝까지 버텨볼게! 💪",
-      "room": "gemini"
-    },
-    {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "훗, 의지는 가상해요. 하지만 자세가 흔들리면 소용없어요.",
-      "room": "gemini"
-    },
-    {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "좋아요. 소녀가 목소리 카운트해드릴게요. 하나, 둘... 힘 빼지 말고!",
-      "room": "gemini"
-    },
-    {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "아프지 않고 꾸준히 하는 것, 그게 소녀가 가르치는 재활의 핵심이라지요 🐾",
-      "room": "gemini"
-    },
-    {
-      "sender": "user",
-      "text": "[음료 기록] 단백질 음료 🥛 1잔을 챙겨 마셨어!"
-    },
     {
       "sender": "gemini",
       "name": "제미니",
@@ -2446,6 +2434,42 @@
       "name": "제미니 · 코토네 · 미오",
       "text": "⚡ [오후 02:10 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"6.12km 러닝 완주 확인! 🌟 땀 흠뻑 흘리고 진짜 멋있다 프로듀서! 수분 보충 꼭 챙겨줘!\"\n\n🐾 제미니: \"기록 갱신을 확인했사옵니다 🍵 목표 52kg까지 소녀와 함께 정갈하게 달려보시와요, 프로듀서님 🐾\"",
       "room": "all"
+    },
+    {
+      "sender": "dual",
+      "name": "제미니 · 코토네 · 미오",
+      "text": "⚡ [오후 09:01 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"0.6km 러닝 완주 확인! 🌟 땀 흠뻑 흘리고 진짜 멋있다 프로듀서! 수분 보충 꼭 챙겨줘!\"\n\n🐾 제미니: \"헬스장 풀코스 완주라니 참으로 훌륭하옵니다! 🌸 근성 하나는 정말 멋지시와요, 프로듀서님 🐾\"",
+      "room": "all"
+    },
+    {
+      "sender": "system",
+      "name": "기록 동기화",
+      "text": "🔄 오후 09:01 동기화 완료 · 65.3kg · 펙 덱 플라이 · 레그 컬 · 캡틴스 체어 레그레이즈",
+      "room": "gemini"
+    },
+    {
+      "sender": "system",
+      "name": "에피소드",
+      "text": "🎬 🌙 야경 산책 초대",
+      "room": "gemini"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "프로듀서항, 오늘 밤 시간 있으신가요? 소녀가 야경 명소 하나 알려드릴게요.",
+      "room": "gemini"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "조용한 다실 뒤뜰에서 도시 불빛을 보며 걷는 산책. 공복 시간에 산책하면 지방이 불타는 건 아시지요?",
+      "room": "gemini"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "소녀는 사람 많은 곳보다 조용한 곳이 좋아요... 프로듀서항과라면 어디든 같이 가고 싶지만요.",
+      "room": "gemini"
     }
   ]
 }
