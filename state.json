@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T11:05:12.101Z",
-  "lastActiveDate": "2026-12-02",
+  "updatedAt": "2026-12-03T05:09:57.580Z",
+  "lastActiveDate": "2026-12-03",
   "theme": "light",
   "weight": 65.3,
   "fat": 33.4,
@@ -8,7 +8,7 @@
   "bondExp": 85,
   "activeTrainer": "mio",
   "activeMode": "mio",
-  "currentSituation": "ev5",
+  "currentSituation": "ev1",
   "absDone": false,
   "runDone": false,
   "runDist": 6.12,
@@ -183,6 +183,16 @@
       "lateNightPc": false,
       "lateNightPhone": true,
       "lateNightLast": "00:06"
+    },
+    "2026-12-03": {
+      "pcFirstSeen": null,
+      "pcLastSeen": null,
+      "pcHeartbeats": 0,
+      "phoneFirstSeen": "14:08",
+      "phoneLastSeen": "14:08",
+      "lateNightPc": false,
+      "lateNightPhone": false,
+      "lateNightLast": null
     }
   },
   "gymRoutine": {
@@ -194,10 +204,10 @@
       "reps": 20,
       "targetSets": 4,
       "sets": [
-        false,
-        false,
-        false,
-        false
+        true,
+        true,
+        true,
+        true
       ]
     },
     "upper2": {
@@ -261,10 +271,10 @@
         "reps": 20,
         "targetSets": 4,
         "sets": [
-          false,
-          false,
-          false,
-          false
+          true,
+          true,
+          true,
+          true
         ]
       },
       {
@@ -908,6 +918,41 @@
       "crunchTarget": 2,
       "totalSets": 11,
       "totalReps": 310
+    },
+    {
+      "id": "gym-1796274596342",
+      "date": "12/3",
+      "fullDate": "2026-12-03",
+      "time": "오후 02:09",
+      "performedItems": [
+        {
+          "id": "ex_upper1",
+          "part": "upper",
+          "name": "펙 덱 플라이",
+          "weight": "25kg × 20회",
+          "reps": 20,
+          "targetSets": 4,
+          "doneSets": 4,
+          "totalReps": 80
+        }
+      ],
+      "upper1Done": 4,
+      "upper1Reps": 80,
+      "upper1Name": "펙 덱 플라이",
+      "upper2Done": 0,
+      "upper2Reps": 0,
+      "upper2Name": "로우 머신",
+      "lowerDone": 0,
+      "lowerReps": 0,
+      "lowerName": "힙 어브덕션",
+      "legRaiseDone": 0,
+      "legRaiseReps": 0,
+      "legRaiseTarget": 1,
+      "crunchDone": 0,
+      "crunchReps": 0,
+      "crunchTarget": 2,
+      "totalSets": 4,
+      "totalReps": 80
     }
   ],
   "kotonoha": {
@@ -2150,6 +2195,35 @@
         "source": "삼성헬스"
       },
       "lastUpdated": "2026-12-01T09:56:25.924Z"
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "weight": 65.3,
+      "fat": 33.4,
+      "mealsDone": 0,
+      "mealPhotosCount": 0,
+      "mealLogs": [],
+      "mealKcal": 0,
+      "mealProtein": 0,
+      "runDone": false,
+      "absDone": false,
+      "rehabDone": 0,
+      "gymDone": false,
+      "teaLog": {
+        "water": 0,
+        "matcha": 0,
+        "espresso": 0,
+        "tea": 0
+      },
+      "teaTimes": {
+        "water": [],
+        "matcha": [],
+        "espresso": [],
+        "tea": []
+      },
+      "conditionTags": [],
+      "conditionNote": "",
+      "autoArchived": true
     }
   },
   "chatHistory": [
