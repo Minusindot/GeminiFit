@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-03T12:02:37.713Z",
-  "lastActiveDate": "2026-12-03",
+  "updatedAt": "2026-12-04T05:16:39.818Z",
+  "lastActiveDate": "2026-12-04",
   "theme": "light",
-  "weight": 65.3,
-  "fat": 33.4,
+  "weight": 65.6,
+  "fat": 33.7,
   "bondRank": 51,
-  "bondExp": 50,
+  "bondExp": 90,
   "activeTrainer": "gemini",
   "activeMode": "gemini",
-  "currentSituation": "ev14",
+  "currentSituation": "ev1",
   "absDone": false,
-  "runDone": true,
+  "runDone": false,
   "runDist": 0.6,
   "rehab": [
-    true
+    false
   ],
   "rehabSets": 1,
   "meals": [
@@ -23,23 +23,16 @@
   ],
   "mealLogs": [],
   "teaLog": {
-    "water": 2,
+    "water": 0,
     "matcha": 0,
-    "espresso": 1,
-    "tea": 1
+    "espresso": 0,
+    "tea": 0
   },
   "teaTimes": {
-    "water": [
-      "21:02",
-      "21:02"
-    ],
+    "water": [],
     "matcha": [],
-    "espresso": [
-      "21:02"
-    ],
-    "tea": [
-      "21:02"
-    ]
+    "espresso": [],
+    "tea": []
   },
   "conditionTags": [],
   "conditionNote": "",
@@ -196,7 +189,17 @@
       "pcLastSeen": null,
       "pcHeartbeats": 0,
       "phoneFirstSeen": "14:08",
-      "phoneLastSeen": "21:01",
+      "phoneLastSeen": "23:02",
+      "lateNightPc": false,
+      "lateNightPhone": false,
+      "lateNightLast": null
+    },
+    "2026-12-04": {
+      "pcFirstSeen": null,
+      "pcLastSeen": null,
+      "pcHeartbeats": 0,
+      "phoneFirstSeen": "14:15",
+      "phoneLastSeen": "14:15",
       "lateNightPc": false,
       "lateNightPhone": false,
       "lateNightLast": null
@@ -211,10 +214,10 @@
       "reps": 20,
       "targetSets": 4,
       "sets": [
-        true,
-        true,
-        true,
-        true
+        false,
+        false,
+        false,
+        false
       ]
     },
     "upper2": {
@@ -239,10 +242,10 @@
       "reps": 20,
       "targetSets": 4,
       "sets": [
-        true,
-        true,
-        true,
-        true
+        false,
+        false,
+        false,
+        false
       ]
     },
     "legRaise": {
@@ -253,7 +256,7 @@
       "reps": 50,
       "targetSets": 1,
       "sets": [
-        true
+        false
       ]
     },
     "crunch": {
@@ -264,11 +267,11 @@
       "reps": 50,
       "targetSets": 2,
       "sets": [
-        true,
-        true
+        false,
+        false
       ]
     },
-    "allDone": true,
+    "allDone": false,
     "items": [
       {
         "id": "ex_upper1",
@@ -278,10 +281,10 @@
         "reps": 20,
         "targetSets": 4,
         "sets": [
-          true,
-          true,
-          true,
-          true
+          false,
+          false,
+          false,
+          false
         ]
       },
       {
@@ -292,10 +295,10 @@
         "reps": 20,
         "targetSets": 4,
         "sets": [
-          true,
-          true,
-          true,
-          true
+          false,
+          false,
+          false,
+          false
         ]
       },
       {
@@ -306,7 +309,7 @@
         "reps": 50,
         "targetSets": 1,
         "sets": [
-          true
+          false
         ]
       },
       {
@@ -317,8 +320,8 @@
         "reps": 50,
         "targetSets": 2,
         "sets": [
-          true,
-          true
+          false,
+          false
         ]
       }
     ]
@@ -992,6 +995,263 @@
       "totalReps": 310
     }
   ],
+  "exerciseSavedWeights": {},
+  "exerciseList": {
+    "upper": [
+      {
+        "name": "펙 덱 플라이",
+        "muscle": "가슴 고립",
+        "defaultWeight": "25kg × 20회",
+        "category": "push"
+      },
+      {
+        "name": "체스트 프레스",
+        "muscle": "가슴/삼두",
+        "defaultWeight": "40kg × 20회",
+        "category": "push"
+      },
+      {
+        "name": "시티드 케이블 로우",
+        "muscle": "등/광배",
+        "defaultWeight": "35kg × 20회",
+        "category": "pull"
+      },
+      {
+        "name": "랫 풀 다운",
+        "muscle": "등/이두",
+        "defaultWeight": "35kg × 20회",
+        "category": "pull"
+      },
+      {
+        "name": "인클라인 덤벨 프레스",
+        "muscle": "윗가슴",
+        "defaultWeight": "14kg × 20회",
+        "category": "push"
+      },
+      {
+        "name": "벤치 프레스",
+        "muscle": "가슴 전반",
+        "defaultWeight": "40kg × 20회",
+        "category": "push"
+      },
+      {
+        "name": "덤벨 숄더 프레스",
+        "muscle": "어깨/전면",
+        "defaultWeight": "10kg × 20회",
+        "category": "push"
+      },
+      {
+        "name": "사이드 레터럴 레이즈",
+        "muscle": "어깨/측면",
+        "defaultWeight": "5kg × 20회",
+        "category": "push"
+      },
+      {
+        "name": "케이블 트라이셉스 푸시다운",
+        "muscle": "삼두",
+        "defaultWeight": "25kg × 20회",
+        "category": "push"
+      },
+      {
+        "name": "로우 머신",
+        "muscle": "상체 전반",
+        "defaultWeight": "20kg × 20회",
+        "category": "push",
+        "custom": true
+      },
+      {
+        "name": "바이셉스 덤벨 컬",
+        "muscle": "이두",
+        "defaultWeight": "8kg × 20회",
+        "category": "pull"
+      },
+      {
+        "name": "어시스트 풀업",
+        "muscle": "등/광배",
+        "defaultWeight": "-30kg × 15회",
+        "category": "pull"
+      },
+      {
+        "name": "푸시업",
+        "muscle": "가슴/코어",
+        "defaultWeight": "맨몸 × 20회",
+        "category": "push"
+      },
+      {
+        "name": "딥스",
+        "muscle": "아랫가슴/삼두",
+        "defaultWeight": "맨몸 × 15회",
+        "category": "push"
+      },
+      {
+        "name": "EZ바",
+        "muscle": "상완이두근",
+        "defaultWeight": "10kg",
+        "category": "push",
+        "custom": true
+      }
+    ],
+    "lower": [
+      {
+        "name": "레그 컬",
+        "muscle": "햄스트링",
+        "defaultWeight": "25kg × 20회",
+        "category": "hamstring"
+      },
+      {
+        "name": "시티드 레그 프레스",
+        "muscle": "하체 전반",
+        "defaultWeight": "45kg 20회",
+        "category": "quad",
+        "custom": true
+      },
+      {
+        "name": "힙 어브덕션",
+        "muscle": "둔근/내전근",
+        "defaultWeight": "40kg × 20회",
+        "category": "glute"
+      },
+      {
+        "name": "V 스쿼트",
+        "muscle": "엉덩이(둔근), 햄스트링(허벅지 뒤쪽)",
+        "defaultWeight": "20회 × 4세트",
+        "category": "quad",
+        "custom": true
+      },
+      {
+        "name": "레그 익스텐션",
+        "muscle": "대퇴사두 고립",
+        "defaultWeight": "35kg × 20회",
+        "category": "quad"
+      },
+      {
+        "name": "워킹 런지",
+        "muscle": "둔근/햄스트링",
+        "defaultWeight": "덤벨 6kg × 20보",
+        "category": "glute"
+      },
+      {
+        "name": "레그 프레스",
+        "muscle": "대퇴사두/둔근",
+        "defaultWeight": "80kg × 20회",
+        "category": "quad"
+      },
+      {
+        "name": "바벨 스쿼트",
+        "muscle": "하체 전반",
+        "defaultWeight": "50kg × 20회",
+        "category": "quad"
+      },
+      {
+        "name": "덤벨 고블릿 스쿼트",
+        "muscle": "대퇴/둔근",
+        "defaultWeight": "16kg × 20회",
+        "category": "quad"
+      },
+      {
+        "name": "루마니안 데드리프트",
+        "muscle": "햄스트링/기립근",
+        "defaultWeight": "40kg × 15회",
+        "category": "hamstring"
+      },
+      {
+        "name": "카프 레이즈",
+        "muscle": "종아리",
+        "defaultWeight": "맨몸/35kg × 25회",
+        "category": "calf"
+      }
+    ],
+    "core": [
+      {
+        "name": "캡틴스 체어 레그레이즈",
+        "muscle": "하복부 고립",
+        "defaultWeight": "맨몸 × 50회",
+        "defaultReps": 50,
+        "defaultSets": 1,
+        "category": "core"
+      },
+      {
+        "name": "크런치",
+        "muscle": "상복부 수축",
+        "defaultWeight": "맨몸 × 50회",
+        "defaultReps": 50,
+        "defaultSets": 2,
+        "category": "core"
+      },
+      {
+        "name": "행잉 레그레이즈",
+        "muscle": "하복부/코어",
+        "defaultWeight": "맨몸 × 15회",
+        "defaultReps": 15,
+        "defaultSets": 3,
+        "category": "core"
+      },
+      {
+        "name": "케이블 크런치",
+        "muscle": "상복부 중량",
+        "defaultWeight": "25kg × 20회",
+        "defaultReps": 20,
+        "defaultSets": 3,
+        "category": "core"
+      },
+      {
+        "name": "바이시클 크런치",
+        "muscle": "전복부/복사근",
+        "defaultWeight": "맨몸 × 30회",
+        "defaultReps": 30,
+        "defaultSets": 3,
+        "category": "core"
+      },
+      {
+        "name": "러시안 트위스트",
+        "muscle": "복사근",
+        "defaultWeight": "맨몸 × 30회",
+        "defaultReps": 30,
+        "defaultSets": 3,
+        "category": "core"
+      },
+      {
+        "name": "플랭크",
+        "muscle": "코어 전면",
+        "defaultWeight": "맨몸 × 60초",
+        "defaultReps": 60,
+        "defaultSets": 3,
+        "category": "core"
+      },
+      {
+        "name": "사이드 플랭크",
+        "muscle": "복사근/측면",
+        "defaultWeight": "맨몸 × 45초",
+        "defaultReps": 45,
+        "defaultSets": 2,
+        "category": "core"
+      },
+      {
+        "name": "데드버그",
+        "muscle": "심부 코어",
+        "defaultWeight": "맨몸 × 20회",
+        "defaultReps": 20,
+        "defaultSets": 3,
+        "category": "core"
+      },
+      {
+        "name": "백 익스텐션",
+        "muscle": "척추기립근",
+        "defaultWeight": "맨몸 × 20회",
+        "defaultReps": 20,
+        "defaultSets": 3,
+        "category": "core"
+      },
+      {
+        "name": "AB 휠 롤아웃",
+        "muscle": "전코어",
+        "defaultWeight": "맨몸 × 15회",
+        "defaultReps": 15,
+        "defaultSets": 3,
+        "category": "core"
+      }
+    ]
+  },
   "kotonoha": {
     "coins": 3555,
     "kotodama": 1799,
@@ -1197,7 +1457,28 @@
     "d_2026-12-03_work": true,
     "d_2026-12-03_pro": true
   },
-  "latestInbody": null,
+  "latestInbody": {
+    "date": "2026-12-03",
+    "time": "오후 01:57",
+    "measuredAt": "2026-12-03 13:57:53",
+    "device": "InBody270",
+    "weight": 65.6,
+    "fat": 33.7,
+    "skeletalMuscle": 24.1,
+    "smm": 24.1,
+    "bodyFatMass": 22.1,
+    "fatMass": 22.1,
+    "inbodyScore": 61,
+    "score": 61,
+    "bmr": 1310,
+    "bmi": 25.3,
+    "visceralFatLevel": 9,
+    "whr": 0.89,
+    "bodyWater": 31.8,
+    "protein": 8.7,
+    "mineral": 3.02,
+    "source": "inbody-csv"
+  },
   "inbodyHistory": [
     {
       "date": "2026-10-25",
@@ -1243,6 +1524,28 @@
       "score": 62,
       "smm": 25.2,
       "bmr": 1310
+    },
+    {
+      "date": "2026-12-03",
+      "time": "오후 01:57",
+      "measuredAt": "2026-12-03 13:57:53",
+      "device": "InBody270",
+      "weight": 65.6,
+      "fat": 33.7,
+      "skeletalMuscle": 24.1,
+      "smm": 24.1,
+      "bodyFatMass": 22.1,
+      "fatMass": 22.1,
+      "inbodyScore": 61,
+      "score": 61,
+      "bmr": 1310,
+      "bmi": 25.3,
+      "visceralFatLevel": 9,
+      "whr": 0.89,
+      "bodyWater": 31.8,
+      "protein": 8.7,
+      "mineral": 3.02,
+      "source": "inbody-csv"
     }
   ],
   "latestRun": {
@@ -2278,8 +2581,8 @@
     },
     "2026-12-03": {
       "date": "2026-12-03",
-      "weight": 65.3,
-      "fat": 33.4,
+      "weight": 65.6,
+      "fat": 33.7,
       "mealsDone": 0,
       "mealPhotosCount": 0,
       "mealLogs": [],
@@ -2322,37 +2625,10 @@
         "steps": 650,
         "source": "천국의 계단"
       },
-      "lastUpdated": "2026-12-03T12:02:37.713Z"
+      "lastUpdated": "2026-12-03T14:02:05.024Z"
     }
   },
   "chatHistory": [
-    {
-      "sender": "mio",
-      "name": "미오",
-      "text": "수분 보충 나이스!! 오늘 벌써 물 1잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
-    },
-    {
-      "sender": "user",
-      "text": "[음료 기록] 커피 ☕ 1잔을 챙겨 마셨어!"
-    },
-    {
-      "sender": "kotone",
-      "name": "코토네",
-      "text": "와아~ 시원하고 향긋한 커피! 카페인으로 대사율도 팍팍 올리고 역시 프로듀서님 최고예요~! ☕💛"
-    },
-    {
-      "sender": "user",
-      "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
-    },
-    {
-      "sender": "mio",
-      "name": "미오",
-      "text": "수분 보충 나이스!! 오늘 벌써 물 2잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
-    },
-    {
-      "sender": "user",
-      "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
-    },
     {
       "sender": "mio",
       "name": "미오",
@@ -2480,6 +2756,42 @@
       "name": "제미니 · 코토네 · 미오",
       "text": "⚡ [오후 09:02 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"0.6km 러닝 완주 확인! 🌟 땀 흠뻑 흘리고 진짜 멋있다 프로듀서! 수분 보충 꼭 챙겨줘!\"\n\n🐾 제미니: \"헬스장 풀코스 완주라니 참으로 훌륭하옵니다! 🌸 근성 하나는 정말 멋지시와요, 프로듀서님 🐾\"",
       "room": "all"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "[📄 인바디 CSV 반영 완료 (2026-12-03)]\n체중 65.6kg · 골격근 24.1kg · 체지방 33.7% · 61점 (직전 대비 +0.3kg)\n오차 0% 원본 데이터로 정확하게 기록해 뒀어! 이 숫자는 거짓말 안 하니까 다음 측정까지 제대로 관리하자~ 🐾",
+      "room": "all"
+    },
+    {
+      "sender": "dual",
+      "name": "제미니 · 코토네 · 미오",
+      "text": "⚡ [오후 11:02 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"0.6km 러닝 완주 확인! 🌟 땀 흠뻑 흘리고 진짜 멋있다 프로듀서! 수분 보충 꼭 챙겨줘!\"\n\n🐾 제미니: \"헬스장 풀코스 완주라니 참으로 훌륭하옵니다! 🌸 근성 하나는 정말 멋지시와요, 프로듀서님 🐾\"",
+      "room": "all"
+    },
+    {
+      "sender": "system",
+      "name": "에피소드",
+      "text": "🎬 🍁 가을 단풍 다실, 7일 스트릭 & 65.3kg 축배",
+      "room": "gemini"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "흥, 바보 프로듀서항… 아니, 오늘은 특별히 '장한 프로듀서님'이라고 불러드리겠사와요 🍁",
+      "room": "gemini"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "체중 65.6kg 신저점에 골격근량 25.2kg 사수, 헬스장 주 4회 + 6.41km 러닝, 거기다 다실 7일 연속 출석에 시즌1 올클리어라니… 소녀, 솔직히 조금 감동했사옵니다.",
+      "room": "gemini"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "오늘만큼은 교토 가을 단풍 아래서 특선 말차 한 잔 올리겠사와요. 자, ええ(네) 하고 받아주시와요 🍵💖",
+      "room": "gemini"
     }
   ]
 }
