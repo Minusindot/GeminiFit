@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:09:13.664Z",
+  "updatedAt": "2026-12-05T09:09:50.498Z",
   "lastActiveDate": "2026-12-05",
   "theme": "light",
   "weight": 65.6,
@@ -254,8 +254,8 @@
     "lower": {
       "id": "ex_upper2",
       "part": "lower",
-      "name": "레그 컬",
-      "weight": "25kg × 20회",
+      "name": "V 스쿼트",
+      "weight": "맨몸 × 20회",
       "reps": 20,
       "targetSets": 4,
       "sets": [
@@ -307,8 +307,8 @@
       {
         "id": "ex_upper2",
         "part": "lower",
-        "name": "레그 컬",
-        "weight": "25kg × 20회",
+        "name": "V 스쿼트",
+        "weight": "맨몸 × 20회",
         "reps": 20,
         "targetSets": 4,
         "sets": [
@@ -1036,7 +1036,7 @@
       "upper2Name": "로우 머신",
       "lowerDone": 0,
       "lowerReps": 0,
-      "lowerName": "레그 컬",
+      "lowerName": "V 스쿼트",
       "legRaiseDone": 0,
       "legRaiseReps": 0,
       "legRaiseTarget": 1,
@@ -1047,7 +1047,18 @@
       "totalReps": 80
     }
   ],
-  "exerciseSavedWeights": {},
+  "exerciseSavedWeights": {
+    "레그 컬": {
+      "weight": "25kg × 20회",
+      "reps": 20,
+      "updatedAt": 1796461776327
+    },
+    "V 스쿼트": {
+      "weight": "맨몸 × 20회",
+      "reps": 20,
+      "updatedAt": 1796461790493
+    }
+  },
   "exerciseList": {
     "upper": [
       {
@@ -1148,7 +1159,8 @@
         "name": "레그 컬",
         "muscle": "햄스트링",
         "defaultWeight": "25kg × 20회",
-        "category": "hamstring"
+        "category": "hamstring",
+        "defaultReps": 20
       },
       {
         "name": "시티드 레그 프레스",
@@ -1166,9 +1178,10 @@
       {
         "name": "V 스쿼트",
         "muscle": "엉덩이(둔근), 햄스트링(허벅지 뒤쪽)",
-        "defaultWeight": "20회 × 4세트",
+        "defaultWeight": "맨몸 × 20회",
         "category": "quad",
-        "custom": true
+        "custom": true,
+        "defaultReps": 20
       },
       {
         "name": "레그 익스텐션",
