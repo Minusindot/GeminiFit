@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T06:50:30.267Z",
+  "updatedAt": "2026-12-05T06:50:59.305Z",
   "lastActiveDate": "2026-12-05",
   "theme": "light",
   "weight": 65.6,
   "fat": 33.7,
   "bondRank": 52,
-  "bondExp": 0,
+  "bondExp": 20,
   "activeTrainer": "kotone",
   "activeMode": "kotone",
   "currentSituation": "ev3",
@@ -36,7 +36,10 @@
     ],
     "tea": []
   },
-  "conditionTags": [],
+  "conditionTags": [
+    "⚡집중됨",
+    "🧘컨디션굿"
+  ],
   "conditionNote": "",
   "sleepLogs": [
     {
@@ -2667,14 +2670,55 @@
       "conditionTags": [],
       "conditionNote": "",
       "autoArchived": true
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "weight": 65.6,
+      "fat": 33.7,
+      "mealsDone": 0,
+      "mealPhotosCount": 0,
+      "mealLogs": [],
+      "mealKcal": 0,
+      "mealProtein": 0,
+      "runDone": false,
+      "absDone": false,
+      "rehabDone": 0,
+      "gymDone": false,
+      "teaLog": {
+        "water": 0,
+        "matcha": 0,
+        "espresso": 1,
+        "tea": 0
+      },
+      "teaTimes": {
+        "water": [],
+        "matcha": [],
+        "espresso": [
+          "15:50"
+        ],
+        "tea": []
+      },
+      "conditionTags": [
+        "⚡집중됨",
+        "🧘컨디션굿"
+      ],
+      "conditionNote": "",
+      "autoArchived": false,
+      "latestRun": {
+        "id": "cardio-2026-12-03",
+        "date": "2026-12-03",
+        "distance": 0.6,
+        "duration": "10:00",
+        "pace": "스텝밀",
+        "calories": 95,
+        "heartRate": 132,
+        "steps": 650,
+        "source": "천국의 계단"
+      },
+      "lastUpdated": "2026-12-05T06:50:59.305Z"
     }
   },
   "chatHistory": [
-    {
-      "sender": "mio",
-      "name": "미오",
-      "text": "수분 보충 나이스!! 오늘 벌써 물 2잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
-    },
     {
       "sender": "user",
       "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
@@ -2827,6 +2871,12 @@
       "sender": "kotone",
       "name": "코토네",
       "text": "와아~ 시원하고 향긋한 커피! 카페인으로 대사율도 팍팍 올리고 역시 프로듀서님 최고예요~! ☕💛"
+    },
+    {
+      "sender": "dual",
+      "name": "제미니 · 코토네 · 미오",
+      "text": "⚡ [오후 03:50 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"오늘 기록 차곡차곡 쌓이는 중! 🌟 조금 이따 가볍게 러닝이나 산책 어때? 내가 옆에서 페이스 맞춰줄게!\"\n\n🐾 제미니: \"기록 갱신을 확인했사옵니다 🍵 목표 52kg까지 소녀와 함께 정갈하게 달려보시와요, 프로듀서님 🐾\"",
+      "room": "all"
     }
   ]
 }
