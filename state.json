@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T00:48:35.997Z",
+  "updatedAt": "2026-12-06T00:49:35.589Z",
   "lastActiveDate": "2026-12-06",
   "theme": "light",
   "weight": 65.6,
   "fat": 33.7,
   "bondRank": 53,
-  "bondExp": 60,
+  "bondExp": 70,
   "activeTrainer": "gemini",
   "activeMode": "gemini",
   "currentSituation": "ev2",
@@ -1351,8 +1351,8 @@
     ]
   },
   "kotonoha": {
-    "coins": 3565,
-    "kotodama": 1804,
+    "coins": 3580,
+    "kotodama": 1814,
     "streak": 9,
     "lastStudyDate": "2026-12-02",
     "completedLessons": [
@@ -1378,8 +1378,8 @@
     "activeLessonIdx": 17,
     "showPron": true,
     "quizStats": {
-      "total": 105,
-      "correct": 103,
+      "total": 106,
+      "correct": 104,
       "wrongWords": [
         "傘",
         "ええ"
@@ -1389,8 +1389,8 @@
     "learningProfile": {
       "byKind": {
         "match_pairs": {
-          "ok": 5,
-          "total": 5
+          "ok": 6,
+          "total": 6
         },
         "listening": {
           "ok": 5,
@@ -1411,7 +1411,7 @@
       },
       "slowListens": 0,
       "pronHiddenSolves": 0,
-      "totalTrackedSolves": 27,
+      "totalTrackedSolves": 28,
       "masteredPhrases": [
         "知らんけど",
         "熱いうちに食べはる？",
@@ -1431,7 +1431,8 @@
         "覚える",
         "一緒に覚えまへんか",
         "ノートに書いて覚える",
-        "照れる"
+        "照れる",
+        "乾杯"
       ],
       "weakPhrases": {},
       "episodeLogs": [
