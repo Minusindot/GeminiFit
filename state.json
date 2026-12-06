@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T00:50:28.929Z",
+  "updatedAt": "2026-12-06T00:50:41.764Z",
   "lastActiveDate": "2026-12-06",
   "theme": "light",
   "weight": 65.6,
   "fat": 33.7,
-  "bondRank": 53,
-  "bondExp": 90,
+  "bondRank": 54,
+  "bondExp": 35,
   "activeTrainer": "gemini",
   "activeMode": "gemini",
   "currentSituation": "ev2",
@@ -1351,10 +1351,10 @@
     ]
   },
   "kotonoha": {
-    "coins": 3610,
-    "kotodama": 1834,
-    "streak": 9,
-    "lastStudyDate": "2026-12-02",
+    "coins": 3685,
+    "kotodama": 1874,
+    "streak": 10,
+    "lastStudyDate": "2026-12-06",
     "completedLessons": [
       "day1",
       "day2",
@@ -1372,14 +1372,15 @@
       "day14",
       "day15",
       "day16",
-      "day17"
+      "day17",
+      "day18"
     ],
     "customAiLessons": [],
     "activeLessonIdx": 17,
     "showPron": true,
     "quizStats": {
-      "total": 109,
-      "correct": 106,
+      "total": 110,
+      "correct": 107,
       "wrongWords": [
         "傘",
         "ええ",
@@ -1398,8 +1399,8 @@
           "total": 6
         },
         "word_bank": {
-          "ok": 5,
-          "total": 6
+          "ok": 6,
+          "total": 7
         },
         "choice": {
           "ok": 6,
@@ -1412,7 +1413,7 @@
       },
       "slowListens": 0,
       "pronHiddenSolves": 0,
-      "totalTrackedSolves": 31,
+      "totalTrackedSolves": 32,
       "masteredPhrases": [
         "知らんけど",
         "熱いうちに食べはる？",
@@ -1435,12 +1436,23 @@
         "照れる",
         "乾杯",
         "エプロン姿",
-        "おめでとさん"
+        "おめでとさん",
+        "プロテインで乾杯"
       ],
-      "weakPhrases": {
-        "プロテインで乾杯": 1
-      },
+      "weakPhrases": {},
       "episodeLogs": [
+        {
+          "id": "day18",
+          "epCode": "2-6",
+          "titleKo": "앞치마 입고 만든 특제 토스트이옵니다!",
+          "levelBadge": "N3 + 식단 완결 & 프로틴 토스트 건배",
+          "accuracy": 80,
+          "maxCombo": 2,
+          "mistakes": 1,
+          "slowListens": 0,
+          "pronOn": true,
+          "date": "2026-12-06"
+        },
         {
           "id": "day17",
           "epCode": "2-5",
