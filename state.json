@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-06T00:50:41.764Z",
-  "lastActiveDate": "2026-12-06",
+  "updatedAt": "2026-12-09T12:35:50.894Z",
+  "lastActiveDate": "2026-12-09",
   "theme": "light",
   "weight": 65.6,
   "fat": 33.7,
   "bondRank": 54,
-  "bondExp": 35,
+  "bondExp": 90,
   "activeTrainer": "gemini",
   "activeMode": "gemini",
-  "currentSituation": "ev2",
+  "currentSituation": "ev5",
   "absDone": false,
   "runDone": false,
   "runDist": 0.6,
@@ -223,6 +223,16 @@
       "lateNightPc": false,
       "lateNightPhone": false,
       "lateNightLast": null
+    },
+    "2026-12-09": {
+      "pcFirstSeen": null,
+      "pcLastSeen": null,
+      "pcHeartbeats": 0,
+      "phoneFirstSeen": "21:35",
+      "phoneLastSeen": "21:35",
+      "lateNightPc": false,
+      "lateNightPhone": false,
+      "lateNightLast": null
     }
   },
   "gymRoutine": {
@@ -234,10 +244,10 @@
       "reps": 20,
       "targetSets": 4,
       "sets": [
-        false,
-        false,
-        false,
-        false
+        true,
+        true,
+        true,
+        true
       ]
     },
     "upper2": {
@@ -257,8 +267,8 @@
     "lower": {
       "id": "ex_upper2",
       "part": "lower",
-      "name": "V 스쿼트",
-      "weight": "맨몸 × 20회",
+      "name": "힙 어브덕션",
+      "weight": "40kg × 20회",
       "reps": 20,
       "targetSets": 4,
       "sets": [
@@ -301,17 +311,17 @@
         "reps": 20,
         "targetSets": 4,
         "sets": [
-          false,
-          false,
-          false,
-          false
+          true,
+          true,
+          true,
+          true
         ]
       },
       {
         "id": "ex_upper2",
         "part": "lower",
-        "name": "V 스쿼트",
-        "weight": "맨몸 × 20회",
+        "name": "힙 어브덕션",
+        "weight": "40kg × 20회",
         "reps": 20,
         "targetSets": 4,
         "sets": [
@@ -1078,6 +1088,41 @@
       "crunchTarget": 2,
       "totalSets": 11,
       "totalReps": 310
+    },
+    {
+      "id": "gym-1796819741344",
+      "date": "12/9",
+      "fullDate": "2026-12-09",
+      "time": "오후 09:35",
+      "performedItems": [
+        {
+          "id": "ex_upper1",
+          "part": "upper",
+          "name": "펙 덱 플라이",
+          "weight": "25kg × 20회",
+          "reps": 20,
+          "targetSets": 4,
+          "doneSets": 4,
+          "totalReps": 80
+        }
+      ],
+      "upper1Done": 4,
+      "upper1Reps": 80,
+      "upper1Name": "펙 덱 플라이",
+      "upper2Done": 0,
+      "upper2Reps": 0,
+      "upper2Name": "로우 머신",
+      "lowerDone": 0,
+      "lowerReps": 0,
+      "lowerName": "힙 어브덕션",
+      "legRaiseDone": 0,
+      "legRaiseReps": 0,
+      "legRaiseTarget": 1,
+      "crunchDone": 0,
+      "crunchReps": 0,
+      "crunchTarget": 2,
+      "totalSets": 4,
+      "totalReps": 80
     }
   ],
   "exerciseSavedWeights": {
@@ -1089,7 +1134,7 @@
     "V 스쿼트": {
       "weight": "맨몸 × 20회",
       "reps": 20,
-      "updatedAt": 1796461790493
+      "updatedAt": 1796819750885
     }
   },
   "exerciseList": {
@@ -1572,7 +1617,9 @@
     "d_2026-12-01_water": true,
     "d_2026-12-03_work": true,
     "d_2026-12-03_pro": true,
-    "d_2026-12-05_work": true
+    "d_2026-12-05_work": true,
+    "w_2026-12-09_jp": true,
+    "w_2026-12-09_gym": true
   },
   "latestInbody": {
     "date": "2026-12-03",
@@ -2820,6 +2867,35 @@
         "source": "천국의 계단"
       },
       "lastUpdated": "2026-12-05T13:38:35.287Z"
+    },
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "weight": 65.6,
+      "fat": 33.7,
+      "mealsDone": 0,
+      "mealPhotosCount": 0,
+      "mealLogs": [],
+      "mealKcal": 0,
+      "mealProtein": 0,
+      "runDone": false,
+      "absDone": false,
+      "rehabDone": 0,
+      "gymDone": false,
+      "teaLog": {
+        "water": 0,
+        "matcha": 0,
+        "espresso": 0,
+        "tea": 0
+      },
+      "teaTimes": {
+        "water": [],
+        "matcha": [],
+        "espresso": [],
+        "tea": []
+      },
+      "conditionTags": [],
+      "conditionNote": "",
+      "autoArchived": true
     }
   },
   "chatHistory": [
