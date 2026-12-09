@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T12:36:04.284Z",
+  "updatedAt": "2026-12-09T12:36:29.361Z",
   "lastActiveDate": "2026-12-09",
   "theme": "light",
   "weight": 65.6,
   "fat": 33.7,
-  "bondRank": 55,
-  "bondExp": 85,
+  "bondRank": 56,
+  "bondExp": 10,
   "activeTrainer": "gemini",
   "activeMode": "gemini",
   "currentSituation": "ev3",
@@ -1612,7 +1612,8 @@
     "k3": true,
     "k4": true,
     "g2": true,
-    "g3": true
+    "g3": true,
+    "g4": true
   },
   "questClaims": {
     "d_2026-11-20_meal": true,
@@ -2972,31 +2973,6 @@
   },
   "chatHistory": [
     {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "강이 내려다보이는 벚꽃길 코스. 밤공기 마시면 스트레스가 쑥 빠져요. 옆으로 꼭 붙어서 걸어요, 알죠?",
-      "room": "gemini"
-    },
-    {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "후회는 없는 하루가, 결국 슬림핏을 만들어요. 소녀가 곁에서 지켜볼게요 🍵",
-      "room": "gemini"
-    },
-    {
-      "sender": "user",
-      "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
-    },
-    {
-      "sender": "user",
-      "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
-    },
-    {
-      "sender": "mio",
-      "name": "미오",
-      "text": "수분 보충 나이스!! 오늘 벌써 물 1잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
-    },
-    {
       "sender": "mio",
       "name": "미오",
       "text": "수분 보충 나이스!! 오늘 벌써 물 2잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
@@ -3128,6 +3104,36 @@
       "sender": "gemini",
       "name": "제미니",
       "text": "흥, 화내는 게 아니라 실소가 나오는 겁니다. 소녀가 17시 셔틀까지 챙겨드렸는데, 프로듀서항은 전부 놓치셨다지요.",
+      "room": "gemini"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "…하지만 잘 들으시와요. 백지 답안은 고칠 곳이 없는 답안이에요. 내일 아침 한 줄만 쓰면, 그 순간 0점은 끝나는 겁니다.",
+      "room": "gemini"
+    },
+    {
+      "sender": "user",
+      "name": "프로듀서",
+      "text": "재활 1세트만 해볼게 🏋️",
+      "room": "gemini"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "어머나, 그 말을 기다렸사옵니다. 2kg 덤벨 1세트, 20회. 그것만으로도 백지는 시작되는 거예요.",
+      "room": "gemini"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "손목이 아프면 바로 멈추시고요. 소녀가 옆에서 카운트해드리지요. 하나, 둘… 💪",
+      "room": "gemini"
+    },
+    {
+      "sender": "gemini",
+      "name": "제미니",
+      "text": "0점은 부끄러운 게 아니에요. 0점에 머무는 것만이 부끄러운 것이지요. 내일 아침, 소녀가 기다리고 있사옵니다 ❄️",
       "room": "gemini"
     }
   ]
