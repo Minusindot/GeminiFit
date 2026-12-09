@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:36:29.361Z",
+  "updatedAt": "2026-12-09T12:36:38.405Z",
   "lastActiveDate": "2026-12-09",
   "theme": "light",
   "weight": 65.6,
@@ -1451,7 +1451,7 @@
       "day18"
     ],
     "customAiLessons": [],
-    "activeLessonIdx": 17,
+    "activeLessonIdx": 18,
     "showPron": true,
     "quizStats": {
       "total": 110,
@@ -1462,7 +1462,7 @@
         "プロテインで乾杯"
       ]
     },
-    "selectedSeason": 2,
+    "selectedSeason": 3,
     "learningProfile": {
       "byKind": {
         "match_pairs": {
