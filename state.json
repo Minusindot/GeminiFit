@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-12T10:40:40.102Z",
+  "updatedAt": "2026-12-12T14:05:35.733Z",
   "lastActiveDate": "2026-12-12",
   "theme": "light",
   "weight": 65.6,
   "fat": 33.7,
-  "bondRank": 58,
-  "bondExp": 65,
-  "activeTrainer": "kotone",
-  "activeMode": "kotone",
-  "currentSituation": "ev3",
+  "bondRank": 59,
+  "bondExp": 0,
+  "activeTrainer": "mio",
+  "activeMode": "mio",
+  "currentSituation": "ev1",
   "absDone": false,
   "runDone": true,
   "runDist": 0.6,
@@ -23,7 +23,7 @@
   ],
   "mealLogs": [],
   "teaLog": {
-    "water": 2,
+    "water": 3,
     "matcha": 0,
     "espresso": 1,
     "tea": 1
@@ -31,7 +31,8 @@
   "teaTimes": {
     "water": [
       "19:40",
-      "19:40"
+      "19:40",
+      "23:05"
     ],
     "matcha": [],
     "espresso": [
@@ -246,7 +247,7 @@
       "pcLastSeen": null,
       "pcHeartbeats": 0,
       "phoneFirstSeen": "19:40",
-      "phoneLastSeen": "19:40",
+      "phoneLastSeen": "23:05",
       "lateNightPc": false,
       "lateNightPhone": false,
       "lateNightLast": null
@@ -1744,7 +1745,8 @@
     "d_2026-12-09_water": true,
     "w_2026-12-16_jp": true,
     "d_2026-12-12_work": true,
-    "d_2026-12-12_pro": true
+    "d_2026-12-12_pro": true,
+    "d_2026-12-12_water": true
   },
   "latestInbody": {
     "date": "2026-12-03",
@@ -3075,27 +3077,59 @@
         "source": "천국의 계단"
       },
       "lastUpdated": "2026-12-09T12:36:00.035Z"
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "weight": 65.6,
+      "fat": 33.7,
+      "mealsDone": 0,
+      "mealPhotosCount": 0,
+      "mealLogs": [],
+      "mealKcal": 150,
+      "mealProtein": 22,
+      "runDone": true,
+      "absDone": false,
+      "rehabDone": 1,
+      "gymDone": true,
+      "teaLog": {
+        "water": 3,
+        "matcha": 0,
+        "espresso": 1,
+        "tea": 1
+      },
+      "teaTimes": {
+        "water": [
+          "19:40",
+          "19:40",
+          "23:05"
+        ],
+        "matcha": [],
+        "espresso": [
+          "19:40"
+        ],
+        "tea": [
+          "19:40"
+        ]
+      },
+      "conditionTags": [],
+      "conditionNote": "",
+      "autoArchived": false,
+      "latestRun": {
+        "id": "cardio-2026-12-12",
+        "date": "2026-12-12",
+        "distance": 0.6,
+        "duration": "10:00",
+        "pace": "스텝밀",
+        "calories": 95,
+        "heartRate": 132,
+        "steps": 650,
+        "source": "천국의 계단",
+        "cardioMode": "stair"
+      },
+      "lastUpdated": "2026-12-12T14:05:35.733Z"
     }
   },
   "chatHistory": [
-    {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "2kg 덤벨 편심성 재활 1세트 완벽 클리어! 이리 손목 줘봐, 내가 부드럽게 마사지해 줄게. 🩹🐾",
-      "room": "all"
-    },
-    {
-      "sender": "dual",
-      "name": "제미니 · 코토네 · 미오",
-      "text": "⚡ [오후 09:36 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"오늘 기록 차곡차곡 쌓이는 중! 🌟 조금 이따 가볍게 러닝이나 산책 어때? 내가 옆에서 페이스 맞춰줄게!\"\n\n🐾 제미니: \"헬스장 풀코스 완주라니 참으로 훌륭하옵니다! 🌸 근성 하나는 정말 멋지시와요, 프로듀서님 🐾\"",
-      "room": "all"
-    },
-    {
-      "sender": "system",
-      "name": "기록 동기화",
-      "text": "🔄 오후 09:36 동기화 완료 · 65.6kg · 펙 덱 플라이 · 힙 어브덕션 · 캡틴스 체어 레그레이즈",
-      "room": "gemini"
-    },
     {
       "sender": "system",
       "name": "에피소드",
@@ -3230,6 +3264,21 @@
       "sender": "kotone",
       "name": "코토네",
       "text": "와아~ 시원하고 향긋한 커피! 카페인으로 대사율도 팍팍 올리고 역시 프로듀서님 최고예요~! ☕💛"
+    },
+    {
+      "sender": "user",
+      "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
+    },
+    {
+      "sender": "mio",
+      "name": "미오",
+      "text": "수분 보충 나이스!! 오늘 벌써 물 3잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
+    },
+    {
+      "sender": "dual",
+      "name": "제미니 · 코토네 · 미오",
+      "text": "⚡ [오후 11:05 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"0.6km 러닝 완주 확인! 🌟 땀 흠뻑 흘리고 진짜 멋있다 프로듀서! 수분 보충 꼭 챙겨줘!\"\n\n🐾 제미니: \"헬스장 풀코스 완주라니 참으로 훌륭하옵니다! 🌸 근성 하나는 정말 멋지시와요, 프로듀서님 🐾\"",
+      "room": "all"
     }
   ]
 }
