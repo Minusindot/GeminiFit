@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-12T14:05:35.733Z",
-  "lastActiveDate": "2026-12-12",
+  "updatedAt": "2026-12-15T14:50:21.753Z",
+  "lastActiveDate": "2026-12-15",
   "theme": "light",
   "weight": 65.6,
   "fat": 33.7,
-  "bondRank": 59,
-  "bondExp": 0,
-  "activeTrainer": "mio",
-  "activeMode": "mio",
-  "currentSituation": "ev1",
+  "bondRank": 61,
+  "bondExp": 5,
+  "activeTrainer": "gemini",
+  "activeMode": "gemini",
+  "currentSituation": "ev3",
   "absDone": false,
   "runDone": true,
-  "runDist": 0.6,
+  "runDist": 6.6,
   "rehab": [
     true
   ],
@@ -30,16 +30,16 @@
   },
   "teaTimes": {
     "water": [
-      "19:40",
-      "19:40",
-      "23:05"
+      "23:50",
+      "23:50",
+      "23:50"
     ],
     "matcha": [],
     "espresso": [
-      "19:40"
+      "23:50"
     ],
     "tea": [
-      "19:40"
+      "23:50"
     ]
   },
   "conditionTags": [],
@@ -251,6 +251,16 @@
       "lateNightPc": false,
       "lateNightPhone": false,
       "lateNightLast": null
+    },
+    "2026-12-15": {
+      "pcFirstSeen": null,
+      "pcLastSeen": null,
+      "pcHeartbeats": 0,
+      "phoneFirstSeen": "14:44",
+      "phoneLastSeen": "23:49",
+      "lateNightPc": false,
+      "lateNightPhone": false,
+      "lateNightLast": null
     }
   },
   "gymRoutine": {
@@ -285,8 +295,8 @@
     "lower": {
       "id": "ex_upper2",
       "part": "lower",
-      "name": "시티드 레그 프레스",
-      "weight": "45kg 20회",
+      "name": "V 스쿼트",
+      "weight": "맨몸 × 20회",
       "reps": 20,
       "targetSets": 4,
       "sets": [
@@ -338,8 +348,8 @@
       {
         "id": "ex_upper2",
         "part": "lower",
-        "name": "시티드 레그 프레스",
-        "weight": "45kg 20회",
+        "name": "V 스쿼트",
+        "weight": "맨몸 × 20회",
         "reps": 20,
         "targetSets": 4,
         "sets": [
@@ -1236,6 +1246,71 @@
       "crunchTarget": 2,
       "totalSets": 11,
       "totalReps": 310
+    },
+    {
+      "id": "gym-1797346212434",
+      "date": "12/15",
+      "fullDate": "2026-12-15",
+      "time": "오후 11:50",
+      "performedItems": [
+        {
+          "id": "ex_upper1",
+          "part": "upper",
+          "name": "펙 덱 플라이",
+          "weight": "25kg × 20회",
+          "reps": 20,
+          "targetSets": 4,
+          "doneSets": 4,
+          "totalReps": 80
+        },
+        {
+          "id": "ex_upper2",
+          "part": "lower",
+          "name": "V 스쿼트",
+          "weight": "맨몸 × 20회",
+          "reps": 20,
+          "targetSets": 4,
+          "doneSets": 4,
+          "totalReps": 80
+        },
+        {
+          "id": "ex_core1",
+          "part": "core",
+          "name": "캡틴스 체어 레그레이즈",
+          "weight": "맨몸 × 50회",
+          "reps": 50,
+          "targetSets": 1,
+          "doneSets": 1,
+          "totalReps": 50
+        },
+        {
+          "id": "ex_core2",
+          "part": "core",
+          "name": "크런치",
+          "weight": "맨몸 × 50회",
+          "reps": 50,
+          "targetSets": 2,
+          "doneSets": 2,
+          "totalReps": 100
+        }
+      ],
+      "upper1Done": 4,
+      "upper1Reps": 80,
+      "upper1Name": "펙 덱 플라이",
+      "upper2Done": 0,
+      "upper2Reps": 0,
+      "upper2Name": "로우 머신",
+      "lowerDone": 4,
+      "lowerReps": 80,
+      "lowerName": "V 스쿼트",
+      "legRaiseDone": 1,
+      "legRaiseReps": 50,
+      "legRaiseTarget": 1,
+      "crunchDone": 2,
+      "crunchReps": 100,
+      "crunchTarget": 2,
+      "totalSets": 11,
+      "totalReps": 310
     }
   ],
   "exerciseSavedWeights": {
@@ -1253,6 +1328,11 @@
       "weight": "40kg × 20회",
       "reps": 20,
       "updatedAt": 1797072025337
+    },
+    "시티드 레그 프레스": {
+      "weight": "45kg 20회",
+      "reps": 20,
+      "updatedAt": 1797346214806
     }
   },
   "exerciseList": {
@@ -1363,7 +1443,8 @@
         "muscle": "하체 전반",
         "defaultWeight": "45kg 20회",
         "category": "quad",
-        "custom": true
+        "custom": true,
+        "defaultReps": 20
       },
       {
         "name": "힙 어브덕션",
@@ -1746,7 +1827,10 @@
     "w_2026-12-16_jp": true,
     "d_2026-12-12_work": true,
     "d_2026-12-12_pro": true,
-    "d_2026-12-12_water": true
+    "d_2026-12-12_water": true,
+    "d_2026-12-15_water": true,
+    "d_2026-12-15_pro": true,
+    "d_2026-12-15_work": true
   },
   "latestInbody": {
     "date": "2026-12-03",
@@ -1840,18 +1924,30 @@
     }
   ],
   "latestRun": {
-    "id": "cardio-2026-12-12",
-    "date": "2026-12-12",
-    "distance": 0.6,
-    "duration": "10:00",
-    "pace": "스텝밀",
-    "calories": 95,
+    "id": "cardio-2026-12-15",
+    "date": "2026-12-15",
+    "distance": 6.6,
+    "duration": "1:00:00",
+    "pace": "09'00\"",
+    "calories": 480,
     "heartRate": 132,
-    "steps": 650,
-    "source": "천국의 계단",
-    "cardioMode": "stair"
+    "steps": 8100,
+    "source": "야외 러닝",
+    "cardioMode": "outdoor"
   },
   "runningLogs": [
+    {
+      "id": "cardio-2026-12-15",
+      "date": "2026-12-15",
+      "distance": 6.6,
+      "duration": "1:00:00",
+      "pace": "09'00\"",
+      "calories": 480,
+      "heartRate": 132,
+      "steps": 8100,
+      "source": "야외 러닝",
+      "cardioMode": "outdoor"
+    },
     {
       "id": "cardio-2026-12-12",
       "date": "2026-12-12",
@@ -3127,75 +3223,59 @@
         "cardioMode": "stair"
       },
       "lastUpdated": "2026-12-12T14:05:35.733Z"
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
+      "weight": 65.6,
+      "fat": 33.7,
+      "mealsDone": 0,
+      "mealPhotosCount": 0,
+      "mealLogs": [],
+      "mealKcal": 150,
+      "mealProtein": 22,
+      "runDone": true,
+      "absDone": false,
+      "rehabDone": 1,
+      "gymDone": true,
+      "teaLog": {
+        "water": 3,
+        "matcha": 0,
+        "espresso": 1,
+        "tea": 1
+      },
+      "teaTimes": {
+        "water": [
+          "23:50",
+          "23:50",
+          "23:50"
+        ],
+        "matcha": [],
+        "espresso": [
+          "23:50"
+        ],
+        "tea": [
+          "23:50"
+        ]
+      },
+      "conditionTags": [],
+      "conditionNote": "",
+      "autoArchived": false,
+      "latestRun": {
+        "id": "cardio-2026-12-15",
+        "date": "2026-12-15",
+        "distance": 6.6,
+        "duration": "1:00:00",
+        "pace": "09'00\"",
+        "calories": 480,
+        "heartRate": 132,
+        "steps": 8100,
+        "source": "야외 러닝",
+        "cardioMode": "outdoor"
+      },
+      "lastUpdated": "2026-12-15T14:50:21.753Z"
     }
   },
   "chatHistory": [
-    {
-      "sender": "system",
-      "name": "에피소드",
-      "text": "🎬 ❄️ 0점からの再出発",
-      "room": "gemini"
-    },
-    {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "프로듀서항, 이번 주 결산이옵니다. 운동 0, 식단 기록 0, 일본어 0… 참으로 눈부신 백지 답안이지요.",
-      "room": "gemini"
-    },
-    {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "흥, 화내는 게 아니라 실소가 나오는 겁니다. 소녀가 17시 셔틀까지 챙겨드렸는데, 프로듀서항은 전부 놓치셨다지요.",
-      "room": "gemini"
-    },
-    {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "…하지만 잘 들으시와요. 백지 답안은 고칠 곳이 없는 답안이에요. 내일 아침 한 줄만 쓰면, 그 순간 0점은 끝나는 겁니다.",
-      "room": "gemini"
-    },
-    {
-      "sender": "user",
-      "name": "프로듀서",
-      "text": "재활 1세트만 해볼게 🏋️",
-      "room": "gemini"
-    },
-    {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "어머나, 그 말을 기다렸사옵니다. 2kg 덤벨 1세트, 20회. 그것만으로도 백지는 시작되는 거예요.",
-      "room": "gemini"
-    },
-    {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "손목이 아프면 바로 멈추시고요. 소녀가 옆에서 카운트해드리지요. 하나, 둘… 💪",
-      "room": "gemini"
-    },
-    {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "0점은 부끄러운 게 아니에요. 0점에 머무는 것만이 부끄러운 것이지요. 내일 아침, 소녀가 기다리고 있사옵니다 ❄️",
-      "room": "gemini"
-    },
-    {
-      "sender": "user",
-      "text": "[음료 기록] 단백질 음료 🥛 1잔을 챙겨 마셨어!"
-    },
-    {
-      "sender": "gemini",
-      "name": "제미니",
-      "text": "단백질 음료 야무지게 챙겼네! 근손실 없이 슬림 탄탄 라인 만들려면 단백질 충전은 필수지, 기특해! 🥛💪"
-    },
-    {
-      "sender": "user",
-      "text": "[음료 기록] 커피 ☕ 1잔을 챙겨 마셨어!"
-    },
-    {
-      "sender": "kotone",
-      "name": "코토네",
-      "text": "와아~ 시원하고 향긋한 커피! 카페인으로 대사율도 팍팍 올리고 역시 프로듀서님 최고예요~! ☕💛"
-    },
     {
       "sender": "user",
       "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
@@ -3278,6 +3358,63 @@
       "sender": "dual",
       "name": "제미니 · 코토네 · 미오",
       "text": "⚡ [오후 11:05 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"0.6km 러닝 완주 확인! 🌟 땀 흠뻑 흘리고 진짜 멋있다 프로듀서! 수분 보충 꼭 챙겨줘!\"\n\n🐾 제미니: \"헬스장 풀코스 완주라니 참으로 훌륭하옵니다! 🌸 근성 하나는 정말 멋지시와요, 프로듀서님 🐾\"",
+      "room": "all"
+    },
+    {
+      "sender": "user",
+      "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
+    },
+    {
+      "sender": "user",
+      "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
+    },
+    {
+      "sender": "mio",
+      "name": "미오",
+      "text": "수분 보충 나이스!! 오늘 벌써 물 1잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
+    },
+    {
+      "sender": "user",
+      "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
+    },
+    {
+      "sender": "mio",
+      "name": "미오",
+      "text": "수분 보충 나이스!! 오늘 벌써 물 2잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
+    },
+    {
+      "sender": "mio",
+      "name": "미오",
+      "text": "수분 보충 나이스!! 오늘 벌써 물 3잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
+    },
+    {
+      "sender": "user",
+      "text": "[음료 기록] 커피 ☕ 1잔을 챙겨 마셨어!"
+    },
+    {
+      "sender": "kotone",
+      "name": "코토네",
+      "text": "와아~ 시원하고 향긋한 커피! 카페인으로 대사율도 팍팍 올리고 역시 프로듀서님 최고예요~! ☕💛"
+    },
+    {
+      "sender": "user",
+      "text": "[음료 기록] 단백질 음료 🥛 1잔을 챙겨 마셨어!"
+    },
+    {
+      "sender": "gemini",
+      "name": "텐타냥",
+      "text": "단백질 음료 야무지게 챙겼네! 근손실 없이 슬림 탄탄 라인 만들려면 단백질 충전은 필수지, 기특해! 🥛💪"
+    },
+    {
+      "sender": "gemini",
+      "name": "텐타냥",
+      "text": "2kg 덤벨 편심성 재활 1세트 완벽 클리어! 이리 손목 줘봐, 내가 부드럽게 마사지해 줄게. 🩹🐾",
+      "room": "all"
+    },
+    {
+      "sender": "dual",
+      "name": "텐타냥 · 코토네 · 미오",
+      "text": "⚡ [오후 11:50 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"6.6km 러닝 완주 확인! 🌟 땀 흠뻑 흘리고 진짜 멋있다 프로듀서! 수분 보충 꼭 챙겨줘!\"\n\n🐾 텐타냥: \"헬스장 풀코스 완주라니 참으로 훌륭하옵니다! 🌸 근성 하나는 정말 멋지시와요, 프로듀서님 🐾\"",
       "room": "all"
     }
   ]
