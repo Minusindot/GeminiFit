@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:50:21.753Z",
+  "updatedAt": "2026-12-15T14:50:42.647Z",
   "lastActiveDate": "2026-12-15",
   "theme": "light",
   "weight": 65.6,
@@ -10,7 +10,7 @@
   "activeMode": "gemini",
   "currentSituation": "ev3",
   "absDone": false,
-  "runDone": true,
+  "runDone": false,
   "runDist": 6.6,
   "rehab": [
     true
@@ -1924,30 +1924,18 @@
     }
   ],
   "latestRun": {
-    "id": "cardio-2026-12-15",
-    "date": "2026-12-15",
-    "distance": 6.6,
-    "duration": "1:00:00",
-    "pace": "09'00\"",
-    "calories": 480,
+    "id": "cardio-2026-12-12",
+    "date": "2026-12-12",
+    "distance": 0.6,
+    "duration": "10:00",
+    "pace": "스텝밀",
+    "calories": 95,
     "heartRate": 132,
-    "steps": 8100,
-    "source": "야외 러닝",
-    "cardioMode": "outdoor"
+    "steps": 650,
+    "source": "천국의 계단",
+    "cardioMode": "stair"
   },
   "runningLogs": [
-    {
-      "id": "cardio-2026-12-15",
-      "date": "2026-12-15",
-      "distance": 6.6,
-      "duration": "1:00:00",
-      "pace": "09'00\"",
-      "calories": 480,
-      "heartRate": 132,
-      "steps": 8100,
-      "source": "야외 러닝",
-      "cardioMode": "outdoor"
-    },
     {
       "id": "cardio-2026-12-12",
       "date": "2026-12-12",
