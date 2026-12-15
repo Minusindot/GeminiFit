@@ -19,7 +19,7 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "그것은 신발이 아니옵니다",
     "bgImage": "./image/03 gemini/gemini_26_kyoto_teahouse.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #1",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #1",
       "content": "교토에서는 어서 오세요를 <b>「おいでやす (오이데야스)」</b>, 수고하세요/힘내세요를 <b>「おきばりやす (오키바리야스)」</b>라고 한답니다. 또 표준어의 『~です(~데스)』 대신 우아하게 <b>『~どす(~도스)』</b>를 붙이면 코바야카와 사에풍 교토 아가씨 말투 완성! 반면 오사카식 츳코미 <b>『なんでやねん (난데야넨 / 왜이래!)』</b>도 알아두면 만능이에요 🍵"
     },
     "story": [
@@ -30,15 +30,15 @@ window.KOTONOHA_LESSONS = [
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_26_kyoto_teahouse.png",
         "audio": "./audio/kotonoha/auto/gemini_eae9157e95.mp3",
-        "jpRuby": "<ruby>月曜日<rt>げつようび</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>。ジェミニの<ruby>茶屋<rt>ちゃや</rt></ruby>どす。",
-        "jpPlain": "月曜日の朝。ジェミニの茶屋どす。",
-        "pron": "게츠요-비노 아사. 제미니노 챠야 도스.",
-        "ko": "월요일 아침. 제미니의 다실(찻집)이다."
+        "jpRuby": "<ruby>月曜日<rt>げつようび</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>。テンタニャンの<ruby>茶屋<rt>ちゃや</rt></ruby>どす。",
+        "jpPlain": "月曜日の朝。テンタニャンの茶屋どす。",
+        "pron": "게츠요-비노 아사. 텐타냥노 챠야 도스.",
+        "ko": "월요일 아침. 텐타냥의 다실(찻집)이다."
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_28_genkan_shoes_off.png",
         "audio": "./audio/kotonoha/auto/gemini_cf391daf29.mp3",
@@ -82,8 +82,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/sd_gemini_05_kanji_teacher_stick.png",
         "audio": "./audio/kotonoha/auto/gemini_a71915d839.mp3",
@@ -112,8 +112,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/sd_gemini_02_matcha_whisk.png",
         "audio": "./audio/kotonoha/auto/gemini_dd4d279325.mp3",
@@ -256,7 +256,7 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "참으로 맛나지만, 얼마이온지요?",
     "bgImage": "./image/03 gemini/gemini_41_kitchen_apron_cooking.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #2",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #2",
       "content": "간사이에서 '얼마예요?(いくらですか)'는 <b>「なんぼですか (난보데스카) / なんぼどすか (난보도스카)」</b>라고 물어요! 또 '진짜로(本当に)'는 <b>「ほんまに (혼마니)」</b>, '엄청(とても/すごく)'은 <b>「めっちゃ (멧챠)」</b>, '고마워요'는 <b>「おおきに (오-키니)」</b>라고 한답니다 🍵"
     },
     "story": [
@@ -292,8 +292,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_29_wagashi_sweet_smile.png",
         "audio": "./audio/kotonoha/auto/gemini_657c84766c.mp3",
@@ -322,8 +322,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_41_kitchen_apron_cooking.png",
         "audio": "./audio/kotonoha/auto/gemini_e13d887bff.mp3",
@@ -466,14 +466,14 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "저녁 5시부터는 단식이옵니다",
     "bgImage": "./image/03 gemini/gemini_03_rehab_touch.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #3",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #3",
       "content": "교토벤에서 상대방의 행동을 존중해 말할 때 동사 뒤에 <b>「~はる(~하루)」</b>를 붙여요 (예: 食べはる 드시다, 走らはる 달리시다). 또 부드럽게 권유/명령할 때는 <b>「~しよし(~시요시 / ~하셔요)」</b>를 쓴답니다. 반면 오사카에서 '모르겠지만~(내 알 바 아니지만)' 하고 문장 끝에 붙이는 마법의 추임새는 <b>「知らんけど (시란케도)」</b>예요! 🐾"
     },
     "story": [
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_03_rehab_touch.png",
         "audio": "./audio/kotonoha/auto/gemini_ab5ac97c68.mp3",
@@ -517,8 +517,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_45_ikezu_cold_smile_fan.png",
         "audio": "./audio/kotonoha/auto/gemini_40130383a0.mp3",
@@ -537,18 +537,18 @@ window.KOTONOHA_LESSONS = [
         "avatar": "./image/01 mio/avatar_mio.png",
         "sceneImg": "./image/01 mio/sd_mio_02_legraise_melt.png",
         "audio": "./audio/kotonoha/auto/mio_5a92c010df.mp3",
-        "jpRuby": "ひええ、ジェミニちゃんの<ruby>笑顔<rt>えがお</rt></ruby>が一番<ruby>怖<rt>こわ</rt></ruby>いよ〜！<ruby>知<rt>し</rt></ruby>らんけど！💦",
-        "jpPlain": "ひええ、ジェミニちゃんの笑顔が一番怖いよ〜！知らんけど！",
-        "pron": "히에에, 제미니짱노 에가오가 이치반 코와이요~! 시란케도!",
-        "ko": "히에엑, 제미니 짱의 웃는 얼굴이 제일 무서워~! 몰라도(아님 말고)! 💦",
+        "jpRuby": "ひええ、テンタニャンちゃんの<ruby>笑顔<rt>えがお</rt></ruby>が一番<ruby>怖<rt>こわ</rt></ruby>いよ〜！<ruby>知<rt>し</rt></ruby>らんけど！💦",
+        "jpPlain": "ひええ、テンタニャンちゃんの笑顔が一番怖いよ〜！知らんけど！",
+        "pron": "히에에, 텐타냥짱노 에가오가 이치반 코와이요~! 시란케도!",
+        "ko": "히에엑, 텐타냥 짱의 웃는 얼굴이 제일 무서워~! 몰라도(아님 말고)! 💦",
         "expr": "shock",
         "bg": "gym_indoor",
         "outfit": "default"
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_44_extreme_blush_hide_face.png",
         "audio": "./audio/kotonoha/auto/gemini_3e57ffe793.mp3",
@@ -691,7 +691,7 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "역까지 어떻게 가는 건가요?",
     "bgImage": "./image/03 gemini/gemini_27_kyoto_cherry_walk.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #4",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #4",
       "content": "간사이에서 '어떻게(どうやって)'는 <b>「どないして (도나이시테)」</b>, '어떡하지?(どうしよう)'는 <b>「どないしよう (도나이시요-)」</b>라고 해요! 또 '~니까(だから/から)'는 문장 중간에 <b>「~さかい(사카이)」</b> 또는 <b>「~やから(야카라)」</b>를 붙인답니다 🚃"
     },
     "story": [
@@ -727,8 +727,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_27_kyoto_cherry_walk.png",
         "audio": "./audio/kotonoha/auto/gemini_13f97b17f8.mp3",
@@ -747,18 +747,18 @@ window.KOTONOHA_LESSONS = [
         "avatar": "./image/01 mio/avatar_mio.png",
         "sceneImg": "./image/01 mio/mio_28_arashiyama_bamboo_jog.png",
         "audio": "./audio/kotonoha/auto/mio_f0b8f703ef.mp3",
-        "jpRuby": "ほんまに？！ ジェミニちゃん、どないして<ruby>知<rt>し</rt></ruby>ってるの？🌟",
-        "jpPlain": "ほんまに？！ ジェミニちゃん、どないして知ってるの？",
-        "pron": "혼마니?! 제미니짱, 도나이시테 싯테루노?",
-        "ko": "정말로?! 제미니 짱, 어떻게 알고 있는 거야? 🌟",
+        "jpRuby": "ほんまに？！ テンタニャンちゃん、どないして<ruby>知<rt>し</rt></ruby>ってるの？🌟",
+        "jpPlain": "ほんまに？！ テンタニャンちゃん、どないして知ってるの？",
+        "pron": "혼마니?! 텐타냥짱, 도나이시테 싯테루노?",
+        "ko": "정말로?! 텐타냥 짱, 어떻게 알고 있는 거야? 🌟",
         "expr": "idle",
         "bg": "park_track",
         "outfit": "runwear"
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_27_kyoto_cherry_walk.png",
         "audio": "./audio/kotonoha/auto/gemini_013b204e00.mp3",
@@ -908,7 +908,7 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "함께 우산 속으로 들어오시와요 ☔",
     "bgImage": "./image/03 gemini/gemini_09_rain_locker.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #5",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #5",
       "content": "간사이에서 '힘들다/피곤하다(つらい/疲れた)'는 <b>「しんどい (신도이)」</b>라고 해요! 또 '춥다(寒い)'나 '따뜻하다(温かい)'를 부드럽게 말할 때 <b>「寒うなる(사무-나루) / 温こうする(아타타코-스루)」</b>처럼 우음편(ウ音便)을 쓰면 진짜 교토 아가씨 느낌이 물씬 난답니다 🌸"
     },
     "story": [
@@ -944,8 +944,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_15_rain_stretch.png",
         "audio": "./audio/kotonoha/auto/gemini_9563b6ac06.mp3",
@@ -959,8 +959,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_09_rain_locker.png",
         "audio": "./audio/kotonoha/auto/gemini_157f949eda.mp3",
@@ -974,8 +974,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_26_kyoto_teahouse.png",
         "audio": "./audio/kotonoha/auto/gemini_87a35448c5.mp3",
@@ -995,7 +995,7 @@ window.KOTONOHA_LESSONS = [
         "promptPron": "요미카타와?",
         "promptKo": "밑줄 친 한자의 읽는 법은?",
         "targetWord": "傘",
-        "targetSub": "비 오는 날 제미니와 함께 쓴 '우산'!",
+        "targetSub": "비 오는 날 텐타냥과 함께 쓴 '우산'!",
         "options": [
           "あめ (아메)",
           "かさ (카사)",
@@ -1099,14 +1099,14 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "차 한 잔, 어떠신가요?",
     "bgImage": "./image/03 gemini/gemini_29_wagashi_sweet_smile.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #6",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #6",
       "content": "식당이나 카페에서 주문할 때는 <b>「~を ください (~오 쿠다사이 / ~을 주세요)」</b> 하나면 충분해요! 또 일본 상점가나 노포에 들어가면 상인분들이 <b>『まいど (마이도)』</b>라고 정겹게 인사해 주시는데, '매번 찾아주셔서 감사합니다(まいどありがとうございます)'의 친근한 간사이식 줄임말이랍니다 🍵"
     },
     "story": [
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_26_kyoto_teahouse.png",
         "audio": "./audio/kotonoha/auto/gemini_1ecc14d10b.mp3",
@@ -1135,8 +1135,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_29_wagashi_sweet_smile.png",
         "audio": "./audio/kotonoha/auto/gemini_d366b14170.mp3",
@@ -1165,8 +1165,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_36_summer_handfan_ice.png",
         "audio": "./audio/kotonoha/auto/gemini_bc4c62cd00.mp3",
@@ -1290,7 +1290,7 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "오늘은 달리기 참 좋은 날씨네!",
     "bgImage": "./image/01 mio/mio_34_spring_wind_stretch.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #7",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #7",
       "content": "간사이 사람들은 좋다(良い/いい) 대신 <b>『ええ (에에)』</b>를 정말 많이 써요! '좋은 날씨'는 <b>『ええ天気 (에에 텐키)』</b>, '좋은 느낌'은 <b>『ええ感じ (에에 칸지)』</b>! 반대로 안 된다, 나쁘다는 <b>『あかん (아칸)』</b>이라고 한답니다 🏃‍♀️"
     },
     "story": [
@@ -1311,8 +1311,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_36_summer_handfan_ice.png",
         "audio": "./audio/kotonoha/auto/gemini_7f2bc40a8e.mp3",
@@ -1341,8 +1341,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_25_post_workout_smoothie.png",
         "audio": "./audio/kotonoha/auto/gemini_0379f811f5.mp3",
@@ -1462,7 +1462,7 @@ window.KOTONOHA_LESSONS = [
         "type": "간사이 방언 · 부정",
         "promptJp": "'안 돼!', '소용없어!'를 뜻하는 오사카의 대표 유행어는?",
         "promptPron": "아칸!",
-        "promptKo": "야식 먹으려 할 때 제미니의 츳코미!",
+        "promptKo": "야식 먹으려 할 때 텐타냥의 츳코미!",
         "targetWord": "あかん",
         "targetSub": "だめ(다메)의 간사이 사투리 💢",
         "options": [
@@ -1492,14 +1492,14 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "등과 어깨, 근육통은 괜찮으신가요?",
     "bgImage": "./image/03 gemini/gemini_40_shoulder_massage_care.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #8",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #8",
       "content": "몸이 아플 때는 <b>「~が 痛い (~가 이타이 / ~가 아프다)」</b>라고 말해요. 머리가 아프면 '頭が痛い(아타마가 이타이)', 배가 아프면 'お腹が痛い(오나카가 이타이)'! 그리고 상대방이 엉뚱한 변명을 할 때는 <b>『なんでやねん (난데야넨 / 무슨 소리야!)』</b>으로 유쾌하게 받아쳐 보세요 🐾"
     },
     "story": [
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_40_shoulder_massage_care.png",
         "audio": "./audio/kotonoha/auto/gemini_410a86b90d.mp3",
@@ -1543,8 +1543,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_03_rehab_touch.png",
         "audio": "./audio/kotonoha/auto/gemini_30cb8dbd81.mp3",
@@ -1668,7 +1668,7 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "지금 몇 시? 헬스장은 몇 시부터인가요?",
     "bgImage": "./image/03 gemini/gemini_34_wrist_watch_late_glare.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #9",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #9",
       "content": "시간을 나타낼 때는 <b>「~時から ~時まで (~지카라 ~지마데 / ~시부터 ~시까지)」</b>를 씁니다. '1시부터 3시까지'는 '一時から三時まで'! 그리고 오사카 사람들은 빨리(早く/하야쿠) 대신 <b>『はよ (하요)』</b>를 정말 자주 써요! 'はよ行こ(하요 이코 / 얼른 가자)'처럼 쓴답니다 ⏰"
     },
     "story": [
@@ -1704,8 +1704,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_34_wrist_watch_late_glare.png",
         "audio": "./audio/kotonoha/auto/gemini_265e2b5cdc.mp3",
@@ -1810,14 +1810,14 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "체중계 올라가는 게 무서우신가요?",
     "bgImage": "./image/03 gemini/gemini_43_tape_measure_waist_smirk.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #10",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #10",
       "content": "힘들거나 피곤할 때 쓰는 <b>『しんどい (신도이)』</b>는 원래 오사카·간사이 방언이었지만, 너무 찰지고 편리해서 지금은 일본 전국의 표준어처럼 널리 쓰이게 된 전설의 단어예요! 운동 후 지쳤을 때 'あ〜しんど(아~ 신도 / 아 피곤해)'라고 해보세요 🐾"
     },
     "story": [
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_43_tape_measure_waist_smirk.png",
         "audio": "./audio/kotonoha/auto/gemini_c48750d3da.mp3",
@@ -1861,8 +1861,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_08_inbody_sheet.png",
         "audio": "./audio/kotonoha/auto/gemini_1753fdd9b6.mp3",
@@ -1967,14 +1967,14 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "표를 사서 전철을 타보지요",
     "bgImage": "./image/03 gemini/gemini_32_subway_ic_card_tap.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #11",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #11",
       "content": "장소를 물어볼 때는 <b>「~は どこですか (~와 도코데스카 / ~는 어디인가요?)」</b>라고 질문해요. 역은 '駅(えき / 에키)', 화장실은 'トイレ(토이레)'! 그리고 '~합시다(〜ましょう)'를 교토에서는 곱게 <b>『〜まひょ (~마효)』</b>라고 발음한답니다 🚃"
     },
     "story": [
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_33_train_window_sunset.png",
         "audio": "./audio/kotonoha/auto/gemini_de45738fa8.mp3",
@@ -2135,14 +2135,14 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "프로듀서항, 정말로 수고 많으셨어요!",
     "bgImage": "./image/03 gemini/gemini_42_protein_toast_cheers.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #12",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #12",
       "content": "누군가를 격려하거나 칭찬할 때는 <b>「がんばったね (간밧타네 / 힘냈구나/수고했어)」</b>, 축하할 때는 <b>「おめでとう (오메데토- / 축하해)」</b>! 그리고 교토에서는 '정말 애쓰고 노력하셨네요'를 <b>『きばらはったなぁ (키바라핫타나-)』</b>라고 다정하게 축복해 준답니다 🎉"
     },
     "story": [
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_42_protein_toast_cheers.png",
         "audio": "./audio/kotonoha/auto/gemini_397bd39422.mp3",
@@ -2186,8 +2186,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_44_extreme_blush_hide_face.png",
         "audio": "./audio/kotonoha/auto/gemini_c4427b2505.mp3",
@@ -2292,14 +2292,14 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "타코야키는 식기 전에 드시와요?",
     "bgImage": "./image/03 gemini/gemini_30_osaka_takoyaki_tsukkomi.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #2-1",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #2-1",
       "content": "오사카에서는 대화 끝에 <b>『知らんけど (시란케도 - 잘은 모르겠지만/내 알 바 아니지만)』</b>를 마법의 면책 추임새로 붙이고, 교토에서는 상대의 행동을 존중해 물을 때 동사 뒤에 <b>『~はる (~하루 / ~하시다)』</b>를 쓴답니다. '타코야키 드실래요?'는 교토풍으로 <b>『たこ焼き食べはる？ (타코야키 타베하루?)』</b>가 되지요 🐙"
     },
     "story": [
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_30_osaka_takoyaki_tsukkomi.png",
         "audio": "./audio/kotonoha/auto/gemini_da6852f1f4.mp3",
@@ -2311,7 +2311,7 @@ window.KOTONOHA_LESSONS = [
         "bg": "osaka_street",
         "outfit": "menhera",
         "checkpoint": {
-          "question": "제미니가 교토벤으로 '드시겠어요?'라고 말한 표현은?",
+          "question": "텐타냥이 교토벤으로 '드시겠어요?'라고 말한 표현은?",
           "options": [
             "食べはる？ (타베하루?)",
             "寝はる？ (네하루?)"
@@ -2381,8 +2381,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/sd_gemini_04_takoyaki_burn_panic.png",
         "audio": "./audio/kotonoha/auto/gemini_55be804290.mp3",
@@ -2394,7 +2394,7 @@ window.KOTONOHA_LESSONS = [
         "bg": "osaka_street",
         "outfit": "menhera",
         "checkpoint": {
-          "question": "제미니가 문장 끝에 붙인 오사카식 면책 추임새 '아님 말고'는?",
+          "question": "텐타냥이 문장 끝에 붙인 오사카식 면책 추임새 '아님 말고'는?",
           "options": [
             "知らんけど (시란케도)",
             "おおきに (오오키니)"
@@ -2500,7 +2500,7 @@ window.KOTONOHA_LESSONS = [
         "keyPhrase": "熱いうちに食べはる？",
         "speaker": "gemini",
         "audioText": "熱いうちに食べはる？",
-        "prompt": "제미니의 교토벤을 잘 듣고 뜻을 골라보세요! (🐢 저속 재생 가능)",
+        "prompt": "텐타냥의 교토벤을 잘 듣고 뜻을 골라보세요! (🐢 저속 재생 가능)",
         "options": [
           "뜨거울 때 드실래요?",
           "차가울 때 마실래요?",
@@ -2582,14 +2582,14 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "온천욕 후엔 시원한 우유이옵니다",
     "bgImage": "./image/03 gemini/gemini_31_ryokan_yukata_lantern.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #2-2",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #2-2",
       "content": "온천이나 목욕 후 훈훈해진 상태를 <b>『ぬくぬく (누쿠누쿠 - 따끈따끈 포근한)』</b>이라고 표현해요. 또한 밤에 교토 다실에서 작별하거나 잠자리에 들 때 건네는 가장 품격 있는 인사는 <b>『おやすみやす (오야스미야스 / 편히 쉬시와요)』</b>랍니다 🏮"
     },
     "story": [
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_31_ryokan_yukata_lantern.png",
         "audio": "./audio/kotonoha/auto/gemini_f2010dfa05.mp3",
@@ -2658,8 +2658,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_38_winter_kotatsu_mandarin.png",
         "audio": "./audio/kotonoha/auto/gemini_3dc01e2258.mp3",
@@ -2767,7 +2767,7 @@ window.KOTONOHA_LESSONS = [
         "keyPhrase": "ぬくぬく",
         "speaker": "gemini",
         "audioText": "ぬくぬくのまま、よい夢を…おやすみやす、プロデューサーはん。",
-        "prompt": "제미니의 다정한 밤 인사를 듣고 알맞은 뜻을 골라보세요!",
+        "prompt": "텐타냥의 다정한 밤 인사를 듣고 알맞은 뜻을 골라보세요!",
         "options": [
           "따끈한 채로 좋은 꿈 꾸고, 안녕히 주무세요",
           "얼른 일어나서 아침 운동 가시와요",
@@ -2849,14 +2849,14 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "교통카드를 삑 찍고 환승이옵니다",
     "bgImage": "./image/03 gemini/gemini_32_subway_ic_card_tap.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #2-3",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #2-3",
       "content": "일본 대중교통 환승은 <b>『乗り換え (のりかえ, 노리카에)』</b>, 개찰구는 <b>『改札口 (かいさつぐち, 카이사츠구치)』</b>라고 해요. IC카드 잔액이 부족하면 <b>『チャージ (차-지 / 충전)』</b>를 해야 하며, 간사이에선 '이코카(ICOCA)'를 쓰면서 <b>『いこか！(이코카! / 가볼까!)』</b>라는 언어유희도 자주 쓴답니다 🚇"
     },
     "story": [
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_32_subway_ic_card_tap.png",
         "audio": "./audio/kotonoha/auto/gemini_d950683ce8.mp3",
@@ -2868,7 +2868,7 @@ window.KOTONOHA_LESSONS = [
         "bg": "osaka_street",
         "outfit": "menhera",
         "checkpoint": {
-          "question": "제미니가 다음 역에서 해야 한다고 말한 「乗り換え」의 뜻은?",
+          "question": "텐타냥이 다음 역에서 해야 한다고 말한 「乗り換え」의 뜻은?",
           "options": [
             "환승 (갈아타기)",
             "운휴 (운행 중단)"
@@ -2938,8 +2938,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_33_train_window_sunset.png",
         "audio": "./audio/kotonoha/auto/gemini_fc4c139bf4.mp3",
@@ -3047,7 +3047,7 @@ window.KOTONOHA_LESSONS = [
         "keyPhrase": "次の駅で乗り換えどすえ",
         "speaker": "gemini",
         "audioText": "プロデューサーはん、次の駅で乗り換えどすえ。",
-        "prompt": "제미니의 안내를 잘 듣고 어떤 상황인지 맞혀보세요!",
+        "prompt": "텐타냥의 안내를 잘 듣고 어떤 상황인지 맞혀보세요!",
         "options": [
           "다음 역에서 환승해야 한다",
           "이번 역에서 도시락을 사야 한다",
@@ -3129,14 +3129,14 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "뭉친 어깨를 부드럽게 풀어드릴게요",
     "bgImage": "./image/03 gemini/gemini_40_shoulder_massage_care.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #2-4",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #2-4",
       "content": "뭉친 근육을 풀 때는 <b>『ほぐす (호구스 / 풀다, 이완시키다)』</b>, 어깨 결림은 <b>『肩こり (かたこり, 카타코리)』</b>라고 해요. 교토 아가씨가 상대에게 무언가를 정중하고 부드럽게 권유/제안할 때는 <b>『~まひょ (~마효 / ~합시다, ~해드릴게요)』</b>를 쓴답니다 💆"
     },
     "story": [
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_40_shoulder_massage_care.png",
         "audio": "./audio/kotonoha/auto/gemini_8d764c5abe.mp3",
@@ -3148,7 +3148,7 @@ window.KOTONOHA_LESSONS = [
         "bg": "gym_indoor",
         "outfit": "default",
         "checkpoint": {
-          "question": "제미니가 뭉친 어깨를 풀어주겠다고 쓴 동사 「ほぐす」의 뜻은?",
+          "question": "텐타냥이 뭉친 어깨를 풀어주겠다고 쓴 동사 「ほぐす」의 뜻은?",
           "options": [
             "(뭉친 근육을) 풀다",
             "(무거운 바벨을) 들다"
@@ -3205,8 +3205,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/gemini_43_tape_measure_waist_smirk.png",
         "audio": "./audio/kotonoha/auto/gemini_be904a6331.mp3",
         "jpRuby": "ふふ、うちの<ruby>言<rt>い</rt></ruby>うことちゃんと<ruby>聞<rt>き</rt></ruby>かはったご<ruby>褒美<rt>ほうび</rt></ruby>どすえ💛",
@@ -3314,7 +3314,7 @@ window.KOTONOHA_LESSONS = [
         "keyPhrase": "肩がカチカチどす",
         "speaker": "gemini",
         "audioText": "プロデューサーはん、肩がカチカチどす…うちがほぐしまひょ。",
-        "prompt": "제미니의 말을 잘 듣고 무슨 뜻인지 골라보세요!",
+        "prompt": "텐타냥의 말을 잘 듣고 무슨 뜻인지 골라보세요!",
         "options": [
           "어깨가 딱딱하게 뭉쳤네요… 제가 풀어드릴게요",
           "다리가 너무 가벼우시네요… 더 달려볼까요",
@@ -3396,14 +3396,14 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "이 한자, 저와 함께 외우지 않으실래요?",
     "bgImage": "./image/03 gemini/gemini_35_bookstore_kanji_teach.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #2-5",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #2-5",
       "content": "교토벤에서 정중한 권유/부정 의문문인 『~しませんか』는 <b>『~しまへんか (~시마헨카)』</b>가 됩니다. 또 쑥스러워 얼굴이 빨개질 때는 <b>『照れる (てれる, 테레루)』</b>, 진심 어린 작은 정성을 건넬 때는 <b>『ほんの気持ち (혼노 키모치 / 작은 마음의 표시)』</b>라고 해요 📖"
     },
     "story": [
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_35_bookstore_kanji_teach.png",
         "audio": "./audio/kotonoha/auto/gemini_b1252c3279.mp3",
@@ -3415,7 +3415,7 @@ window.KOTONOHA_LESSONS = [
         "bg": "bookstore",
         "outfit": "menhera",
         "checkpoint": {
-          "question": "제미니가 '함께 외우지 않으실래요?'라고 정중히 권유한 간사이 표현은?",
+          "question": "텐타냥이 '함께 외우지 않으실래요?'라고 정중히 권유한 간사이 표현은?",
           "options": [
             "覚えまへんか？ (오보에마헨카?)",
             "忘れまひょ (와스레마효)"
@@ -3457,8 +3457,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_44_extreme_blush_hide_face.png",
         "audio": "./audio/kotonoha/auto/gemini_74f147e27b.mp3",
@@ -3477,10 +3477,10 @@ window.KOTONOHA_LESSONS = [
         "avatar": "./image/01 mio/avatar_mio.png",
         "sceneImg": "./image/01 mio/mio_42_headpat_big_laugh_blush.png",
         "audio": "./audio/kotonoha/auto/mio_6d9cf76251.mp3",
-        "jpRuby": "あはは！ジェミニ真っ赤！よし、<ruby>勉強<rt>べんきょう</rt></ruby>のあとは<ruby>走<rt>はし</rt></ruby>りに行こ！",
-        "jpPlain": "あはは！ジェミニ真っ赤！よし、勉強のあとは走りに行こ！",
-        "pron": "아하하! 제미니 맛카! 요시, 벤쿄-노 아토와 하시리니 이코!",
-        "ko": "아하하! 제미니 얼굴 새빨개졌다! 좋아, 공부 끝나면 러닝 뛰러 가자!",
+        "jpRuby": "あはは！テンタニャン真っ赤！よし、<ruby>勉強<rt>べんきょう</rt></ruby>のあとは<ruby>走<rt>はし</rt></ruby>りに行こ！",
+        "jpPlain": "あはは！テンタニャン真っ赤！よし、勉強のあとは走りに行こ！",
+        "pron": "아하하! 텐타냥 맛카! 요시, 벤쿄-노 아토와 하시리니 이코!",
+        "ko": "아하하! 텐타냥 얼굴 새빨개졌다! 좋아, 공부 끝나면 러닝 뛰러 가자!",
         "expr": "shy",
         "bg": "bookstore",
         "outfit": "casual"
@@ -3581,7 +3581,7 @@ window.KOTONOHA_LESSONS = [
         "keyPhrase": "一緒に覚えまへんか",
         "speaker": "gemini",
         "audioText": "プロデューサーはん、この漢字、一緒に覚えまへんか？",
-        "prompt": "서점에서 제미니가 속삭인 말을 듣고 뜻을 골라보세요!",
+        "prompt": "서점에서 텐타냥이 속삭인 말을 듣고 뜻을 골라보세요!",
         "options": [
           "이 한자, 같이 외우지 않으실래요?",
           "이 책, 반값에 팔지 않으실래요?",
@@ -3635,7 +3635,7 @@ window.KOTONOHA_LESSONS = [
         "keyPhrase": "照れる",
         "speaker": "gemini",
         "avatar": "./image/03 gemini/avatar_gemini.png",
-        "situation": "💕 서점 창가, 제미니가 얼굴을 붉히며",
+        "situation": "💕 서점 창가, 텐타냥이 얼굴을 붉히며",
         "prompt": "「そ、そんなにじっと見つめられたら…うち、照れてしまいますえ…///」에서 「照れる」의 뜻은?",
         "options": [
           "수줍어하다 / 쑥스러워하다",
@@ -3663,14 +3663,14 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "앞치마 입고 만든 특제 토스트이옵니다!",
     "bgImage": "./image/03 gemini/gemini_41_kitchen_apron_cooking.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #2-6",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #2-6",
       "content": "특정한 복장이나 차림새를 한 모습을 <b>『姿 (すがた, 스가타)』</b>라고 부르며, 감사의 축배를 올릴 때는 <b>『乾杯 (かんぱい, 칸파이)』</b>! 교토식 축복 인사는 <b>『おめでとさん (오메데토상 / 축하드려요)』</b>이에요. 단식 시간과 운동을 성실히 지킨 프로듀서를 위한 최고급 영양 만점 식단이옵니다 🥪"
     },
     "story": [
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_41_kitchen_apron_cooking.png",
         "audio": "./audio/kotonoha/auto/gemini_2b64a294d2.mp3",
@@ -3682,7 +3682,7 @@ window.KOTONOHA_LESSONS = [
         "bg": "teahouse_day",
         "outfit": "teahouse",
         "checkpoint": {
-          "question": "제미니가 17시간 단식 달성을 축하하며 쓴 교토벤 '축하해요'는?",
+          "question": "텐타냥이 17시간 단식 달성을 축하하며 쓴 교토벤 '축하해요'는?",
           "options": [
             "おめでとさん (오메데토상)",
             "あかんやん (아캉양)"
@@ -3694,8 +3694,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_42_protein_toast_cheers.png",
         "audio": "./audio/kotonoha/auto/gemini_641a2b47ff.mp3",
@@ -3876,7 +3876,7 @@ window.KOTONOHA_LESSONS = [
         "keyPhrase": "エプロン姿",
         "speaker": "gemini",
         "audioText": "エプロン姿のうちが焼いた、高タンパク特製トーストどす。",
-        "prompt": "제미니의 자랑을 잘 듣고 알맞은 뜻을 골라보세요!",
+        "prompt": "텐타냥의 자랑을 잘 듣고 알맞은 뜻을 골라보세요!",
         "options": [
           "앞치마 차림의 제가 구운 고단백 특제 토스트예요",
           "운동복 차림의 미오가 사 온 샐러드예요",
@@ -3963,14 +3963,14 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "0점에서 다시 시작하는 재출발이옵니다",
     "bgImage": "./image/03 gemini/gemini_38_winter_kotatsu_mandarin.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #3-1",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #3-1",
       "content": "『〜てみる』는 '한번 ~해 보다', 『〜なくちゃ』는 '~해야 해'라는 뜻이에요. 간사이벤에서는 『ほな (호나 / 그럼)』, 부정형 『〜あらへん (아라헨 / ~하지 않다)』, 그리고 격려의 『おきばりやす (오키바리야스 / 힘내세요)』를 기억하시와요. 0점도 백지도, 내일의 한 걸음 앞에서는 그저 출발선일 뿐이랍니다 🍵❄️"
     },
     "story": [
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_38_winter_kotatsu_mandarin.png",
         "audio": "./audio/kotonoha/auto/gemini_4857c625da.mp3",
@@ -3984,8 +3984,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_39_snowy_muffler_blush.png",
         "audio": "./audio/kotonoha/auto/gemini_239f284d5e.mp3",
@@ -3997,7 +3997,7 @@ window.KOTONOHA_LESSONS = [
         "bg": "teahouse_day",
         "outfit": "teahouse",
         "checkpoint": {
-          "question": "제미니가 백지 답안에 가득하다고 말한 '성장 가능성/여지'를 뜻하는 말은?",
+          "question": "텐타냥이 백지 답안에 가득하다고 말한 '성장 가능성/여지'를 뜻하는 말은?",
           "options": [
             "伸びしろ (노비시로)",
             "欠点 (켓텐)"
@@ -4054,8 +4054,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_39_snowy_muffler_blush.png",
         "audio": "./audio/kotonoha/auto/gemini_c39cf709be.mp3",
@@ -4201,7 +4201,7 @@ window.KOTONOHA_LESSONS = [
         "keyPhrase": "明日の朝から再出発",
         "speaker": "gemini",
         "audioText": "ほな、明日の朝から一緒に再出発どす。…約束どすえ。",
-        "prompt": "제미니의 다정한 약속을 잘 듣고 뜻을 골라보세요!",
+        "prompt": "텐타냥의 다정한 약속을 잘 듣고 뜻을 골라보세요!",
         "options": [
           "그럼 내일 아침부터 함께 재출발이에요… 약속이옵니다",
           "그럼 오늘 밤에 당장 시험을 다시 봐요",
@@ -4288,7 +4288,7 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "작은 한 걸음부터, 다시 쓰면 되옵니다",
     "bgImage": "./image/03 gemini/gemini_49_first_line_morning.png",
     "grammarTip": {
-      "title": "🌸 제미니의 교토·오사카벤 노트 #3-2",
+      "title": "🌸 텐타냥의 교토·오사카벤 노트 #3-2",
       "content": "『〜てみる』는 '한번 ~해 보다', 『〜なあかん』은 '~해야 한다(간사이)'예요. 간사이의 『ぼちぼち (보치보치)』는 '슬슬, 그럭저럭'이라는 여유의 말이고, 『三日坊主 (みっかぼうず)』는 사흘 만에 그만두는 사람을 뜻한답니다. 사흘을 넘기면 그건 이미 습관이옵니다 🌱🍵"
     },
     "story": [
@@ -4307,8 +4307,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_49_first_line_morning.png",
         "audio": "./audio/kotonoha/auto/gemini_f45799f0d5.mp3",
@@ -4367,8 +4367,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_39_snowy_muffler_blush.png",
         "audio": "./audio/kotonoha/auto/gemini_bf1bff023a.mp3",
@@ -4380,7 +4380,7 @@ window.KOTONOHA_LESSONS = [
         "bg": "teahouse_day",
         "outfit": "teahouse",
         "checkpoint": {
-          "question": "제미니가 '작심삼일이어도 괜찮아, 천천히 가자'고 할 때 쓴 간사이 부사는?",
+          "question": "텐타냥이 '작심삼일이어도 괜찮아, 천천히 가자'고 할 때 쓴 간사이 부사는?",
           "options": [
             "ぼちぼち (보치보치)",
             "めっちゃ (멧챠)"
@@ -4524,7 +4524,7 @@ window.KOTONOHA_LESSONS = [
         "keyPhrase": "三日坊主でもええのえ",
         "speaker": "gemini",
         "audioText": "三日坊主でもええのえ。ほな、少しずつ、ぼちぼちいきまひょ。",
-        "prompt": "제미니의 격려를 잘 듣고 알맞은 뜻을 골라보세요!",
+        "prompt": "텐타냥의 격려를 잘 듣고 알맞은 뜻을 골라보세요!",
         "options": [
           "작심삼일이어도 괜찮아요. 그럼 조금씩 천천히 해 봐요",
           "사흘 만에 포기하면 절대 안 돼요. 지금 당장 뛰세요",
@@ -4611,7 +4611,7 @@ window.KOTONOHA_LESSONS = [
     "titleKo": "편의점에서 프로틴, 얼마이온지요?",
     "bgImage": "./image/02 kotone/kotone_25_night_convenience_chat.png",
     "grammarTip": {
-      "title": "🌸 제미니의 실전 노트 #3-3 · 일본 편의점 생존 회화",
+      "title": "🌸 텐타냥의 실전 노트 #3-3 · 일본 편의점 생존 회화",
       "content": "일본 편의점(<b>コンビニ</b>) 계산대에서 가장 자주 듣는 2가지! 점원이 <b>「<ruby>温<rt>あたた</rt></ruby>めますか？ (아타타메마스카 / 데워 드릴까요?)」</b>, <b>「<ruby>袋<rt>ふくろ</rt></ruby>はいりますか？ (후쿠로와 이리마스카 / 봉투 필요하세요?)」</b>라고 물을 때, 필요 없으면 <b>「<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です」</b> 또는 <b>「<ruby>袋<rt>ふくろ</rt></ruby>はいりません (봉투는 필요 없어요)」</b>로 깔끔하게 답할 수 있어요! 물건 주문은 <b>「〜を<ruby>一<rt>ひと</rt></ruby>つください (~ 하나 주세요)」</b>, 간사이벤 가격 질문 <b>「なんぼ (얼마)」</b>와 감사 인사 <b>「おおきに」</b>까지 한 번에 마스터해 봅시다 🏪💪"
     },
     "story": [
@@ -4670,8 +4670,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_17_protein_bar.png",
         "audio": "./audio/kotonoha/auto/gemini_dc3cc1aeaa.mp3",
@@ -4699,8 +4699,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_25_post_workout_smoothie.png",
         "audio": "./audio/kotonoha/auto/gemini_ac1b0a340d.mp3",
@@ -4712,7 +4712,7 @@ window.KOTONOHA_LESSONS = [
         "bg": "osaka_street",
         "outfit": "teahouse",
         "checkpoint": {
-          "question": "제미니가 '봉투는 필요 없어요'라고 말한 표현은?",
+          "question": "텐타냥이 '봉투는 필요 없어요'라고 말한 표현은?",
           "options": [
             "袋はいりません (후쿠로와 이리마센)",
             "袋をください (후쿠로오 쿠다사이)"
@@ -4754,8 +4754,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_26_kyoto_teahouse.png",
         "audio": "./audio/kotonoha/auto/gemini_d453c75ff4.mp3",
@@ -5043,8 +5043,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_37_autumn_maple_teacup.png",
         "jpRuby": "あら、プロデューサーはん。<ruby>外<rt>そと</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>どすえ。<ruby>傘<rt>かさ</rt></ruby>は<ruby>持<rt>も</rt></ruby>ってはりますか？☔",
@@ -5055,7 +5055,7 @@ window.KOTONOHA_LESSONS = [
         "bg": "kyoto_teahouse",
         "outfit": "teahouse",
         "checkpoint": {
-          "question": "제미니가 비 오는 날 챙겼는지 물어본 「傘」의 읽기와 뜻은?",
+          "question": "텐타냥이 비 오는 날 챙겼는지 물어본 「傘」의 읽기와 뜻은?",
           "options": [
             "かさ (카사) · 우산",
             "くつ (쿠츠) · 신발",
@@ -5082,8 +5082,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_37_autumn_maple_teacup.png",
         "jpRuby": "ええ、65.3kg<ruby>達成<rt>たっせい</rt></ruby>に7<ruby>日連続<rt>にちれんぞく</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>…ほんまにええ<ruby>調子<rt>ちょうし</rt></ruby>どすわ！ほら、この<ruby>傘<rt>かさ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>りよし💖",
@@ -5111,10 +5111,10 @@ window.KOTONOHA_LESSONS = [
         "nameKo": "코토네",
         "avatar": "./image/02 kotone/avatar_kotone.png",
         "sceneImg": "./image/02 kotone/kotone_20_winter_cocoa_window.jpg",
-        "jpRuby": "わぁ、ジェミニさん照れてますね〜💛 プロデューサーさん、来週はたんぱく質と背中トレも一緒に頑張りましょうね！",
-        "jpPlain": "わぁ、ジェミニさん照れてますね！プロデューサーさん、来週はたんぱく質と背中トレも一緒に頑張りましょうね！",
-        "pron": "와-, 제미니상 테레테마스네! 푸로듀-사-상, 라이슈-와 탄파쿠시츠토 세나카토레모 잇쇼니 간바리마쇼-네!",
-        "ko": "와아, 제미니 씨 부끄러워하시네요~ 💛 프로듀서님, 다음 주엔 단백질이랑 등 운동도 같이 힘내요!",
+        "jpRuby": "わぁ、テンタニャンさん照れてますね〜💛 プロデューサーさん、来週はたんぱく質と背中トレも一緒に頑張りましょうね！",
+        "jpPlain": "わぁ、テンタニャンさん照れてますね！プロデューサーさん、来週はたんぱく質と背中トレも一緒に頑張りましょうね！",
+        "pron": "와-, 텐타냥상 테레테마스네! 푸로듀-사-상, 라이슈-와 탄파쿠시츠토 세나카토레모 잇쇼니 간바리마쇼-네!",
+        "ko": "와아, 텐타냥 씨 부끄러워하시네요~ 💛 프로듀서님, 다음 주엔 단백질이랑 등 운동도 같이 힘내요!",
         "expr": "smile",
         "bg": "kyoto_teahouse",
         "outfit": "casual"
@@ -5140,7 +5140,7 @@ window.KOTONOHA_LESSONS = [
         "keyPhrase": "傘は持っていますか",
         "speaker": "gemini",
         "audioText": "外は雨どすえ。傘は持っていますか？",
-        "prompt": "제미니의 말을 듣고, 무엇을 가지고 있는지 묻고 있는지 고르세요!",
+        "prompt": "텐타냥의 말을 듣고, 무엇을 가지고 있는지 묻고 있는지 고르세요!",
         "options": [
           "우산 (傘)",
           "운동화 (靴)",
@@ -5158,7 +5158,7 @@ window.KOTONOHA_LESSONS = [
         "keyPhrase": "ええ",
         "speaker": "gemini",
         "avatar": "./image/03 gemini/avatar_gemini.png",
-        "situation": "교토 다실에서 제미니가 '오늘 운동 잘 되셨나요?'라고 물었을 때",
+        "situation": "교토 다실에서 텐타냥이 '오늘 운동 잘 되셨나요?'라고 물었을 때",
         "prompt": "정중하고 부드럽게 '네, 정말 좋은 컨디션이에요!'라고 답하려면?",
         "subPrompt": "힌트: 부드러운 긍정 대답 + 간사이벤 '좋은' 모두 「ええ」!",
         "audioText": "ええ、ほんまにええ調子です！",
@@ -5220,7 +5220,7 @@ window.KOTONOHA_LESSONS = [
         "type": "N5 취약복습 · 회화",
         "promptJp": "표준어로는 부드러운 '네(응)', 간사이벤으로는 '좋은(いい)' 뜻으로 쓰이는 말은?",
         "promptPron": "에-",
-        "promptKo": "제미니가 자주 쓰는 교토 말투에도 쏙 들어가는 만능 단어예요! 🍵",
+        "promptKo": "텐타냥이 자주 쓰는 교토 말투에도 쏙 들어가는 만능 단어예요! 🍵",
         "targetWord": "ええ",
         "targetSub": "긍정 대답 / 간사이벤 '좋은'",
         "options": [
@@ -5268,8 +5268,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_winter_kotatsu.png",
         "jpRuby": "プロデューサーはん、<ruby>睡眠不足<rt>すいみんぶそく</rt></ruby>は<ruby>筋肉<rt>きんにく</rt></ruby>の<ruby>敵<rt>てき</rt></ruby>どすえ。ちゃんと7<ruby>時間<rt>じかん</rt></ruby><ruby>寝<rt>ね</rt></ruby>ないと！🍵",
@@ -5280,7 +5280,7 @@ window.KOTONOHA_LESSONS = [
         "bg": "kyoto_teahouse",
         "outfit": "winter",
         "checkpoint": {
-          "question": "제미니가 말한 「ちゃんと7時間寝ないと！」에서 「〜ないと」의 뉘앙스는?",
+          "question": "텐타냥이 말한 「ちゃんと7時間寝ないと！」에서 「〜ないと」의 뉘앙스는?",
           "options": [
             "~하지 않으면 (안 돼) — 의무/조언",
             "~한 덕분에 — 감사/긍정 원인",
@@ -5332,8 +5332,8 @@ window.KOTONOHA_LESSONS = [
       },
       {
         "speaker": "gemini",
-        "nameJp": "ジェミニ",
-        "nameKo": "제미니",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
         "avatar": "./image/03 gemini/avatar_gemini.png",
         "sceneImg": "./image/03 gemini/gemini_winter_kotatsu.png",
         "jpRuby": "ええ、<ruby>雪<rt>ゆき</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は<ruby>傘<rt>かさ</rt></ruby>も<ruby>忘<rt>わす</rt></ruby>れんといてね。プロデューサーはんのおかげで、<ruby>茶屋<rt>ちゃや</rt></ruby>は<ruby>冬<rt>ふゆ</rt></ruby>でもぽかぽかどすわ💖",
@@ -5365,7 +5365,7 @@ window.KOTONOHA_LESSONS = [
         "keyPhrase": "ちゃんと寝ないと",
         "speaker": "gemini",
         "audioText": "睡眠不足は筋肉の敵どすえ。今夜はぐっすり寝ないと！",
-        "prompt": "제미니의 조언을 듣고, 오늘 밤 꼭 해야 할 일이 무엇인지 고르세요!",
+        "prompt": "텐타냥의 조언을 듣고, 오늘 밤 꼭 해야 할 일이 무엇인지 고르세요!",
         "options": [
           "오늘 밤 푹 자야 한다 (ぐっすり寝ないと)",
           "야식을 먹어야 한다",

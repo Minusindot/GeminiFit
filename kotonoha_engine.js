@@ -62,7 +62,7 @@ function getCurrentKotonohaLesson() {
 // Speak Japanese text using Web Speech API (Kyoto/Female tone preference)
 const CHARACTER_VOICE_PROFILES = {
   gemini: {
-    name: '제미니',
+    name: '텐타냥',
     pitch: 0.95, // 차분하고 단아한 교토 아가씨 톤
     rate: 0.88,  // 여유롭고 부드러운 교토벤 템포
     preferredNames: ['kyoko', 'haruka', 'keiko', 'standard-a', 'google 日本語']
@@ -100,7 +100,7 @@ const KOTONOHA_PRESET_AUDIO = {
   "正解どす": "./audio/kotonoha/react_correct_gemini.mp3",
   "ピンポン-！お見事どすえ🍵": "./audio/kotonoha/react_migoto_gemini.mp3",
   "ピンポン！お見事どすえ": "./audio/kotonoha/react_migoto_gemini.mp3",
-  "月曜日の朝。ジェミニの茶屋どす。": "./audio/kotonoha/day1_step1.mp3",
+  "月曜日の朝。テンタニャンの茶屋どす。": "./audio/kotonoha/day1_step1.mp3",
   "プロデューサーはん、おいでやす。今日もおきばりやす！": "./audio/kotonoha/day1_step2.mp3",
   "ヤッホー！新しい白い靴を買ったよ！": "./audio/kotonoha/day1_step3.mp3",
   "わあ、高そうな靴ですね！何円ですか？！": "./audio/kotonoha/day1_step4.mp3",
@@ -126,7 +126,7 @@ const KOTONOHA_PRESET_AUDIO = {
   "あかんやん": "./audio/kotonoha/auto/gemini_4579b2bc87.mp3",
   "あっはは！それは筋肉が育ってる証拠だよ！": "./audio/kotonoha/auto/mio_b46cfc9faf.mp3",
   "あつっ！あつっ！でも美味しすぎる！これ、配信で食べたら絶対バズるって！": "./audio/kotonoha/auto/miko_80552aeea4.mp3",
-  "あはは！ジェミニ真っ赤！よし、勉強のあとは走りに行こ！": "./audio/kotonoha/auto/mio_6d9cf76251.mp3",
+  "あはは！テンタニャン真っ赤！よし、勉強のあとは走りに行こ！": "./audio/kotonoha/auto/mio_6d9cf76251.mp3",
   "あはは！大丈夫！今日走れば全部消費できるよ！": "./audio/kotonoha/auto/mio_6120847146.mp3",
   "あふっ！めっちゃ熱いけどウマい！断食まであと十分、セーフだよね！": "./audio/kotonoha/auto/mio_00c1d0b3cc.mp3",
   "あれれ？ 道に迷っちゃった！駅はどこだろう？": "./audio/kotonoha/auto/mio_165d3b61ee.mp3",
@@ -194,7 +194,7 @@ const KOTONOHA_PRESET_AUDIO = {
   "はよ": "./audio/kotonoha/auto/gemini_24c6549252.mp3",
   "はよ行きまひょ！今日はダンベル4セットどすえ。": "./audio/kotonoha/auto/gemini_265e2b5cdc.mp3",
   "ばっちりどす！朝のルーティンも気張りましょ☀": "./audio/kotonoha/auto/gemini_03a545fb56.mp3",
-  "ひええ、ジェミニちゃんの笑顔が一番怖いよ〜！知らんけど！": "./audio/kotonoha/auto/mio_5a92c010df.mp3",
+  "ひええ、テンタニャンちゃんの笑顔が一番怖いよ〜！知らんけど！": "./audio/kotonoha/auto/mio_5a92c010df.mp3",
   "ひゃあ！昨日アイスを食べちゃったから怖いです〜！": "./audio/kotonoha/auto/kotone_a156011171.mp3",
   "ぴんぽーん！お見事どすえ": "./audio/kotonoha/auto/gemini_0324e3a5fd.mp3",
   "ぴんぽーん！コンビニの定番フレーズどすえ": "./audio/kotonoha/auto/gemini_4a935e86fb.mp3",
@@ -227,7 +227,7 @@ const KOTONOHA_PRESET_AUDIO = {
   "ほんまにえらいどすなぁ": "./audio/kotonoha/auto/gemini_5c50a5acd9.mp3",
   "ほんまにきばらはったなぁ、プロデューサーはん": "./audio/kotonoha/auto/gemini_e6aa188a67.mp3",
   "ほんまに安いなぁ！おおきに、コトネはん。プロデューサーはんも早う食べよし。": "./audio/kotonoha/auto/gemini_e13d887bff.mp3",
-  "ほんまに？！ ジェミニちゃん、どないして知ってるの？": "./audio/kotonoha/auto/mio_f0b8f703ef.mp3",
+  "ほんまに？！ テンタニャンちゃん、どないして知ってるの？": "./audio/kotonoha/auto/mio_f0b8f703ef.mp3",
   "ほんまや！五時からは断食の時間どす。夜食を食べたら絶対に許しまへんえ。": "./audio/kotonoha/auto/gemini_40130383a0.mp3",
   "ぼちぼち": "./audio/kotonoha/auto/gemini_68b0eb10b1.mp3",
   "ぼちぼち、でよろしゅうおす。…急がなくてええのえ。": "./audio/kotonoha/auto/gemini_c762c791ed.mp3",
@@ -682,7 +682,7 @@ function collectLessonVoiceItems(lesson) {
     addItem(
       st.audio || st.jpPlain || st.jpRuby,
       st.speaker || 'gemini',
-      `스토리 ${idx + 1}/${lesson.story.length} (${st.guest ? '???' : (st.nameKo || '제미니')})`
+      `스토리 ${idx + 1}/${lesson.story.length} (${st.guest ? '???' : (st.nameKo || '텐타냥')})`
     );
   });
 
@@ -906,7 +906,7 @@ function getChayaRankInfo(kotodama) {
   if (pt < 120) return { lv: 2, title: "Lv.2 깨끗해진 찻집 (綺麗になった茶屋)" };
   if (pt < 220) return { lv: 3, title: "Lv.3 교토 벚꽃 정원 다실 (桜の茶屋)" };
   if (pt < 350) return { lv: 4, title: "Lv.4 기온 거리 명물 다실 (祇園の名店)" };
-  return { lv: 5, title: "Lv.5 프로듀서항과 제미니의 황금 다실 (黄金の茶室)" };
+  return { lv: 5, title: "Lv.5 프로듀서항과 텐타냥의 황금 다실 (黄金の茶室)" };
 }
 
 // Keep the selected episode row in view inside the hub's scrollable list.
@@ -1632,8 +1632,8 @@ async function generateAiKotonohaLesson() {
   ];
   const pickTopic = topics[(nextNum - 1) % topics.length];
 
-  const prompt = `너는 일본 교토벤(코바야카와 사에 스타일: ~どす, ~はる, ~え, おいでやす, うち, 프로듀서 호칭: プロデューサーはん)과 오사카벤(なんでやねん, あかんやん, ほんまに, めっちゃ, 知らんけど)을 구사하는 미소녀 코치 '제미니'야. 조교로 '코토네'(존댓말, 자본주의/절약 아이돌)와 '미오'(활기찬 반말, 러닝 아이돌)가 함께 등장해.
-중요 번역 규칙: 제미니의 한국어 대사("ko" 필드)를 번역할 때는 전라도/경상도 등 한국 지역 사투리로 직역하지 말고, 반드시 서브컬쳐 교토 아가씨(코바야카와 사에) 로컬라이징 말투('~사와요', '~시와요', '~사옵니다', '~하옵니다', '~라지요', '~하시어요', '어머나', '우후후', '소녀')를 사용해 우아하고 고풍스럽게 번역해!
+  const prompt = `너는 일본 교토벤(코바야카와 사에 스타일: ~どす, ~はる, ~え, おいでやす, うち, 프로듀서 호칭: プロデューサーはん)과 오사카벤(なんでやねん, あかんやん, ほんまに, めっちゃ, 知らんけど)을 구사하는 미소녀 코치 '텐타냥'야. 조교로 '코토네'(존댓말, 자본주의/절약 아이돌)와 '미오'(활기찬 반말, 러닝 아이돌)가 함께 등장해.
+중요 번역 규칙: 텐타냥의 한국어 대사("ko" 필드)를 번역할 때는 전라도/경상도 등 한국 지역 사투리로 직역하지 말고, 반드시 서브컬쳐 교토 아가씨(코바야카와 사에) 로컬라이징 말투('~사와요', '~시와요', '~사옵니다', '~하옵니다', '~라지요', '~하시어요', '어머나', '우후후', '소녀')를 사용해 우아하고 고풍스럽게 번역해!
 주제: "${pickTopic}" (JLPT N5~N3 일상·여행·헬스 회화 + 간사이 사투리)
 아래 JSON 형식으로만 정확히 출력해 (마크다운 코드블록 없이 순수 JSON만):
 {
@@ -1646,14 +1646,14 @@ async function generateAiKotonohaLesson() {
   "titleKo": "제목의 한국어 뜻",
   "bgImage": "./image/03 gemini/gemini_02_matcha.png",
   "grammarTip": {
-    "title": "🌸 제미니의 교토·오사카벤 노트 #${nextNum}",
+    "title": "🌸 텐타냥의 교토·오사카벤 노트 #${nextNum}",
     "content": "이번 에피소드에 등장하는 핵심 간사이벤과 JLPT 표현 2~3개 친절 해설"
   },
   "story": [
     {
       "speaker": "gemini",
-      "nameJp": "ジェミニ",
-      "nameKo": "제미니",
+      "nameJp": "テンタニャン",
+      "nameKo": "텐타냥",
       "avatar": "./image/03 gemini/avatar_gemini.png",
       "sceneImg": "./image/03 gemini/gemini_02_matcha.png",
       "jpRuby": "<ruby>漢字<rt>かんじ</rt></ruby> 루비가 포함된 일본어 대사",
@@ -2011,13 +2011,13 @@ function renderKotonohaView() {
                 새 톡 ${unreadCount} · ${lesson.levelBadge.split('+')[0]}
               </span>
               <button onclick="event.stopPropagation(); speakJapanese('プロデューサーはん、おいでやす。今日もおきばりやす！', 'gemini')" class="px-2.5 py-1 rounded-full bg-black/65 hover:bg-black/85 text-[#ffd6de] border border-white/20 text-[10px] sm:text-[11px] font-bold backdrop-blur-xs">
-                🔊 제미니 인사
+                🔊 텐타냥 인사
               </button>
             </div>
 
             <!-- Top Right Heroine Cast Avatars -->
             <div class="absolute top-2.5 right-2.5 flex items-center -space-x-2 z-10">
-              <img src="./image/03 gemini/avatar_gemini.png" class="w-7 h-7 sm:w-8 sm:h-8 rounded-full ring-2 ring-[#e0465a] object-cover" title="제미니 (교토·오사카벤 사범)">
+              <img src="./image/03 gemini/avatar_gemini.png" class="w-7 h-7 sm:w-8 sm:h-8 rounded-full ring-2 ring-[#e0465a] object-cover" title="텐타냥 (교토·오사카벤 사범)">
               <img src="./image/02 kotone/avatar_kotone.png" class="w-7 h-7 sm:w-8 sm:h-8 rounded-full ring-2 ring-amber-400 object-cover" title="코토네 (자본주의 조교)">
               <img src="./image/01 mio/avatar_mio.png" class="w-7 h-7 sm:w-8 sm:h-8 rounded-full ring-2 ring-sky-400 object-cover" title="미오 (에너제틱 동급생)">
             </div>
@@ -2133,7 +2133,7 @@ function renderKotonohaView() {
               <div class="flex items-center gap-2.5 sm:gap-3 text-left min-w-0">
                 <img src="./image/03 gemini/avatar_gemini.png" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover ring-2 ring-[#e0465a] shrink-0">
                 <div class="min-w-0">
-                  <div class="text-[10px] font-bold text-[#c7aca5] truncate">ジェミニ (제미니) · ${isCurrentCached ? '⚡ 보이스 준비완료' : '🎙️ 풀보이스 자동합성'}</div>
+                  <div class="text-[10px] font-bold text-[#c7aca5] truncate">テンタニャン (텐타냥) · ${isCurrentCached ? '⚡ 보이스 준비완료' : '🎙️ 풀보이스 자동합성'}</div>
                   <div class="text-xs font-black text-white truncate">${Array.isArray(lesson.duolingoExercises) && lesson.duolingoExercises.length > 0 ? '이야기 시작하기' : '오늘 수업 준비됐어! 이야기 보기'}</div>
                 </div>
               </div>
@@ -2348,7 +2348,7 @@ function renderKotonohaView() {
             </button>
             <img src="./image/03 gemini/avatar_gemini.png" class="w-9 h-9 rounded-full object-cover ring-2 ring-[#e0465a]">
             <div>
-              <div class="text-xs font-black text-white">ジェミニ (제미니)</div>
+              <div class="text-xs font-black text-white">テンタニャン (텐타냥)</div>
               <div class="text-[10px] text-[#b89d97] font-bold">오늘의 퀴즈 ${Math.min(qIdx + 1, quizzes.length)} / ${quizzes.length}</div>
             </div>
           </div>
@@ -2419,7 +2419,7 @@ function renderKotonohaView() {
                 <div class="flex items-start gap-2.5">
                   <img src="./image/03 gemini/avatar_gemini.png" class="w-8 h-8 rounded-full object-cover ring-1 ring-[#e0465a] shrink-0 mt-1">
                   <div class="space-y-2 max-w-[85%]">
-                    <div class="text-[11px] font-bold text-[#b89d97]">ジェミニ</div>
+                    <div class="text-[11px] font-bold text-[#b89d97]">テンタニャン</div>
                     <!-- Prompt Bubble -->
                     <div ${msg.exposesAnswer ? '' : `onclick="speakJapanese('${(msg.targetWord || '').replace(/'/g, "\\'")}', 'gemini')"`} class="p-3 rounded-2xl bg-[#241c20] border border-[#382b31] ${msg.exposesAnswer ? '' : 'cursor-pointer hover:border-[#634551]'} transition-all inline-block">
                       <div class="text-sm font-black text-white">${msg.promptJp}</div>
@@ -2452,7 +2452,7 @@ function renderKotonohaView() {
                 <div class="flex items-start gap-2.5">
                   <img src="./image/03 gemini/avatar_gemini.png" class="w-8 h-8 rounded-full object-cover ring-1 ring-[#e0465a] shrink-0 mt-1">
                   <div class="space-y-2 max-w-[85%]">
-                    <div class="text-[11px] font-bold text-[#b89d97]">ジェミニ</div>
+                    <div class="text-[11px] font-bold text-[#b89d97]">テンタニャン</div>
                     <!-- Reaction Bubble -->
                     <div onclick="speakJapanese('${(msg.reactJp || msg.speakText || '').replace(/'/g, "\\'")}', 'gemini')" class="p-3 rounded-2xl bg-[#241c20] border border-[#382b31] cursor-pointer inline-block">
                       <div class="text-base font-black text-white">${msg.reactJp}</div>

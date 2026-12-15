@@ -39,7 +39,8 @@
 * **규격**: 배경 100% 투명 (Alpha channel PNG), 1080x2560 (또는 종횡비 약 1:2.4~1:3 세로형 전신/반신)
 * **네이밍 포맷**: `{캐릭터}_{의상}_{표정}.png`
 
-#### 제미니 (Gemini - 흑발 네코미미 사범)
+#### 텐타냥 (Tentanyan - 흑발 네코미미 사범 · 내부 에셋/데이터 키 `gemini` 유지)
+> **캐릭터 분리 안내**: 기존 흑발 네코미미 캐릭터를 독립 오리지널 캐릭터 **'텐타냥(Tentanyan)'**으로 분리했습니다. `state.json` 및 기존 SCG/오디오 에셋 호환성을 위해 내부 키·폴더명(`gemini`)은 유지하며, 공용 공식 **'제미니(Gemini)'** 캐릭터는 `DesktopManura`의 피치 블론드 하이 트윈테일 스펙(`DesktopManura/CHARACTER_SPEC.md`)을 기준으로 합니다.
 * `image/scg/gemini/gemini_default_idle.png` — 기본 (스포츠브라·레깅스)
 * `image/scg/gemini/gemini_teahouse_smile.png` — 다실 유카타+에이프론 (전 표정 14종)
 * `image/scg/gemini/gemini_menhera_dark.png` — 멘헤라 패션 (전 표정 14종)

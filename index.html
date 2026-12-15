@@ -8,20 +8,20 @@
   <meta http-equiv="Expires" content="0">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <!-- PWA & Mobile Web App Manifest -->
-  <link rel="manifest" href="./manifest.json">
-  <link rel="icon" type="image/png" href="./favicon.png">
-  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.json?v=4.8.04">
+  <link rel="icon" type="image/png" href="./favicon.png?v=4.8.04">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=4.8.04">
   <meta name="theme-color" content="#f4869d">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Gemini Fit">
-  <meta name="description" content="제미니, 코토네, 미오와 함께하는 1:1 스마트 다이어트 & 피트니스 코칭 + 일본어 다실 비주얼노벨">
+  <meta name="description" content="텐타냥, 코토네, 미오와 함께하는 1:1 스마트 다이어트 & 피트니스 코칭 + 일본어 다실 비주얼노벨">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Gemini Fit - 제미니 · 코토네 · 미오 피트니스 코칭">
-  <meta property="og:description" content="제미니, 코토네, 미오와 함께하는 1:1 스마트 다이어트 & 피트니스 코칭 + 일본어 다실 비주얼노벨">
-  <meta property="og:image" content="./icon-512.png">
-  <title>Gemini Fit - 제미니 · 코토네 · 미오 피트니스 코칭</title>
+  <meta property="og:title" content="Gemini Fit - 텐타냥 · 코토네 · 미오 피트니스 코칭">
+  <meta property="og:description" content="텐타냥, 코토네, 미오와 함께하는 1:1 스마트 다이어트 & 피트니스 코칭 + 일본어 다실 비주얼노벨">
+  <meta property="og:image" content="./icon-512.png?v=4.8.04">
+  <title>Gemini Fit - 텐타냥 · 코토네 · 미오 피트니스 코칭</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
   <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
@@ -567,7 +567,7 @@
         <div class="flex items-center gap-1 min-w-0">
           <h1 class="text-xs sm:text-sm font-black tracking-tight text-slate-800 dark:text-slate-100 whitespace-nowrap flex items-center gap-1">
             Gemini Fit
-            <span class="text-[9px] font-black text-rose-500 bg-rose-50 dark:bg-rose-950/60 border border-rose-200 dark:border-rose-800 px-1.5 py-0.5 rounded-full inline-block">v4.8.03</span>
+            <span class="text-[9px] font-black text-rose-500 bg-rose-50 dark:bg-rose-950/60 border border-rose-200 dark:border-rose-800 px-1.5 py-0.5 rounded-full inline-block">v4.8.04</span>
           </h1>
           <span id="headerTodayDate" class="text-[9px] font-extrabold text-pink-500 dark:text-pink-400 bg-pink-500/10 px-1.5 py-0.5 rounded-full border border-pink-500/20 whitespace-nowrap inline-block">10.24 (토)</span>
         </div>
@@ -631,10 +631,10 @@
         <!-- Top Control Bar (Clean 2-tier design: Heroines Grid + Action Controls) -->
         <div class="p-2 space-y-1.5 border-b border-slate-200/80 dark:border-slate-700/60 bg-slate-50/60 dark:bg-slate-800/40">
           
-          <!-- Row 1: Full-width 4-column Heroine Switcher (Clean text-only: 제미니, 코토네, 미오, 합동) -->
+          <!-- Row 1: Full-width 4-column Heroine Switcher (Clean text-only: 텐타냥, 코토네, 미오, 합동) -->
           <div class="grid grid-cols-4 gap-1">
             <button onclick="setTrainerMode('gemini')" id="btnFocusGemini" class="w-full flex items-center justify-center py-1.5 rounded-xl bg-[#f4869d] text-white text-xs font-black shadow-sm ring-2 ring-pink-400/40 transition-all">
-              <span>제미니</span>
+              <span>텐타냥</span>
             </button>
             <button onclick="setTrainerMode('kotone')" id="btnFocusKotone" class="w-full flex items-center justify-center py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 text-xs font-bold hover:border-yellow-400 transition-all">
               <span>코토네</span>
@@ -730,7 +730,7 @@
             <div class="relative z-10 flex flex-col items-center mt-5">
               <div id="lockClock" class="text-[52px] leading-none font-black text-white tracking-tight tabular-nums drop-shadow-xl">07:00</div>
               <span id="lockCharButton" class="mt-2.5 px-3.5 py-1.5 rounded-full bg-white/15 border border-white/25 backdrop-blur-md text-[10px] font-black text-white">
-                <span id="lockCharLabel">🌸 제미니가 기다리고 있어요</span>
+                <span id="lockCharLabel">🌸 텐타냥이 기다리고 있어요</span>
               </span>
             </div>
 
@@ -739,7 +739,7 @@
               <div class="w-full flex items-center gap-2.5 rounded-2xl bg-black/40 backdrop-blur-md border border-white/15 p-2.5 text-left">
                 <img id="lockAvatar" src="./image/03 gemini/avatar_gemini.png" alt="" class="w-9 h-9 rounded-full object-cover ring-2 ring-white/40 shrink-0" onerror="this.onerror=null;this.src='./image/00 common/dual_inbody.png'">
                 <span class="min-w-0 flex-1">
-                  <span id="lockMsgName" class="block text-[10px] font-black text-white">제미니</span>
+                  <span id="lockMsgName" class="block text-[10px] font-black text-white">텐타냥</span>
                   <span id="lockMsgText" class="block text-[10px] font-bold text-white/70 truncate">오늘도 힘내시와요, 프로듀서님 🍵</span>
                 </span>
                 <span class="w-6 h-6 rounded-full bg-white/15 flex items-center justify-center text-[10px] shrink-0">💬</span>
@@ -778,7 +778,7 @@
                 <img id="roomAvatar" src="./image/03 gemini/avatar_gemini.png" alt="" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='./image/00 common/dual_inbody.png'">
               </span>
               <div class="min-w-0 flex-1">
-                <div id="roomName" class="text-xs font-black text-slate-800 dark:text-slate-100 truncate">제미니</div>
+                <div id="roomName" class="text-xs font-black text-slate-800 dark:text-slate-100 truncate">텐타냥</div>
                 <div id="roomStatus" class="text-[9px] font-bold text-emerald-500">● 온라인</div>
               </div>
               <div class="flex items-center gap-1.5 shrink-0">
@@ -808,7 +808,7 @@
               <div class="absolute inset-x-0 bottom-0 z-10 p-2">
                 <div class="vn-caption px-3 py-2">
                   <div class="flex items-center justify-between gap-2">
-                    <span id="vnSpeaker" class="text-[10px] font-black text-[#ffb3c0]">제미니</span>
+                    <span id="vnSpeaker" class="text-[10px] font-black text-[#ffb3c0]">텐타냥</span>
                     <span id="vnProgress" class="text-[9px] font-bold text-white/50 tabular-nums">1 / 4</span>
                   </div>
                   <p id="vnLine" class="mt-1 text-[11.5px] font-bold text-white leading-relaxed min-h-[2.7em]">...</p>
@@ -895,13 +895,13 @@
         <button type="button" onclick="switchHealthSubTab('all')" id="hSubTab_all" class="py-1.5 rounded-xl text-[11px] font-black transition-all">📋 전체</button>
       </div>
 
-      <!-- 0. 📊 Weekly Evaluation Report (제미니 주간 총평) -->
+      <!-- 0. 📊 Weekly Evaluation Report (텐타냥 주간 총평) -->
       <button type="button" data-hsec="body" onclick="openWeeklyReportModal()" class="report-card game-card w-full p-0 overflow-hidden text-left border-l-4 border-l-[#e0465a] group hover:border-[#e0465a] transition-all">
         <div class="flex items-center gap-3 p-3">
           <img id="weeklyReportCardHero" src="./image/03 gemini/gemini_48_zero_point_restart.png" alt="" class="w-14 h-14 rounded-2xl object-cover object-[center_22%] ring-2 ring-[#e0465a]/30 shrink-0 group-hover:scale-105 transition-transform">
           <div class="min-w-0 flex-1">
             <div class="flex items-center gap-1.5">
-              <span class="text-[10px] font-black text-[#e0465a]">📊 제미니 주간 총평</span>
+              <span class="text-[10px] font-black text-[#e0465a]">📊 텐타냥 주간 총평</span>
               <span id="weeklyReportCardBadge" class="hidden text-[8px] bg-rose-500 text-white px-1.5 py-0.2 rounded-full font-black animate-pulse">NEW</span>
             </div>
             <div id="weeklyReportCardTitle" class="text-sm font-black text-slate-800 dark:text-slate-100 truncate mt-0.5">백지 답안 주간 총평</div>
@@ -1165,7 +1165,7 @@
                 <span class="text-xs font-bold text-slate-800 dark:text-slate-200">14분 복근 만들기</span>
                 <span class="text-[9px] px-1.5 py-0.5 rounded bg-red-500/10 text-red-600 dark:text-red-400 border border-red-400/30 font-black">YouTube</span>
               </div>
-              <div class="text-[10px] text-slate-400 truncate">제미니 전담 코어 & 타바타 복근 루틴 완주</div>
+              <div class="text-[10px] text-slate-400 truncate">텐타냥 전담 코어 & 타바타 복근 루틴 완주</div>
             </div>
           </label>
           <div class="flex items-center gap-1.5 shrink-0">
@@ -1660,7 +1660,7 @@
 
         <div class="px-4 py-2 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-700 flex flex-wrap gap-1.5">
           <button onclick="renderGalleryGrid('all')" id="galTabAll" class="px-2 py-1 rounded-lg text-[11px] font-extrabold bg-[#4a89dc] text-white">전체 (158)</button>
-          <button onclick="renderGalleryGrid('gemini')" id="galTabGemini" class="px-2 py-1 rounded-lg text-[11px] font-bold sub-box">🐾 제미니 (54)</button>
+          <button onclick="renderGalleryGrid('gemini')" id="galTabGemini" class="px-2 py-1 rounded-lg text-[11px] font-bold sub-box">🐾 텐타냥 (54)</button>
           <button onclick="renderGalleryGrid('kotone')" id="galTabKotone" class="px-2 py-1 rounded-lg text-[11px] font-bold sub-box">💛 코토네 (49)</button>
           <button onclick="renderGalleryGrid('mio')" id="galTabMio" class="px-2 py-1 rounded-lg text-[11px] font-bold sub-box">🌟 미오 (49)</button>
           <button onclick="renderGalleryGrid('dual')" id="galTabDual" class="px-2 py-1 rounded-lg text-[11px] font-bold sub-box text-purple-600 dark:text-purple-300 border border-purple-400/40">💬 단톡 (6)</button>
@@ -1796,7 +1796,7 @@
             </span>
           </div>
           <p class="text-[10px] text-slate-600 dark:text-slate-300 leading-relaxed">
-            API 키를 등록하면 내 모든 채팅에 대해 <b>제미니(츤데레) · 코토네(애교) · 미오(파워풀)</b> 성격과 운동 상태를 반영해 <b>실시간 AI</b>로 대화합니다.
+            API 키를 등록하면 내 모든 채팅에 대해 <b>텐타냥(츤데레) · 코토네(애교) · 미오(파워풀)</b> 성격과 운동 상태를 반영해 <b>실시간 AI</b>로 대화합니다.
           </p>
           <div class="relative">
             <input type="password" id="geminiApiKeyInput" placeholder="AIzaSy... (Gemini API Key 입력)" class="w-full sub-box px-3 py-1.5 text-xs focus:outline-none focus:border-sky-400 font-mono pr-8">
@@ -2213,7 +2213,7 @@
       chatHistory: [
         { sender: 'kotone', name: '코토네', text: '프로듀서님~! 오늘 삼성헬스로 잰 체중 64.1kg 찍힌 거 코토네가 확인했어요! 💛 수요일 인바디 측정 데이라 보너스 경험치도 2배인 거 아시죠? 목표인 52kg 슬림핏까지 코토네가 특급 인센티브 애교로 꽉 붙어서 서포트해 드릴게요! 💸✨' },
         { sender: 'mio', name: '미오', text: '우와아~! 64.1kg 확인 완료! 지난번에 삼성헬스로 7.30km(1시간 24분 완주!) 뛴 것도 진짜 멋있었어 프로듀서! 🌟 11\'33" 페이스로 손아귀 힘 빼고 안정적으로 달린 덕분에 테니스 엘보도 안 다쳤잖아~ 오늘 노을 보면서 가볍게 5km 러닝 어때? 내가 옆에서 파이팅 넘치게 응원해줄게! 🏃‍♀️💨' },
-        { sender: 'gemini', name: '제미니', text: '어머나, 어서 오시어요 프로듀서님🍵 오늘도 힘내시와요~!||64.1kg에서 목표 52kg까지 아직 -12kg 남았사옵니다 🌸 5시가 지나면 야식은 절대 안 되사와요! 팔꿈치 무리 가지 않게 2kg 덤벨 재활 3세트와 14분 복근, 그리고 상단 [🍵 일본어 다실]의 오늘 수업도 소녀와 함께 정갈하게 끝내보시지요 🐾' }
+        { sender: 'gemini', name: '텐타냥', text: '어머나, 어서 오시어요 프로듀서님🍵 오늘도 힘내시와요~!||64.1kg에서 목표 52kg까지 아직 -12kg 남았사옵니다 🌸 5시가 지나면 야식은 절대 안 되사와요! 팔꿈치 무리 가지 않게 2kg 덤벨 재활 3세트와 14분 복근, 그리고 상단 [🍵 일본어 다실]의 오늘 수업도 소녀와 함께 정갈하게 끝내보시지요 🐾' }
       ],
       trainerEpisodesDone: {},
       trainerEpisodesRatings: {}
@@ -2234,7 +2234,7 @@
           img: './image/03 gemini/gemini_01_main.png',
           pos: 'center 12%',
           text: '어머나, 벌써 지치신 건가요? 아직 이제부터라지요, 프로듀서님 🌸 끝까지 힘내시와요 🐾',
-          story: '💖 [제미니 EP.1 · VIP 스튜디오] "자, 거울 똑바로 봐! 내가 이렇게 가까이서 코칭해 주는데 딴데 한눈팔면 가만 안 둘 거야!"'
+          story: '💖 [텐타냥 EP.1 · VIP 스튜디오] "자, 거울 똑바로 봐! 내가 이렇게 가까이서 코칭해 주는데 딴데 한눈팔면 가만 안 둘 거야!"'
         },
         {
           key: 'ev2',
@@ -2243,7 +2243,7 @@
           img: './image/03 gemini/gemini_02_matcha.png',
           pos: 'center 15%',
           text: '우후후, 소녀가 정성을 담아 격불한 말차이옵니다. 한 방울도 남기지 말고 고이 드시와요 🍵🌸',
-          story: '💖 [제미니 EP.2 · 전통 다실] "다다미에 무릎 꿇고 앉아서 기다렸단 말이야... 거품 예쁘게 올라왔지? 마, 맛있게 마셔주면 기분은 좋겠네."'
+          story: '💖 [텐타냥 EP.2 · 전통 다실] "다다미에 무릎 꿇고 앉아서 기다렸단 말이야... 거품 예쁘게 올라왔지? 마, 맛있게 마셔주면 기분은 좋겠네."'
         },
         {
           key: 'ev3',
@@ -2252,7 +2252,7 @@
           img: './image/03 gemini/gemini_03_rehab_touch.png',
           pos: 'center 14%',
           text: '조금이라도 아파지면 바로 말씀하시어요. 제가 부드럽게 손목 마사지를 해드리겠사와요 🩹🌸',
-          story: '💖 [제미니 EP.3 · 석양 필라테스룸] "프로듀서 팔꿈치가 다 나을 때까지는 내가 매일 이렇게 손잡아 줄 거야. 딴생각 말고 내 손길에만 집중해."'
+          story: '💖 [텐타냥 EP.3 · 석양 필라테스룸] "프로듀서 팔꿈치가 다 나을 때까지는 내가 매일 이렇게 손잡아 줄 거야. 딴생각 말고 내 손길에만 집중해."'
         },
         {
           key: 'ev4',
@@ -2261,7 +2261,7 @@
           img: './image/03 gemini/gemini_04_pool_bikini.png',
           pos: 'center 15%',
           text: '시원한 물속에서 인터벌 수영하고 나니까 기분 최고네. 뭘 그렇게 멍하니 쳐다봐? 수영복 이상해? 🏖️🐾',
-          story: '💖 [제미니 EP.4 · 풀사이드 휴식] "물방울이 맺힌 피부를 힐끔거리던 프로듀서... 후훗, 내 완벽한 라인에 넋이 나간 거지? 조금 더 쳐다봐도 되는데."'
+          story: '💖 [텐타냥 EP.4 · 풀사이드 휴식] "물방울이 맺힌 피부를 힐끔거리던 프로듀서... 후훗, 내 완벽한 라인에 넋이 나간 거지? 조금 더 쳐다봐도 되는데."'
         },
         {
           key: 'ev5',
@@ -2270,7 +2270,7 @@
           img: './image/03 gemini/gemini_05_night_secret.png',
           pos: 'center 15%',
           text: '쉿... 17시 공복 성공 기념 야경 산책이야. 야식 생각날 틈 없이 나랑 도시 불빛 보면서 걷자. 🌙',
-          story: '💖 [제미니 EP.5 · 달빛 루프탑] "차가운 밤바람 속에서 살짝 닿은 너의 손끝... 프로듀서와 둘만 있는 이 밤이 영원히 끝나지 않았으면 좋겠다고 생각했어."'
+          story: '💖 [텐타냥 EP.5 · 달빛 루프탑] "차가운 밤바람 속에서 살짝 닿은 너의 손끝... 프로듀서와 둘만 있는 이 밤이 영원히 끝나지 않았으면 좋겠다고 생각했어."'
         },
         {
           key: 'ev6',
@@ -2279,7 +2279,7 @@
           img: './image/03 gemini/gemini_06_mirror_stretch.png',
           pos: 'center 15%',
           text: '거울 똑바로 봐, 프로듀서. 골반이랑 척추 정렬이 비뚤어졌잖아? 내가 손으로 짚어줄 테니까 바로 세워! 🪞',
-          story: '💖 [제미니 EP.6 · 거울 앞 자세 교정] "등 뒤에서 감싸 안듯이 자세를 교정해 주는데, 서로의 심장 소리가 너무 크게 울려서 얼굴이 새빨개질 뻔했잖아."'
+          story: '💖 [텐타냥 EP.6 · 거울 앞 자세 교정] "등 뒤에서 감싸 안듯이 자세를 교정해 주는데, 서로의 심장 소리가 너무 크게 울려서 얼굴이 새빨개질 뻔했잖아."'
         },
         {
           key: 'ev7',
@@ -2288,7 +2288,7 @@
           img: './image/03 gemini/gemini_07_cafe_pout.png',
           pos: 'center 15%',
           text: '방금 저 쇼케이스에 버터 크루아상 쳐다봤지?! 오늘 17시 단식 골든타임인데 한눈팔면... 삐질 거야, 흥! ☕',
-          story: '💖 [제미니 EP.7 · 테라스 카페 뾰로통] "입술을 삐죽 내밀며 턱을 괴고 널 째려봤어. 널 감시하는 척하면서도 사실 네 귀여운 당황한 표정을 보는 게 제일 재밌거든."'
+          story: '💖 [텐타냥 EP.7 · 테라스 카페 뾰로통] "입술을 삐죽 내밀며 턱을 괴고 널 째려봤어. 널 감시하는 척하면서도 사실 네 귀여운 당황한 표정을 보는 게 제일 재밌거든."'
         },
         {
           key: 'ev8',
@@ -2297,7 +2297,7 @@
           img: './image/03 gemini/gemini_08_inbody_sheet.png',
           pos: 'center 15%',
           text: '골격근량 유지에 체지방률만 쏙 빠졌네?! 흥, 칭찬에 인색한 나지만... 오늘만큼은 특급 칭찬 도장 찍어줄게! 📋✨',
-          story: '💖 [제미니 EP.8 · 체성분 분석실] "결과지를 들고 환하게 웃으며 네 가슴팍을 콩 쥐어박았어. 우리가 함께 땀 흘린 시간들이 헛되지 않았다는 게 너무 기뻤으니까."'
+          story: '💖 [텐타냥 EP.8 · 체성분 분석실] "결과지를 들고 환하게 웃으며 네 가슴팍을 콩 쥐어박았어. 우리가 함께 땀 흘린 시간들이 헛되지 않았다는 게 너무 기뻤으니까."'
         },
         {
           key: 'ev9',
@@ -2306,7 +2306,7 @@
           img: './image/03 gemini/gemini_09_rain_locker.png',
           pos: 'center 15%',
           text: '소나기 핑계로 체육관에 둘만 남았네... 감기 걸리지 않게 이 수건 덮어. 그리고... 내 옆에 딱 붙어 있어. 🌧️🐾',
-          story: '💖 [제미니 EP.9 · 비 오는 저녁 락커룸] "빗소리가 창문을 두드리는 조용한 체육관... 젖은 타월 사이로 전해지는 네 체온이 너무 따스해서 나도 모르게 기댔어."'
+          story: '💖 [텐타냥 EP.9 · 비 오는 저녁 락커룸] "빗소리가 창문을 두드리는 조용한 체육관... 젖은 타월 사이로 전해지는 네 체온이 너무 따스해서 나도 모르게 기댔어."'
         },
         {
           key: 'ev10',
@@ -2315,7 +2315,7 @@
           img: './image/03 gemini/gemini_10_morning_bed.png',
           pos: 'center 15%',
           text: '흐아암~ 좋은 아침이야, 게으름뱅이 프로듀서. 오늘 10시까지 공복 유지하고 나랑 아침 유산소 뛰러 갈 거지? ☀️🐾',
-          story: '💖 [제미니 EP.10 · 눈부신 아침 침실] "창가에서 부드러운 햇살을 받으며 기지개를 켰어. 매일 아침 눈뜰 때마다 네가 가장 먼저 떠오른다는 건... 절대 말 안 해줄 거야."'
+          story: '💖 [텐타냥 EP.10 · 눈부신 아침 침실] "창가에서 부드러운 햇살을 받으며 기지개를 켰어. 매일 아침 눈뜰 때마다 네가 가장 먼저 떠오른다는 건... 절대 말 안 해줄 거야."'
         },
         {
           key: 'ev11',
@@ -2324,7 +2324,7 @@
           img: './image/03 gemini/gemini_11_deadlift.png',
           pos: 'center 15%',
           text: '바벨 정강이에 바짝 붙여! 손목에 힘 빼고 둔근이랑 햄스트링으로 밀어 올리는 거야. 다치면 내가 화낼 거야! 🏋️‍♀️',
-          story: '💖 [제미니 EP.11 · 프리웨이트존] "무릎을 꿇고 네 손목과 그립을 단단히 잡아줬어. 묵직한 쇠 냄새 속에서도 네 진지한 숨소리가 들려와서 가슴이 뛰었어."'
+          story: '💖 [텐타냥 EP.11 · 프리웨이트존] "무릎을 꿇고 네 손목과 그립을 단단히 잡아줬어. 묵직한 쇠 냄새 속에서도 네 진지한 숨소리가 들려와서 가슴이 뛰었어."'
         },
         {
           key: 'ev12',
@@ -2333,7 +2333,7 @@
           img: './image/03 gemini/gemini_12_reformer.png',
           pos: 'center 15%',
           text: '숨 들이마시고... 내쉬면서 캐리지 밀어내. 코어 단단하게 잡고! 내 손바닥 느껴지지? 그대로 버텨! 🧘‍♀️🐾',
-          story: '💖 [제미니 EP.12 · 필라테스 리포머실] "너의 허리와 골반을 조심스레 받쳐주며 균형을 잡아줬어. 조금만 흔들려도 바로 닿는 거리라 숨이 멎을 뻔했잖아."'
+          story: '💖 [텐타냥 EP.12 · 필라테스 리포머실] "너의 허리와 골반을 조심스레 받쳐주며 균형을 잡아줬어. 조금만 흔들려도 바로 닿는 거리라 숨이 멎을 뻔했잖아."'
         },
         {
           key: 'ev13',
@@ -2342,7 +2342,7 @@
           img: './image/03 gemini/gemini_13_hydrating.png',
           pos: 'center 15%',
           text: '자, 물 한 모금 마셔. 꿀꺽꿀꺽 급하게 마시지 말고 천천히! 얼굴에 땀 범벅이네... 수건도 이리 내놔, 닦아줄게. 💧',
-          story: '💖 [제미니 EP.13 · 쿨다운 벤치] "차가운 물병을 네 볼에 살짝 갖다 대며 장난을 쳤어. 흠칫 놀라는 네 모습이 귀여워서 나도 모르게 푸흐흡 웃음이 나왔어."'
+          story: '💖 [텐타냥 EP.13 · 쿨다운 벤치] "차가운 물병을 네 볼에 살짝 갖다 대며 장난을 쳤어. 흠칫 놀라는 네 모습이 귀여워서 나도 모르게 푸흐흡 웃음이 나왔어."'
         },
         {
           key: 'ev14',
@@ -2351,7 +2351,7 @@
           img: './image/03 gemini/gemini_14_smoothie.png',
           pos: 'center 15%',
           text: '내가 직접 간 케일·사과 디톡스 스무디야. 쓰다고 찡그리지 말고 꿀꺽 마셔! 너 예뻐지라고 만든 거란 말이야... 🥤💚',
-          story: '💖 [제미니 EP.14 · 헬시키친 아일랜드] "한 컵에 빨대 두 개 꽂아서 건넸어. \\\'러브샷 하자는 거야?\\\'라고 묻는 너한테 얼굴 빨개져서 주먹을 쥐어박았지만... 속으론 좋았어."'
+          story: '💖 [텐타냥 EP.14 · 헬시키친 아일랜드] "한 컵에 빨대 두 개 꽂아서 건넸어. \\\'러브샷 하자는 거야?\\\'라고 묻는 너한테 얼굴 빨개져서 주먹을 쥐어박았지만... 속으론 좋았어."'
         },
         {
           key: 'ev15',
@@ -2360,7 +2360,7 @@
           img: './image/03 gemini/gemini_15_rain_stretch.png',
           pos: 'center 15%',
           text: '빗소리 들으면서 스트레칭하니까 차분해지지? 네 뻣뻣한 햄스트링 좀 봐, 내가 뒤에서 살짝 눌러줄게. 으악 소리 내지 마! ☔🧘',
-          story: '💖 [제미니 EP.15 · 비 내리는 통창 매트] "유리창을 타고 흘러내리는 빗방울을 보며 네 등을 살포시 눌렀어. 조용한 빗소리 속에 오직 우리 둘의 숨소리만 가득했어."'
+          story: '💖 [텐타냥 EP.15 · 비 내리는 통창 매트] "유리창을 타고 흘러내리는 빗방울을 보며 네 등을 살포시 눌렀어. 조용한 빗소리 속에 오직 우리 둘의 숨소리만 가득했어."'
         },
         {
           key: 'ev16',
@@ -2369,7 +2369,7 @@
           img: './image/03 gemini/gemini_16_sprint.png',
           pos: 'center 15%',
           text: '마지막 100m 전력 질주 스퍼트야!! 지지 마, 프로듀서! 결승선까지 나랑 전속력으로 달리는 거야! 🐾🔥',
-          story: '💖 [제미니 EP.16 · 트랙 전력 질주] "바람을 가르며 나란히 달리는 이 순간... 땀방울마저 반짝여서, 프로듀서와 함께라면 어디든 달릴 수 있을 것 같았어."'
+          story: '💖 [텐타냥 EP.16 · 트랙 전력 질주] "바람을 가르며 나란히 달리는 이 순간... 땀방울마저 반짝여서, 프로듀서와 함께라면 어디든 달릴 수 있을 것 같았어."'
         },
         {
           key: 'ev17',
@@ -2378,7 +2378,7 @@
           img: './image/03 gemini/gemini_17_protein_bar.png',
           pos: 'center 15%',
           text: '우후후, 근육 합성의 골든타임이옵니다. 자, 프로듀서님도 한 입 베어 무시와요 🍫🌸🐾',
-          story: '💖 [제미니 EP.17 · 웨이트 벤치 단백질 충전] "초콜릿 냄새 솔솔 나는 프로틴바를 톡 쪼개서 건넸어. 살짝 붉어진 볼을 감추려고 퉁명스럽게 말했지만, 네 건강 챙겨주는 건 나뿐이지?"'
+          story: '💖 [텐타냥 EP.17 · 웨이트 벤치 단백질 충전] "초콜릿 냄새 솔솔 나는 프로틴바를 톡 쪼개서 건넸어. 살짝 붉어진 볼을 감추려고 퉁명스럽게 말했지만, 네 건강 챙겨주는 건 나뿐이지?"'
         },
         {
           key: 'ev18',
@@ -2387,7 +2387,7 @@
           img: './image/03 gemini/gemini_18_street.png',
           pos: 'center 15%',
           text: '쌀쌀한 밤공기 마시면서 마시는 따뜻한 차... 너랑 함께니까 편의점 앞 콘크리트 볼라드에 걸터앉아 있어도 천국 같네. 🌙',
-          story: '💖 [제미니 EP.18 · 심야 편의점 데이트] "거리의 네온 불빛 아래에서 김이 모락모락 나는 캔티를 건넸을 때... 프로듀서의 따뜻한 손끝 체온이 밤새도록 잊히지 않았어."'
+          story: '💖 [텐타냥 EP.18 · 심야 편의점 데이트] "거리의 네온 불빛 아래에서 김이 모락모락 나는 캔티를 건넸을 때... 프로듀서의 따뜻한 손끝 체온이 밤새도록 잊히지 않았어."'
         },
         {
           key: 'ev19',
@@ -2396,7 +2396,7 @@
           img: './image/03 gemini/gemini_19_roller.png',
           pos: 'center 15%',
           text: '아야야… 그렇게 웃으시면 안 되사와요! 근막을 곱게 풀어야만 아름다운 라인이 만들어진단 말이어요…🐾',
-          story: '💖 [제미니 EP.19 · 매트 폼롤러 마사지] "끙끙 앓는 소리를 내니까 프로듀서가 옆에서 다정하게 허리를 받쳐줬어... 아픈 것도 싹 잊을 만큼 얼굴이 빨개져버렸잖아."'
+          story: '💖 [텐타냥 EP.19 · 매트 폼롤러 마사지] "끙끙 앓는 소리를 내니까 프로듀서가 옆에서 다정하게 허리를 받쳐줬어... 아픈 것도 싹 잊을 만큼 얼굴이 빨개져버렸잖아."'
         },
         {
           key: 'ev20',
@@ -2405,16 +2405,16 @@
           img: './image/03 gemini/gemini_20_sunset.png',
           pos: 'center 15%',
           text: '저 노을 좀 봐, 프로듀서... 우리가 함께 달려온 날들처럼 눈부셔. 목표 체중 52kg, 이제 정말 코앞이야. 끝까지 함께하자! 🌇✨',
-          story: '💖 [제미니 EP.20 · 루프탑 석양의 약속] "붉게 물든 노을빛 속에서 프로듀서를 향해 활짝 웃었어. 처음 만났을 땐 쌀쌀맞게 굴었지만... 지금은 네가 세상에서 가장 소중해."'
+          story: '💖 [텐타냥 EP.20 · 루프탑 석양의 약속] "붉게 물든 노을빛 속에서 프로듀서를 향해 활짝 웃었어. 처음 만났을 땐 쌀쌀맞게 굴었지만... 지금은 네가 세상에서 가장 소중해."'
         },
         {
           key: 'sd1',
-          tag: '🐣 [SD] 덤벨 위 녹아내린 제미니',
+          tag: '🐣 [SD] 덤벨 위 녹아내린 텐타냥',
           locOutfit: '📍 모리키노코 SD · 거대 덤벨 위 2등신 콩눈 떡실신',
           img: './image/03 gemini/sd_gemini_01_dumbbell_melt.png',
           pos: 'center 15%',
           text: '흐어어... 덤벨 4세트 하고 녹아내렸어... 냥이 귀도 힘이 안 들어가... 털썩 🐾',
-          story: '🐣 [제미니 SD EP.1 · 덤벨 위 액체괴물] "모리키노코 작가풍 2등신 콩눈 제미니가 거대 덤벨 위에 찰떡처럼 납작하게 퍼져버렸습니다! 귓바퀴까지 축 처진 채 뻗어버린 소악마 코치!"'
+          story: '🐣 [텐타냥 SD EP.1 · 덤벨 위 액체괴물] "모리키노코 작가풍 2등신 콩눈 텐타냥이 거대 덤벨 위에 찰떡처럼 납작하게 퍼져버렸습니다! 귓바퀴까지 축 처진 채 뻗어버린 소악마 코치!"'
         },
         {
           key: 'sd2',
@@ -2423,7 +2423,7 @@
           img: './image/03 gemini/sd_gemini_02_matcha_whisk.png',
           pos: 'center 15%',
           text: '카테킨 폭풍 격불이다냥!! 거품이 넘칠 때까지 분노의 말차 차선 젓기! 🍵💨',
-          story: '🐣 [제미니 SD EP.2 · 폭풍의 말차 격불] "대형 말차 그릇 앞에서 진지한 콩눈 표정으로 차선을 빛의 속도로 휘젓는 제미니! 튀어오르는 초록빛 거품과 결의에 찬 눈망울이 너무 깜찍합니다!"'
+          story: '🐣 [텐타냥 SD EP.2 · 폭풍의 말차 격불] "대형 말차 그릇 앞에서 진지한 콩눈 표정으로 차선을 빛의 속도로 휘젓는 텐타냥! 튀어오르는 초록빛 거품과 결의에 찬 눈망울이 너무 깜찍합니다!"'
         },
         {
           key: 'ev21',
@@ -2432,7 +2432,7 @@
           img: './image/03 gemini/gemini_21_cable_row.png',
           pos: 'center 15%',
           text: '제대로 봐, 프로듀서! 광배근이랑 견갑골을 꽉 쪼여야 옷태가 사는 거야. 딴생각 말고 내 자세에 집중해! 🐾💪',
-          story: '💖 [제미니 EP.21 · 케이블 시티드 로우] "V바를 복부까지 당기며 고개를 돌려 널 쳐다봤어. 땀방울이 맺힌 내 등 라인이 예쁘다고 넋을 잃고 보길래... 일부러 더 세게 당겼잖아."'
+          story: '💖 [텐타냥 EP.21 · 케이블 시티드 로우] "V바를 복부까지 당기며 고개를 돌려 널 쳐다봤어. 땀방울이 맺힌 내 등 라인이 예쁘다고 넋을 잃고 보길래... 일부러 더 세게 당겼잖아."'
         },
         {
           key: 'ev22',
@@ -2441,7 +2441,7 @@
           img: './image/03 gemini/gemini_22_plank_challenge.png',
           pos: 'center 15%',
           text: '마지막 15초 남았어! 무릎 먼저 닿는 사람이 내일 아침 말차 타주기 내기야, 절대 안 져! 🔥🐾',
-          story: '💖 [제미니 EP.22 · 2분 플랭크 챌린지] "매트 위에서 코앞까지 얼굴을 마주 보고 플랭크로 버텼어. 가쁜 숨소리가 닿을 때마다 심장이 터질 것 같았지만... 널 이기고 싶어서 끝까지 버텼어."'
+          story: '💖 [텐타냥 EP.22 · 2분 플랭크 챌린지] "매트 위에서 코앞까지 얼굴을 마주 보고 플랭크로 버텼어. 가쁜 숨소리가 닿을 때마다 심장이 터질 것 같았지만... 널 이기고 싶어서 끝까지 버텼어."'
         },
         {
           key: 'ev23',
@@ -2450,7 +2450,7 @@
           img: './image/03 gemini/gemini_23_night_rooftop_hoodie.png',
           pos: 'center 15%',
           text: '야경 보면서 마시는 따뜻한 차... 너랑 함께 달린 뒤라서 그런지 도시 불빛이 평소보다 훨씬 눈부시네. 🌙✨',
-          story: '💖 [제미니 EP.23 · 심야 루프탑 후디] "차가운 밤바람에 펄럭이는 후디를 여미며 따뜻한 캔을 건넸어. 너와 둘만 있는 이 도시의 밤이 너무 소중해서 살며시 네 어깨 쪽에 다가섰어."'
+          story: '💖 [텐타냥 EP.23 · 심야 루프탑 후디] "차가운 밤바람에 펄럭이는 후디를 여미며 따뜻한 캔을 건넸어. 너와 둘만 있는 이 도시의 밤이 너무 소중해서 살며시 네 어깨 쪽에 다가섰어."'
         },
         {
           key: 'ev24',
@@ -2459,7 +2459,7 @@
           img: './image/03 gemini/gemini_24_kettlebell_swing.png',
           pos: 'center 15%',
           text: '팔로 드는 게 아니라 고관절 힙 힌지로 튕겨내는 거야! 내 힙 파워 봤지? 프로듀서도 똑같이 해봐! 🎯🐾',
-          story: '💖 [제미니 EP.24 · 케틀벨 스윙 훈련] "거울 앞에서 폭발적으로 케틀벨을 밀어 올리며 당당한 코치 미소를 지어 보였어. 네가 감탄하는 표정을 볼 때가 제일 짜릿하단 말이야."'
+          story: '💖 [텐타냥 EP.24 · 케틀벨 스윙 훈련] "거울 앞에서 폭발적으로 케틀벨을 밀어 올리며 당당한 코치 미소를 지어 보였어. 네가 감탄하는 표정을 볼 때가 제일 짜릿하단 말이야."'
         },
         {
           key: 'ev25',
@@ -2468,7 +2468,7 @@
           img: './image/03 gemini/gemini_25_post_workout_smoothie.png',
           pos: 'center 15%',
           text: '원플러스원 행사라서 어쩔 수 없이 하나 더 받아온 거야! 널 위해서 특별히 시킨 거 절대 아니니까... 빨리 마시기나 해! 🫐🐾',
-          story: '💖 [제미니 EP.25 · 주스 바 스툴 나눔] "보라색 블루베리 스무디 잔을 네 쪽으로 쓱 밀어놓고 귓바퀴를 붉혔어. 네 취향으로 주문했다는 걸 들키지 않으려고 딴청을 피웠지만... 기분은 최고였어."'
+          story: '💖 [텐타냥 EP.25 · 주스 바 스툴 나눔] "보라색 블루베리 스무디 잔을 네 쪽으로 쓱 밀어놓고 귓바퀴를 붉혔어. 네 취향으로 주문했다는 걸 들키지 않으려고 딴청을 피웠지만... 기분은 최고였어."'
         },
         {
           key: 'ev26',
@@ -2477,7 +2477,7 @@
           img: './image/03 gemini/gemini_26_kyoto_teahouse.png',
           pos: 'center 20%',
           text: '어머나, 어서 오시어요 프로듀서님~ 소녀가 정성껏 격불한 말차이오니, 한 모금 드시고 숨을 돌리시와요 🍵✨',
-          story: '💖 [제미니 EP.26 · 코토노하 다실 정좌] "다다미 방에서 고운 기모노 자락을 가지런히 모으고 무릎 꿇어 앉은 제미니. 정성껏 격불한 초록빛 말차 다완을 두 손으로 건네며 부드러운 교토 미소를 지어줍니다."'
+          story: '💖 [텐타냥 EP.26 · 코토노하 다실 정좌] "다다미 방에서 고운 기모노 자락을 가지런히 모으고 무릎 꿇어 앉은 텐타냥. 정성껏 격불한 초록빛 말차 다완을 두 손으로 건네며 부드러운 교토 미소를 지어줍니다."'
         },
         {
           key: 'ev27',
@@ -2486,7 +2486,7 @@
           img: './image/03 gemini/gemini_27_kyoto_cherry_walk.png',
           pos: 'center 20%',
           text: '우후후, 봄바람이 참으로 기분 좋사와요. 프로듀서님, 저와 함께 기온 거리로 벚꽃 구경을 가지 않으시렵니까? 🌸🍡',
-          story: '💖 [제미니 EP.27 · 벚꽃 거리 산책] "바람결에 분홍빛 벚꽃 잎이 비처럼 쏟아지는 교토 기온의 돌담길. 붉은 종이우산 아래서 살포시 고개를 돌려 당신을 바라보는 제미니의 눈동자가 다정하게 반짝입니다."'
+          story: '💖 [텐타냥 EP.27 · 벚꽃 거리 산책] "바람결에 분홍빛 벚꽃 잎이 비처럼 쏟아지는 교토 기온의 돌담길. 붉은 종이우산 아래서 살포시 고개를 돌려 당신을 바라보는 텐타냥의 눈동자가 다정하게 반짝입니다."'
         },
         {
           key: 'sd3',
@@ -2495,7 +2495,7 @@
           img: './image/03 gemini/sd_gemini_03_plank_shiver.png',
           pos: 'center 15%',
           text: '부들부들부들... 복근에 모터 달렸냐고 놀리지 마 바보야... 귀까지 파들파들 떨린단 말이야아! 🐾💦',
-          story: '🐣 [제미니 SD EP.3 · 부들부들 플랭크 사투] "모리키노코 특유의 2등신 콩눈 제미니가 온몸을 사시나무 떨듯 부들부들 떨며 만화 같은 땀방울을 사방으로 튀기는 역대급 코믹 씬!"'
+          story: '🐣 [텐타냥 SD EP.3 · 부들부들 플랭크 사투] "모리키노코 특유의 2등신 콩눈 텐타냥이 온몸을 사시나무 떨듯 부들부들 떨며 만화 같은 땀방울을 사방으로 튀기는 역대급 코믹 씬!"'
         },
         {
           key: 'ev28',
@@ -2504,7 +2504,7 @@
           img: './image/03 gemini/gemini_28_genkan_shoes_off.png',
           pos: 'center 18%',
           text: '어서 오시와요~ 프로듀서항, 다실 안에서는 신발을 벗어 주시어요 🍵🌸',
-          story: '💖 [제미니 EP.28 · 다실 현관 맞이] "따사로운 아침 햇살이 비치는 다실 현관에서 제미니가 단아하게 신발을 정리하며 당신을 맞이합니다. 다정한 교토 아가씨 인사에 하루의 피로가 사르르 녹아내립니다."'
+          story: '💖 [텐타냥 EP.28 · 다실 현관 맞이] "따사로운 아침 햇살이 비치는 다실 현관에서 텐타냥이 단아하게 신발을 정리하며 당신을 맞이합니다. 다정한 교토 아가씨 인사에 하루의 피로가 사르르 녹아내립니다."'
         },
         {
           key: 'ev29',
@@ -2513,7 +2513,7 @@
           img: './image/03 gemini/gemini_29_wagashi_sweet_smile.png',
           pos: 'center 18%',
           text: '우후후, 쌉싸름한 말차와 달콤한 화과자는 궁합이 참으로 좋사옵니다 🌸🍵',
-          story: '💖 [제미니 EP.29 · 화과자 티타임] "정성껏 준비한 분홍빛 벚꽃 화과자를 작은 흑단 포크로 집어 당신 입가에 내미는 제미니. 쌉싸름한 차향보다 더 달콤한 눈맞춤이 이어집니다."'
+          story: '💖 [텐타냥 EP.29 · 화과자 티타임] "정성껏 준비한 분홍빛 벚꽃 화과자를 작은 흑단 포크로 집어 당신 입가에 내미는 텐타냥. 쌉싸름한 차향보다 더 달콤한 눈맞춤이 이어집니다."'
         },
         {
           key: 'ev30',
@@ -2522,7 +2522,7 @@
           img: './image/03 gemini/gemini_30_osaka_takoyaki_tsukkomi.png',
           pos: 'center 18%',
           text: '어머나, 무슨 말씀이시와요! 다이어트 중에 타코야키 열두 알은 절대 안 되옵니다! 🐙🪭🌸',
-          story: '💖 [제미니 EP.30 · 도톤보리 포장마차 데이트] "김이 모락모락 피어오르는 타코야키 포장마차 앞에서 부채로 가볍게 츳코미를 넣으면서도, 결국 한 알은 직접 호호 불어 먹여주는 다정한 제미니입니다."'
+          story: '💖 [텐타냥 EP.30 · 도톤보리 포장마차 데이트] "김이 모락모락 피어오르는 타코야키 포장마차 앞에서 부채로 가볍게 츳코미를 넣으면서도, 결국 한 알은 직접 호호 불어 먹여주는 다정한 텐타냥입니다."'
         },
         {
           key: 'ev31',
@@ -2531,7 +2531,7 @@
           img: './image/03 gemini/gemini_31_ryokan_yukata_lantern.png',
           pos: 'center 18%',
           text: '온천 후의 밤바람은 참으로 각별하네요… 어머, 그렇게 빤히 바라보시면 부끄럽사옵니다 😳♨️🌙',
-          story: '💖 [제미니 EP.31 · 온천 료칸의 밤] "온천욕을 마치고 발그레해진 뺨으로 종이 행등을 든 제미니. 은은한 불빛 아래 촉촉한 흑발과 수줍은 미소가 밤하늘보다 아름답게 빛납니다."'
+          story: '💖 [텐타냥 EP.31 · 온천 료칸의 밤] "온천욕을 마치고 발그레해진 뺨으로 종이 행등을 든 텐타냥. 은은한 불빛 아래 촉촉한 흑발과 수줍은 미소가 밤하늘보다 아름답게 빛납니다."'
         },
         {
           key: 'ev32',
@@ -2540,7 +2540,7 @@
           img: './image/03 gemini/gemini_32_subway_ic_card_tap.png',
           pos: 'center 18%',
           text: '삑! IC카드로 통과할 수 있어 참 편리하네요. 얼른 타지 않으시면 전철이 떠나버린다지요 🚃🌸',
-          story: '💖 [제미니 EP.32 · 전철역 개찰구 데이트] "세련된 트렌치코트 차림으로 개찰구에 카드를 찍으며 뒤돌아 당신을 챙기는 제미니. 둘만의 교토 전철 여행이 설레는 소리와 함께 시작됩니다."'
+          story: '💖 [텐타냥 EP.32 · 전철역 개찰구 데이트] "세련된 트렌치코트 차림으로 개찰구에 카드를 찍으며 뒤돌아 당신을 챙기는 텐타냥. 둘만의 교토 전철 여행이 설레는 소리와 함께 시작됩니다."'
         },
         {
           key: 'ev33',
@@ -2549,7 +2549,7 @@
           img: './image/03 gemini/gemini_33_train_window_sunset.png',
           pos: 'center 18%',
           text: '이 곡, 프로듀서항과 꼭 함께 듣고 싶었사옵니다… 자, 귀를 잠시 빌려주시와요 🎧🌇💖',
-          story: '💖 [제미니 EP.33 · 노을 지는 전철 안] "덜컹거리는 전철 안, 붉은 석양이 창문 너머로 쏟아지는 가운데 제미니가 살며시 이어폰 한쪽을 당신 귀에 꽂아주며 어깨를 기댑니다."'
+          story: '💖 [텐타냥 EP.33 · 노을 지는 전철 안] "덜컹거리는 전철 안, 붉은 석양이 창문 너머로 쏟아지는 가운데 텐타냥이 살며시 이어폰 한쪽을 당신 귀에 꽂아주며 어깨를 기댑니다."'
         },
         {
           key: 'ev34',
@@ -2558,7 +2558,7 @@
           img: './image/03 gemini/gemini_34_wrist_watch_late_glare.png',
           pos: 'center 18%',
           text: '어머, 벌써 저녁 다섯 시라지요! 지금부터는 단식 시간이오니 물과 차 외에는 안 되옵니다 ⏰🐾🔥',
-          story: '💖 [제미니 EP.34 · 칼같은 17시 단식 타임] "손목시계를 톡톡 두드리며 단호한 눈빛을 보내는 제미니 코치! 하지만 엄격한 말투 뒤에 당신의 건강을 누구보다 아끼는 다정함이 숨어 있습니다."'
+          story: '💖 [텐타냥 EP.34 · 칼같은 17시 단식 타임] "손목시계를 톡톡 두드리며 단호한 눈빛을 보내는 텐타냥 코치! 하지만 엄격한 말투 뒤에 당신의 건강을 누구보다 아끼는 다정함이 숨어 있습니다."'
         },
         {
           key: 'ev35',
@@ -2567,7 +2567,7 @@
           img: './image/03 gemini/gemini_35_bookstore_kanji_teach.png',
           pos: 'center 18%',
           text: '이 한자 읽는 법을 꼭 기억해 두시와요. 모르는 곳은 소녀가 전부 친절히 알려드리겠사옵니다 👓📖🌸',
-          story: '💖 [제미니 EP.35 · 서점에서의 비밀 과외] "조용한 서점 코너에서 지적인 안경을 쓴 제미니가 당신 옆에 바짝 붙어 한자 노트를 짚어줍니다. 은은한 향기와 나긋한 목소리에 공부가 절로 됩니다."'
+          story: '💖 [텐타냥 EP.35 · 서점에서의 비밀 과외] "조용한 서점 코너에서 지적인 안경을 쓴 텐타냥이 당신 옆에 바짝 붙어 한자 노트를 짚어줍니다. 은은한 향기와 나긋한 목소리에 공부가 절로 됩니다."'
         },
         {
           key: 'ev36',
@@ -2576,7 +2576,7 @@
           img: './image/03 gemini/gemini_36_summer_handfan_ice.png',
           pos: 'center 18%',
           text: '오늘은 참으로 무덥네요. 소녀가 준비한 차가운 그린티로 더위를 식히시와요 🎐🍵☀️',
-          story: '💖 [제미니 EP.36 · 여름 툇마루의 휴식] "딸랑거리는 유리 풍경 소리 아래, 제미니가 당신에게 부채질을 해주며 얼음이 동동 띄워진 찬 녹차를 건넵니다. 여름날의 완벽한 오아시스입니다."'
+          story: '💖 [텐타냥 EP.36 · 여름 툇마루의 휴식] "딸랑거리는 유리 풍경 소리 아래, 텐타냥이 당신에게 부채질을 해주며 얼음이 동동 띄워진 찬 녹차를 건넵니다. 여름날의 완벽한 오아시스입니다."'
         },
         {
           key: 'ev37',
@@ -2585,7 +2585,7 @@
           img: './image/03 gemini/gemini_37_autumn_maple_teacup.png',
           pos: 'center 18%',
           text: '단풍이 참으로 곱사옵니다… 내년에도 내후년에도 이렇게 둘이서 오붓하게 차를 마시와요 🍁🍵💖',
-          story: '💖 [제미니 EP.37 · 단풍 물든 교토의 가을] "타오르듯 붉게 물든 단풍나무 아래에서 따뜻한 찻잔을 감싸 쥔 제미니. 깊어가는 가을빛만큼이나 당신을 향한 그녀의 눈빛도 깊어집니다."'
+          story: '💖 [텐타냥 EP.37 · 단풍 물든 교토의 가을] "타오르듯 붉게 물든 단풍나무 아래에서 따뜻한 찻잔을 감싸 쥔 텐타냥. 깊어가는 가을빛만큼이나 당신을 향한 그녀의 눈빛도 깊어집니다."'
         },
         {
           key: 'ev38',
@@ -2594,7 +2594,7 @@
           img: './image/03 gemini/gemini_38_winter_kotatsu_mandarin.png',
           pos: 'center 18%',
           text: '밖은 추우니 어서 코타츠 안으로 들어오시와요. 달콤한 귤을 까서 먹여드리겠사옵니다 🍊❄️🐾',
-          story: '💖 [제미니 EP.38 · 코타츠 속 둘만의 겨울] "이불 밑에서 발끝이 살짝 닿아 얼굴을 붉히며 귤을 까주는 제미니. 따뜻하게 데워진 코타츠 안은 세상에서 가장 포근한 아지트입니다."'
+          story: '💖 [텐타냥 EP.38 · 코타츠 속 둘만의 겨울] "이불 밑에서 발끝이 살짝 닿아 얼굴을 붉히며 귤을 까주는 텐타냥. 따뜻하게 데워진 코타츠 안은 세상에서 가장 포근한 아지트입니다."'
         },
         {
           key: 'ev39',
@@ -2603,7 +2603,7 @@
           img: './image/03 gemini/gemini_39_snowy_muffler_blush.png',
           pos: 'center 18%',
           text: '어머나, 손이 이리도 차가우시네요… 소녀의 코트 주머니에 손을 넣으시와요, 따뜻하게 녹여드리겠사옵니다 🌨️💖🧣',
-          story: '💖 [제미니 EP.39 · 첫눈 내리는 밤의 고백] "하얀 눈송이가 흑발과 고양이 귀 위에 내려앉은 겨울밤, 목도리에 뺨을 묻은 제미니가 하얀 입김을 내뿜으며 당신의 손을 꼭 잡습니다."'
+          story: '💖 [텐타냥 EP.39 · 첫눈 내리는 밤의 고백] "하얀 눈송이가 흑발과 고양이 귀 위에 내려앉은 겨울밤, 목도리에 뺨을 묻은 텐타냥이 하얀 입김을 내뿜으며 당신의 손을 꼭 잡습니다."'
         },
         {
           key: 'ev40',
@@ -2612,7 +2612,7 @@
           img: './image/03 gemini/gemini_40_shoulder_massage_care.png',
           pos: 'center 18%',
           text: '어깨랑 등이 많이 뭉치셨네요… 가만히 계시와요, 소녀가 정성껏 풀어드리겠사옵니다 💆‍♀️🌸🐾',
-          story: '💖 [제미니 EP.40 · 다정한 근육통 마사지] "운동 후 뻐근해진 당신의 등 뒤에 무릎을 꿇고 앉아 정성스레 어깨를 주물러 주는 제미니. 귓가에 닿는 숨결에 피로가 눈 녹듯 사라집니다."'
+          story: '💖 [텐타냥 EP.40 · 다정한 근육통 마사지] "운동 후 뻐근해진 당신의 등 뒤에 무릎을 꿇고 앉아 정성스레 어깨를 주물러 주는 텐타냥. 귓가에 닿는 숨결에 피로가 눈 녹듯 사라집니다."'
         },
         {
           key: 'ev41',
@@ -2621,7 +2621,7 @@
           img: './image/03 gemini/gemini_41_kitchen_apron_cooking.png',
           pos: 'center 18%',
           text: '우후후, 프로듀서항을 위해 만든 특제 헬시 요리라지요. 자, 아앙~ 하시와요 🥢💖👩‍🍳',
-          story: '💖 [제미니 EP.41 · 앞치마 두른 새댁 모드] "프릴 앞치마를 입은 제미니가 직접 요리한 따뜻한 두부 스테이크를 후후 불어 입가에 대어 줍니다. 교토 아가씨 코치의 달콤한 내조에 반하지 않을 수 없습니다."'
+          story: '💖 [텐타냥 EP.41 · 앞치마 두른 새댁 모드] "프릴 앞치마를 입은 텐타냥이 직접 요리한 따뜻한 두부 스테이크를 후후 불어 입가에 대어 줍니다. 교토 아가씨 코치의 달콤한 내조에 반하지 않을 수 없습니다."'
         },
         {
           key: 'ev42',
@@ -2630,7 +2630,7 @@
           img: './image/03 gemini/gemini_42_protein_toast_cheers.png',
           pos: 'center 18%',
           text: '일주일 완주 참으로 축하드리옵니다! 정말 애쓰셨사옵니다, 축배를 들어 올리시와요 🥂🍵🎉',
-          story: '💖 [제미니 EP.42 · 완주 축하 건배] "일주일간의 치열했던 운동과 일본어 공부를 모두 완주한 날! 제미니가 세상에서 가장 환하고 자랑스러운 미소로 축배를 들어 올립니다."'
+          story: '💖 [텐타냥 EP.42 · 완주 축하 건배] "일주일간의 치열했던 운동과 일본어 공부를 모두 완주한 날! 텐타냥이 세상에서 가장 환하고 자랑스러운 미소로 축배를 들어 올립니다."'
         },
         {
           key: 'ev43',
@@ -2639,7 +2639,7 @@
           img: './image/03 gemini/gemini_43_tape_measure_waist_smirk.png',
           pos: 'center 18%',
           text: '우후후, 허리둘레가 좀 슬림해지셨나요? 아니면 어젯밤 몰래 무언가 드신 건 아니시겠지요? 📏🐾✨',
-          story: '💖 [제미니 EP.43 · 심쿵 줄자 측정] "인바디 체중계 앞에서 줄자를 양손으로 팽팽하게 당겨 쥐며 소악마 같은 미소를 짓는 제미니. 그녀의 눈 앞에서는 체지방 1g도 숨길 수 없습니다."'
+          story: '💖 [텐타냥 EP.43 · 심쿵 줄자 측정] "인바디 체중계 앞에서 줄자를 양손으로 팽팽하게 당겨 쥐며 소악마 같은 미소를 짓는 텐타냥. 그녀의 눈 앞에서는 체지방 1g도 숨길 수 없습니다."'
         },
         {
           key: 'ev44',
@@ -2648,7 +2648,7 @@
           img: './image/03 gemini/gemini_45_ikezu_cold_smile_fan.png',
           pos: 'center 18%',
           text: '어머나, 한밤중에 라면을 드시겠다구요?… 참으로 훌륭한 담력이시옵니다 (방긋) 🪭💜🐾',
-          story: '💖 [제미니 EP.44 · 교토식 우아한 압박] "부채 뒤로 입가를 가리고 눈웃음을 짓지만 등 뒤로 보랏빛 오라가 피어오르는 교토 본가 아가씨 모드! 무서운데 너무 예뻐서 바로 야식을 내려놓게 됩니다."'
+          story: '💖 [텐타냥 EP.44 · 교토식 우아한 압박] "부채 뒤로 입가를 가리고 눈웃음을 짓지만 등 뒤로 보랏빛 오라가 피어오르는 교토 본가 아가씨 모드! 무서운데 너무 예뻐서 바로 야식을 내려놓게 됩니다."'
         },
         {
           key: 'ev45',
@@ -2657,34 +2657,34 @@
           img: './image/03 gemini/gemini_44_extreme_blush_hide_face.png',
           pos: 'center 18%',
           text: '앗… 갑자기 그렇게 머리를 쓰다듬으시면 반칙이옵니다… 너무 좋아서 어찌 될 것만 같사옵니다 😳💖🐾',
-          story: '💖 [제미니 EP.45 · 쓰담쓰담에 무너진 츤데레] "평소엔 새침하게 굴던 제미니가 당신이 머리를 부드럽게 쓰다듬어 주자 얼굴이 새빨개진 채 세상에서 가장 행복한 미소를 터뜨립니다."'
+          story: '💖 [텐타냥 EP.45 · 쓰담쓰담에 무너진 츤데레] "평소엔 새침하게 굴던 텐타냥이 당신이 머리를 부드럽게 쓰다듬어 주자 얼굴이 새빨개진 채 세상에서 가장 행복한 미소를 터뜨립니다."'
         },
         {
           key: 'sd4',
           tag: '🐣 [SD] 도톤보리 앗뜨거 타코야키 대소동',
-          locOutfit: '📍 모리키노코 SD · 김 나는 타코야키 물고 발 동동 구르는 콩눈 제미니',
+          locOutfit: '📍 모리키노코 SD · 김 나는 타코야키 물고 발 동동 구르는 콩눈 텐타냥',
           img: './image/03 gemini/sd_gemini_04_takoyaki_burn_panic.png',
           pos: 'center 15%',
           text: '하후하후!! 앗뜨거어!! 오사카 타코야키 안이 용암처럼 뜨겁사옵니다냥~! 후우후우! 🐙🔥💦',
-          story: '🐣 [제미니 SD EP.4 · 용암 타코야키 패닉] "갓 구운 타코야키를 한 입에 넣었다가 너무 뜨거워서 눈물 찔끔 흘리며 부채질을 해대는 2등신 콩눈 제미니! 체면도 잊은 귀여움 대폭발!"'
+          story: '🐣 [텐타냥 SD EP.4 · 용암 타코야키 패닉] "갓 구운 타코야키를 한 입에 넣었다가 너무 뜨거워서 눈물 찔끔 흘리며 부채질을 해대는 2등신 콩눈 텐타냥! 체면도 잊은 귀여움 대폭발!"'
         },
         {
           key: 'sd5',
-          tag: '🐣 [SD] 족자 앞 일타강사 제미니 센세',
+          tag: '🐣 [SD] 족자 앞 일타강사 텐타냥 센세',
           locOutfit: '📍 모리키노코 SD · 동그란 안경 & 지휘봉 들고 교토벤 강의',
           img: './image/03 gemini/sd_gemini_05_kanji_teacher_stick.png',
           pos: 'center 15%',
           text: '자 주목하시와요! 오키바리야스는 힘내시라는 뜻이라지요! 시험에 꼭 나오옵니다냥! 👓📏🍵',
-          story: '🐣 [제미니 SD EP.5 · 2등신 교토벤 일타강사] "커다란 족자 앞에서 동그란 안경을 치켜올리며 지휘봉을 흔드는 모리키노코풍 콩눈 제미니 선생님! 이렇게 귀여운 선생님이라면 매일 야간 자율학습 확정입니다!"'
+          story: '🐣 [텐타냥 SD EP.5 · 2등신 교토벤 일타강사] "커다란 족자 앞에서 동그란 안경을 치켜올리며 지휘봉을 흔드는 모리키노코풍 콩눈 텐타냥 선생님! 이렇게 귀여운 선생님이라면 매일 야간 자율학습 확정입니다!"'
         },
         {
           key: 'sd6',
           tag: '🐣 [SD] 17시 냉장고 쇠사슬 봉인 수호신!',
-          locOutfit: '📍 모리키노코 SD · 쇠사슬 감긴 냉장고 앞 대나무 죽도 든 콩눈 제미니',
+          locOutfit: '📍 모리키노코 SD · 쇠사슬 감긴 냉장고 앞 대나무 죽도 든 콩눈 텐타냥',
           img: './image/03 gemini/sd_gemini_06_5pm_padlock_fridge.png',
           pos: 'center 15%',
           text: '어머나! 저녁 다섯 시 이후엔 이 냉장고 문은 한 치도 열 수 없사옵니다! 물러서시와요! 🔒🎋🐾',
-          story: '🐣 [제미니 SD EP.6 · 냉장고 절대봉인 수호신] "거대한 황금 자물쇠와 쇠사슬로 냉장고를 꽁꽁 묶어두고 죽도를 든 2등신 콩눈 제미니! 귀여운 호위무사 덕분에 야식 유혹이 싹 사라집니다!"'
+          story: '🐣 [텐타냥 SD EP.6 · 냉장고 절대봉인 수호신] "거대한 황금 자물쇠와 쇠사슬로 냉장고를 꽁꽁 묶어두고 죽도를 든 2등신 콩눈 텐타냥! 귀여운 호위무사 덕분에 야식 유혹이 싹 사라집니다!"'
         },
         {
           key: 'sd7',
@@ -2693,7 +2693,7 @@
           img: './image/03 gemini/sd_gemini_07_cat_box_loaf.png',
           pos: 'center 15%',
           text: '우후후… 좁은 상자 안이 이상하게 마음이 놓이네요… 고양이 본능이 아니옵니다, 그저 아늑할 뿐이라지요 📦🍵🐾',
-          story: '🐣 [제미니 SD EP.7 · 상자 속 식빵 냥이] "새로 배달 온 프로틴 상자 안에 쏙 들어가 식빵 자세로 말차를 홀짝이는 2등신 콩눈 제미니! 귀가 쫑긋거리는 모습에 심장이 녹아내립니다!"'
+          story: '🐣 [텐타냥 SD EP.7 · 상자 속 식빵 냥이] "새로 배달 온 프로틴 상자 안에 쏙 들어가 식빵 자세로 말차를 홀짝이는 2등신 콩눈 텐타냥! 귀가 쫑긋거리는 모습에 심장이 녹아내립니다!"'
         },
         {
           key: 'ev46',
@@ -2702,7 +2702,7 @@
           img: './image/03 gemini/gemini_48_zero_point_restart.png',
           pos: 'center 15%',
           text: '백지 답안이라니… 흥, 고칠 곳이 없어서 오히려 좋사옵니다. 내일 아침 한 줄부터 함께 쓰시와요 ❄️🍵',
-          story: '💖 [제미니 EP.46 · 0점からの再出発] "이번 주는 운동도 식단도 일본어도 0점. 하지만 제미니는 화내면서도 조용히 붓을 건넵니다. \'백지는 아무것도 못 쓴 게 아니라, 아직 무엇이든 쓸 수 있다는 뜻이옵니다.\' 눈 내리는 다실에서 시작되는 조용한 재출발."'
+          story: '💖 [텐타냥 EP.46 · 0점からの再出発] "이번 주는 운동도 식단도 일본어도 0점. 하지만 텐타냥은 화내면서도 조용히 붓을 건넵니다. \'백지는 아무것도 못 쓴 게 아니라, 아직 무엇이든 쓸 수 있다는 뜻이옵니다.\' 눈 내리는 다실에서 시작되는 조용한 재출발."'
         },
         {
           key: 'ev47',
@@ -2711,7 +2711,7 @@
           img: './image/03 gemini/gemini_49_first_line_morning.png',
           pos: 'center 15%',
           text: '어머나, 벌써 첫 줄을 쓰셨네요. …흥, 제법이옵니다. 오늘은 이 한 줄로 충분하사옵니다 ❄️🍵',
-          story: '💖 [제미니 EP.47 · 작은 한 걸음] "눈이 그친 아침, 제미니가 빈 노트 위에 붓을 쥐여 줍니다. \'0점이 아니라 백지였으니, 이제 첫 줄만 쓰면 되옵니다.\' 김이 오르는 말차 옆에서, 두 사람의 첫 획이 조용히 내려앉습니다."'
+          story: '💖 [텐타냥 EP.47 · 작은 한 걸음] "눈이 그친 아침, 텐타냥이 빈 노트 위에 붓을 쥐여 줍니다. \'0점이 아니라 백지였으니, 이제 첫 줄만 쓰면 되옵니다.\' 김이 오르는 말차 옆에서, 두 사람의 첫 획이 조용히 내려앉습니다."'
         }
       ],
       kotone: [
@@ -2982,8 +2982,8 @@
           locOutfit: '📍 교토 전통 다실 · 다완 두 손으로 들고 혀 살짝 내민 귀여운 표정',
           img: './image/02 kotone/kotone_27_matcha_bitter_wink.png',
           pos: 'center 15%',
-          text: '으으~ 제미니 짱이 타준 말차, 몸엔 좋겠지만 코토네 입맛엔 살짝 쌉싸름해요! 달콤한 화과자 빨리 주세요오~ 🍵😝',
-          story: '💖 [코토네 EP.27 · 쌉싸름한 첫 말차] "진한 녹차를 마시고 한쪽 눈을 찡긋 감으며 혀를 내민 코토네! 귀여운 투정에 제미니도 웃으며 화과자를 하나 더 챙겨주었답니다."'
+          text: '으으~ 텐타냥 짱이 타준 말차, 몸엔 좋겠지만 코토네 입맛엔 살짝 쌉싸름해요! 달콤한 화과자 빨리 주세요오~ 🍵😝',
+          story: '💖 [코토네 EP.27 · 쌉싸름한 첫 말차] "진한 녹차를 마시고 한쪽 눈을 찡긋 감으며 혀를 내민 코토네! 귀여운 투정에 텐타냥도 웃으며 화과자를 하나 더 챙겨주었답니다."'
         },
         {
           key: 'ev28',
@@ -3479,7 +3479,7 @@
           locOutfit: '📍 스터디 카페 · 코와 입술 사이에 연필 끼우고 끙끙 고민하는 표정',
           img: './image/01 mio/mio_33_sports_shop_shoes_try.png',
           pos: 'center 14%',
-          text: '음으음~ 이 한자 아까 다실에서 제미니 짱이 알려준 건데 뭐였더라?! 프로듀서, 힌트 하나만 줘어~! ✏️📖💦',
+          text: '음으음~ 이 한자 아까 다실에서 텐타냥 짱이 알려준 건데 뭐였더라?! 프로듀서, 힌트 하나만 줘어~! ✏️📖💦',
           story: '💖 [미오 EP.33 · 인중 연필 끼우기 공부법] "일본어 공책 앞에서 인중에 연필을 끼운 채 머리를 쥐어짜는 미오! 같이 문제를 풀다 눈이 마주치자 동시에 푸하하 웃음이 터집니다."'
         },
         {
@@ -3578,8 +3578,8 @@
           locOutfit: '📍 모리키노코 SD · 새 운동화 신고 들어왔다가 딱 걸려 동공지진',
           img: './image/01 mio/sd_mio_04_shoes_mud_shock.png',
           pos: 'center 14%',
-          text: '앗차차!! 새 하얀 운동화 자랑하려다 신발 벗는 걸 깜빡했어어~! 제미니 짱 화내지 마, 이거 두꺼운 양말이야(?)!! 👟😱💦',
-          story: '🐣 [미오 SD EP.4 · 이것은 신발이 아니라 양말입니다!] "코토노하 다실 제1화의 명장면! 다다미 위에 신발 신고 올라갔다가 제미니에게 딱 걸려 한 발을 들고 땀을 삐질삐질 흘리는 2등신 콩눈 미오!"'
+          text: '앗차차!! 새 하얀 운동화 자랑하려다 신발 벗는 걸 깜빡했어어~! 텐타냥 짱 화내지 마, 이거 두꺼운 양말이야(?)!! 👟😱💦',
+          story: '🐣 [미오 SD EP.4 · 이것은 신발이 아니라 양말입니다!] "코토노하 다실 제1화의 명장면! 다다미 위에 신발 신고 올라갔다가 텐타냥에게 딱 걸려 한 발을 들고 땀을 삐질삐질 흘리는 2등신 콩눈 미오!"'
         },
         {
           key: 'sd5',
@@ -3610,7 +3610,7 @@
         locOutfit: '📍 VIP 인바디 측정실 · 3인 동시 축하',
         img: './image/00 common/dual_inbody.png',
         pos: 'center 15%',
-        text: '제미니 · 코토네 · 미오: 프로듀서의 52kg 슬림핏 & 체지방 20% 미만을 위해 우리 셋이 끝까지 함께할게! 💖',
+        text: '텐타냥 · 코토네 · 미오: 프로듀서의 52kg 슬림핏 & 체지방 20% 미만을 위해 우리 셋이 끝까지 함께할게! 💖',
         story: '💬 [3인 단톡 EP.1 · VIP 인바디 측정실] "인바디 결과지를 사이에 두고 셋이 동시에 프로듀서에게 달려들었어요! \\\'우리 셋이 매일 같이 운동해 줄 테니까 딴눈팔면 절대 안 돼요!\\\'라는 사랑스러운 합창!"'
       },
       {
@@ -3619,8 +3619,8 @@
         locOutfit: '📍 카페 테라스 · 말차 & 파르페 & 라떼 3인 티타임',
         img: './image/00 common/trio_02_cafe_cheer.png',
         pos: 'center 15%',
-        text: '제미니 · 코토네 · 미오: 오늘 식단이랑 단식 완벽 성공 기념! 햇살 좋은 테라스에서 셋이 함께하는 치얼스~ ☕🍵🍓',
-        story: '💬 [3인 단톡 EP.2 · 햇살 테라스 카페] "말차를 든 제미니, 파르페를 든 코토네, 라떼를 든 미오가 프로듀서를 둘러싸고 까르르 웃음을 터뜨렸어요. 세상에서 제일 눈부신 오후의 휴식!"'
+        text: '텐타냥 · 코토네 · 미오: 오늘 식단이랑 단식 완벽 성공 기념! 햇살 좋은 테라스에서 셋이 함께하는 치얼스~ ☕🍵🍓',
+        story: '💬 [3인 단톡 EP.2 · 햇살 테라스 카페] "말차를 든 텐타냥, 파르페를 든 코토네, 라떼를 든 미오가 프로듀서를 둘러싸고 까르르 웃음을 터뜨렸어요. 세상에서 제일 눈부신 오후의 휴식!"'
       },
       {
         key: 'trio3',
@@ -3628,7 +3628,7 @@
         locOutfit: '📍 야외 트랙 · 활기찬 3색 트레이닝웨어 & 나란히 달리기',
         img: './image/00 common/trio_03_track_jog.png',
         pos: 'center 15%',
-        text: '제미니 · 코토네 · 미오: 셋이 발맞춰 달리는 인터벌 러닝! 프로듀서, 우리 셋 속도에 뒤처지면 꼴찌 벌칙이다~ 🏃‍♀️🔥',
+        text: '텐타냥 · 코토네 · 미오: 셋이 발맞춰 달리는 인터벌 러닝! 프로듀서, 우리 셋 속도에 뒤처지면 꼴찌 벌칙이다~ 🏃‍♀️🔥',
         story: '💬 [3인 단톡 EP.3 · 스타디움 트랙 조깅] "푸른 하늘 아래 셋이 나란히 발을 맞추며 프로듀서를 향해 손을 흔들었어요. 땀방울마저 반짝이는 청춘 피트니스의 절정!"'
       },
       {
@@ -3637,17 +3637,17 @@
         locOutfit: '📍 고층 루프탑 전망대 · 노을빛 속 맞잡은 손 & 감동의 만세',
         img: './image/00 common/trio_04_sunset_victory.png',
         pos: 'center 15%',
-        text: '제미니 · 코토네 · 미오: 해냈다 프로듀서! 목표 체중 52kg 감량 대성공! 우리 셋의 영원한 프로듀서, 사랑해! 🌇💖',
+        text: '텐타냥 · 코토네 · 미오: 해냈다 프로듀서! 목표 체중 52kg 감량 대성공! 우리 셋의 영원한 프로듀서, 사랑해! 🌇💖',
         story: '💬 [3인 단톡 EP.4 · 황혼빛 루프탑 승리] "황금빛 노을이 쏟아지는 루프탑에서 셋이 프로듀서의 손을 높이 번쩍 들어 올렸어요! 서로 흘린 땀방울이 눈부신 추억으로 완성된 순간!"'
       },
       {
         key: 'trio5',
         tag: '🥗 키친 아일랜드 다이어트 밀프랩 파티',
-        locOutfit: '📍 햇살 키친 · 핑크 앞치마 제미니 & 고구마 코토네 & 아보카도 미오',
+        locOutfit: '📍 햇살 키친 · 핑크 앞치마 텐타냥 & 고구마 코토네 & 아보카도 미오',
         img: './image/00 common/trio_05_cooking_mealprep.png',
         pos: 'center 15%',
-        text: '제미니 · 코토네 · 미오: 프로듀서의 클린 식단을 위해 우리 셋이 정성껏 만든 특제 헬시 도시락 완성! 🥗🍱💖',
-        story: '💬 [3인 단톡 EP.5 · 키친 헬시 밀프랩 파티] "닭가슴살을 굽는 제미니, 고구마를 담는 코토네, 아보카도를 써는 미오가 앞치마를 두르고 까르르 웃으며 도시락을 완성했어요! 세상에서 제일 맛있는 특급 사랑의 식단!"'
+        text: '텐타냥 · 코토네 · 미오: 프로듀서의 클린 식단을 위해 우리 셋이 정성껏 만든 특제 헬시 도시락 완성! 🥗🍱💖',
+        story: '💬 [3인 단톡 EP.5 · 키친 헬시 밀프랩 파티] "닭가슴살을 굽는 텐타냥, 고구마를 담는 코토네, 아보카도를 써는 미오가 앞치마를 두르고 까르르 웃으며 도시락을 완성했어요! 세상에서 제일 맛있는 특급 사랑의 식단!"'
       },
       {
         key: 'trio6',
@@ -3655,7 +3655,7 @@
         locOutfit: '📍 불꽃축제 언덕 · 3색 유카타 & 타오르는 스파클러 & 빛나는 눈맞춤',
         img: './image/00 common/trio_06_fireworks_summer.png',
         pos: 'center 15%',
-        text: '제미니 · 코토네 · 미오: 함께 달려온 모든 계절에 감사하며... 프로듀서, 목표 체중 52kg 성공을 진심으로 축하해! 사랑해! 🎆💖',
+        text: '텐타냥 · 코토네 · 미오: 함께 달려온 모든 계절에 감사하며... 프로듀서, 목표 체중 52kg 성공을 진심으로 축하해! 사랑해! 🎆💖',
         story: '💬 [3인 단톡 EP.6 · 여름밤 스파클러 피날레] "언덕 위에서 밤하늘 불꽃놀이를 배경으로 셋이 타오르는 스파클러를 들고 프로듀서를 둘러쌌어요! 흘린 땀방울과 눈부신 추억이 영원한 사랑으로 완성된 감동의 순간!"'
       }
     ];
@@ -3672,9 +3672,9 @@
           exp: 20,
           group: [
             { sender: 'kotone', name: '코토네', text: '10시 첫 식사는 계란이랑 요거트로 클린하게 챙기면 슬림핏 52kg 금방이에요! 💛', delay: 450 },
-            { sender: 'gemini', name: '제미니', text: '우후후, 말로만 하는 건 쉽사와요. 5시가 넘어서 야식을 드시면 절대 안 되사와요! 🐾', delay: 650 },
+            { sender: 'gemini', name: '텐타냥', text: '우후후, 말로만 하는 건 쉽사와요. 5시가 넘어서 야식을 드시면 절대 안 되사와요! 🐾', delay: 650 },
             { sender: 'mio', name: '미오', text: '핫하하! 배고플 땐 나랑 5km 뛰고 기절하면 꿀잠 각이지! 🌟', delay: 600 },
-            { sender: 'gemini', name: '제미니', text: '어머나, 무슨 말씀이시어요! 한밤중에 달리면 잠이 다 달아나 버리잖사와요 🍵🌸', delay: 600 }
+            { sender: 'gemini', name: '텐타냥', text: '어머나, 무슨 말씀이시어요! 한밤중에 달리면 잠이 다 달아나 버리잖사와요 🍵🌸', delay: 600 }
           ]
         },
         {
@@ -3685,7 +3685,7 @@
           exp: 20,
           group: [
             { sender: 'mio', name: '미오', text: '대박 대박!! 🌟||오늘 페이스 완전 예술이었어 프로듀서!', delay: 450 },
-            { sender: 'gemini', name: '제미니', text: '참으로 열심히 잘하셨사와요🍵 종아리 스트레칭도 잊지 마시어요 🐾', delay: 650 },
+            { sender: 'gemini', name: '텐타냥', text: '참으로 열심히 잘하셨사와요🍵 종아리 스트레칭도 잊지 마시어요 🐾', delay: 650 },
             { sender: 'kotone', name: '코토네', text: '헤헤, 코토네가 시원한 단백질 음료 타드릴 테니까 마시면서 푹 쉬세요~ 🥛💛', delay: 600 }
           ]
         },
@@ -3696,7 +3696,7 @@
           mio: "우리 넷이 함께라면 52kg 무조건 성공이지! 🌟||하이파이브 짝~! 오늘도 내일도 함께 달리자구!",
           exp: 25,
           group: [
-            { sender: 'gemini', name: '제미니', text: '어머어머, 다들 보는 앞에서 그런 말씀을 하시면 안 되사와요… 부끄럽잖사와요 😳🐾', delay: 500 },
+            { sender: 'gemini', name: '텐타냥', text: '어머어머, 다들 보는 앞에서 그런 말씀을 하시면 안 되사와요… 부끄럽잖사와요 😳🐾', delay: 500 },
             { sender: 'kotone', name: '코토네', text: '에헤헤~ 프로듀서님 칭찬에 코토네 심쿵했어요! 💛', delay: 600 },
             { sender: 'mio', name: '미오', text: '우리 넷이 함께라면 52kg 무조건 성공이지! 하이파이브 짝~! 🌟', delay: 600 }
           ]
@@ -3711,8 +3711,8 @@
           mio: "나이스 프로듀서! 완전 최고야 🌟||역시 잘 챙겨 먹어야 달릴 때도 힘이 팍팍 나지!",
           group: [
             { sender: 'kotone', name: '코토네', text: '와아~ 프로듀서님 성실하셔라! 💛||코토네가 특급 칭찬 도장 찍어드릴게요!', delay: 450 },
-            { sender: 'gemini', name: '제미니', text: '코토네 양, 너무 응석을 받아주면 안 되사와요. 5시 단식 마감까지 지켜내야 진짜라지요 🐾', delay: 700 },
-            { sender: 'kotone', name: '코토네', text: '에이~ 제미니 짱도 아까 단백질 챙긴 거 보고 귀 쫑긋거렸으면서! 헤헤 💛', delay: 650 }
+            { sender: 'gemini', name: '텐타냥', text: '코토네 양, 너무 응석을 받아주면 안 되사와요. 5시 단식 마감까지 지켜내야 진짜라지요 🐾', delay: 700 },
+            { sender: 'kotone', name: '코토네', text: '에이~ 텐타냥 짱도 아까 단백질 챙긴 거 보고 귀 쫑긋거렸으면서! 헤헤 💛', delay: 650 }
           ]
         },
         {
@@ -3722,7 +3722,7 @@
           kot: "헤헤, 프로듀서님 의지력 대박이에요! 💛||야식 참으신 만큼 살도 쏙 빠지고 코토네랑 가까워지는 거예요~",
           mio: "와아~ 역시 우리 프로듀서! 멋있다! 💕||내일 아침에 체중계 올라갈 때 나까지 설레는 거 있지?",
           group: [
-            { sender: 'gemini', name: '제미니', text: '5시 마감 참으로 훌륭하옵니다 🌙 지금부터 배가 꼬르륵거리는 건 체지방이 곱게 타오르고 있다는 증거라지요 🐾', delay: 500 },
+            { sender: 'gemini', name: '텐타냥', text: '5시 마감 참으로 훌륭하옵니다 🌙 지금부터 배가 꼬르륵거리는 건 체지방이 곱게 타오르고 있다는 증거라지요 🐾', delay: 500 },
             { sender: 'mio', name: '미오', text: '와아~ 역시 우리 프로듀서! 멋있다! 💕||내일 아침 체중계 올라갈 때 나까지 설레는 거 있지?', delay: 650 }
           ]
         },
@@ -3734,7 +3734,7 @@
           mio: "으앙 배고프겠다 ㅠㅠ 그래도 조금만 참자! 🌟||물 한 잔 마시고 나랑 가볍게 스트레칭하면서 기분 전환하자!",
           group: [
             { sender: 'kotone', name: '코토네', text: '안 돼요 프로듀서님! 지금 참으셔야 해요 🥺||내일 코토네가 애교 백 번 보여드릴 테니까 꾹 참기예요~!', delay: 500 },
-            { sender: 'gemini', name: '제미니', text: '어머나, 배달 앱을 보시면 안 되사와요! 맑은 물을 마시고 참으시어요! 🐾', delay: 650 }
+            { sender: 'gemini', name: '텐타냥', text: '어머나, 배달 앱을 보시면 안 되사와요! 맑은 물을 마시고 참으시어요! 🐾', delay: 650 }
           ]
         }
       ],
@@ -3746,9 +3746,9 @@
           kot: "향긋한 말차 향 너무 좋아요 프로듀서님~ 💛||코토네도 옆에서 한 모금만 주시면 안 돼요? 히히",
           mio: "마음까지 차분해지고 활력 충전 완료! 🍵🌟||이제 나랑 다음 미션 달릴 준비 됐지?",
           group: [
-            { sender: 'gemini', name: '제미니', text: '참으로 고운 말차이옵니다 🍵 카테킨으로 체지방도 산뜻하게 타오를 거라지요 🐾', delay: 500 },
+            { sender: 'gemini', name: '텐타냥', text: '참으로 고운 말차이옵니다 🍵 카테킨으로 체지방도 산뜻하게 타오를 거라지요 🐾', delay: 500 },
             { sender: 'kotone', name: '코토네', text: '향긋한 말차 향 너무 좋아요 프로듀서님~ 💛||코토네도 옆에서 한 모금만 주시면 안 돼요? 히히', delay: 650 },
-            { sender: 'gemini', name: '제미니', text: '우후후, 코토네 양의 찻잔도 여기 준비해 두었사와요 🍵', delay: 550 }
+            { sender: 'gemini', name: '텐타냥', text: '우후후, 코토네 양의 찻잔도 여기 준비해 두었사와요 🍵', delay: 550 }
           ]
         },
         {
@@ -3758,7 +3758,7 @@
           kot: "시원하고 향긋한 커피 타임~! ☕💛||프로듀서님 집중하시는 모습 볼 때마다 코토네 반해요!",
           mio: "커피로 에너지 풀 충전 완료! 🌟||자자, 이제 몸 풀고 신나게 달려볼까 프로듀서?",
           group: [
-            { sender: 'gemini', name: '제미니', text: '시럽 없는 깔끔한 블랙이라니, 과연 제가 모시는 프로듀서님이시와요 ☕🐾', delay: 500 },
+            { sender: 'gemini', name: '텐타냥', text: '시럽 없는 깔끔한 블랙이라니, 과연 제가 모시는 프로듀서님이시와요 ☕🐾', delay: 500 },
             { sender: 'mio', name: '미오', text: '커피로 에너지 풀 충전 완료! 🌟||자자, 이제 몸 풀고 신나게 달려볼까 프로듀서?', delay: 650 }
           ]
         },
@@ -3783,7 +3783,7 @@
           mio: "완주 축하해 프로듀서!! 🌟||바람 가르면서 달릴 때 진짜 최고였지? 하이파이브 짝!",
           group: [
             { sender: 'mio', name: '미오', text: '완주 축하해 프로듀서!! 🌟||바람 가르면서 달릴 때 진짜 최고였지? 하이파이브 짝!', delay: 450 },
-            { sender: 'gemini', name: '제미니', text: '손목에 부담 주지 않고 가볍게 달리셨나요? 참으로 기특하시와요 🌸🐾', delay: 650 }
+            { sender: 'gemini', name: '텐타냥', text: '손목에 부담 주지 않고 가볍게 달리셨나요? 참으로 기특하시와요 🌸🐾', delay: 650 }
           ]
         },
         {
@@ -3793,7 +3793,7 @@
           kot: "재활 운동까지 챙기시는 성실함... 역시 코토네의 프로듀서님! 💛||안 아프고 건강하셔야 해요~",
           mio: "나이스 프로듀서! 꾸준함이 챔피언의 비결이지! 🌟||팔꿈치 100% 나을 때까지 나랑 천천히 가자!",
           group: [
-            { sender: 'gemini', name: '제미니', text: '자, 팔을 이리 내밀어 보시어요. 소녀가 정성껏 부드럽게 마사지해 드리겠사와요 🩹🐾', delay: 500 },
+            { sender: 'gemini', name: '텐타냥', text: '자, 팔을 이리 내밀어 보시어요. 소녀가 정성껏 부드럽게 마사지해 드리겠사와요 🩹🐾', delay: 500 },
             { sender: 'kotone', name: '코토네', text: '재활 운동까지 챙기시는 성실함... 역시 코토네의 프로듀서님! 💛||안 아프고 건강하셔야 해요~', delay: 650 }
           ]
         },
@@ -3804,7 +3804,7 @@
           kot: "우와아~ 14분 복근 완주 대단해요! 💛||프로듀서님 복근 생기시면 코토네가 제일 먼저 구경할래요~ 헤헤",
           mio: "복근 불태우기 대성공! 🔥🌟||배에 힘 빡 들어간 그 느낌 그대로 내일도 파이팅이야!",
           group: [
-            { sender: 'gemini', name: '제미니', text: '복부에 참으로 좋은 자극이 들어갔사와요 🔥 이 기세 그대로 힘내시어요! 🐾', delay: 450 },
+            { sender: 'gemini', name: '텐타냥', text: '복부에 참으로 좋은 자극이 들어갔사와요 🔥 이 기세 그대로 힘내시어요! 🐾', delay: 450 },
             { sender: 'mio', name: '미오', text: '복근 불태우기 대성공! 🔥🌟||배에 힘 빡 들어간 그 느낌 그대로 내일도 파이팅이야!', delay: 600 },
             { sender: 'kotone', name: '코토네', text: '우와아~ 프로듀서님 복근 생기시면 코토네가 제일 먼저 구경할래요~ 헤헤 💛', delay: 650 }
           ]
@@ -3818,7 +3818,7 @@
           kot: "와아아~! 헬스장 풀코스 정복! 💛||프로듀서님 체력이 나날이 센터 아이돌급으로 진화하고 계세요~!",
           mio: "대박 대박!! 땀 쫙 빼고 최고지? 🌟||하이파이브 짝~! 완전 멋져 프로듀서!",
           group: [
-            { sender: 'gemini', name: '제미니', text: '풀코스를 전부 클리어하시다니, 참으로 기특하시와요 🌸🐾', delay: 500 },
+            { sender: 'gemini', name: '텐타냥', text: '풀코스를 전부 클리어하시다니, 참으로 기특하시와요 🌸🐾', delay: 500 },
             { sender: 'mio', name: '미오', text: '대박 대박!! 땀 쫙 빼고 최고지? 🌟||하이파이브 짝~! 완전 멋져 프로듀서!', delay: 650 },
             { sender: 'kotone', name: '코토네', text: '와아아~! 헬스장 풀코스 정복! 💛||프로듀서님 체력이 나날이 센터 아이돌급으로 진화하고 계세요~!', delay: 650 }
           ]
@@ -3830,7 +3830,7 @@
           kot: "코토네가 옆에서 봤는데 반동 1도 없이 완벽한 폼이었어요! 💛||11자 복근 예약 완료!",
           mio: "하복부 찢어지는 자극 최고지! 🌟||코어가 단단해지면 달리기 페이스도 엄청 안정된다구~",
           group: [
-            { sender: 'gemini', name: '제미니', text: '손목을 지키면서 아랫배를 단련하는 가장 현명한 방법이라지요 🌸🐾', delay: 500 },
+            { sender: 'gemini', name: '텐타냥', text: '손목을 지키면서 아랫배를 단련하는 가장 현명한 방법이라지요 🌸🐾', delay: 500 },
             { sender: 'kotone', name: '코토네', text: '코토네가 옆에서 봤는데 반동 1도 없이 완벽한 폼이었어요! 💛||11자 복근 예약 완료!', delay: 650 }
           ]
         },
@@ -3842,7 +3842,7 @@
           mio: "크런치 끝내고 바닥에 누웠을 때의 그 쾌감! 🌟||우리 둘 다 오늘 진짜 최고였어!",
           group: [
             { sender: 'mio', name: '미오', text: '크런치 끝내고 바닥에 누웠을 때의 그 쾌감! 🌟||우리 둘 다 오늘 진짜 최고였어!', delay: 450 },
-            { sender: 'gemini', name: '제미니', text: '체지방 20% 언더까지 이제 조금 남았사오니, 소녀와 함께 힘내 보시와요 🍵🐾', delay: 650 }
+            { sender: 'gemini', name: '텐타냥', text: '체지방 20% 언더까지 이제 조금 남았사오니, 소녀와 함께 힘내 보시와요 🍵🐾', delay: 650 }
           ]
         }
       ],
@@ -3854,10 +3854,10 @@
           kot: "네에에?! 데이트요?! 💛||코토네가 제일 예쁜 베레모 쓰고 갈 테니까 맛있는 디저트 카페 가요~!",
           mio: "진짜지 프로듀서?! 나 완전 신나!! 🌟💕||예쁜 원피스 입고 기다릴 테니까 노을 지는 바닷가 걷자!",
           group: [
-            { sender: 'gemini', name: '제미니', text: '우후후, 이번 주 누구보다 애쓰셨사오니 제가 제일 먼저 손을 잡아드리겠사와요 🌸🐾', delay: 500 },
-            { sender: 'kotone', name: '코토네', text: '잠깐만요 제미니 짱! 💛||코토네가 먼저 디저트 카페 가기로 찜했거든요?! 새치기 금지예요~!', delay: 650 },
+            { sender: 'gemini', name: '텐타냥', text: '우후후, 이번 주 누구보다 애쓰셨사오니 제가 제일 먼저 손을 잡아드리겠사와요 🌸🐾', delay: 500 },
+            { sender: 'kotone', name: '코토네', text: '잠깐만요 텐타냥 짱! 💛||코토네가 먼저 디저트 카페 가기로 찜했거든요?! 새치기 금지예요~!', delay: 650 },
             { sender: 'mio', name: '미오', text: '에헤헤 둘 다 다투지 마! 다 같이 노을 지는 바닷가 걷는 게 제일 신나잖아! 🌟💕', delay: 650 },
-            { sender: 'gemini', name: '제미니', text: '어머나, 무슨 말씀이시어요! 넷이서 가면 오붓한 데이트가 아니잖사와요! 🐾', delay: 600 }
+            { sender: 'gemini', name: '텐타냥', text: '어머나, 무슨 말씀이시어요! 넷이서 가면 오붓한 데이트가 아니잖사와요! 🐾', delay: 600 }
           ]
         },
         {
@@ -3868,7 +3868,7 @@
           mio: "감동이야 프로듀서~! 🌟💖||우리 넷이 함께라면 어떤 목표든 무조건 성공이야! 사랑해~",
           group: [
             { sender: 'kotone', name: '코토네', text: '에헤헤~ 프로듀서님 말씀에 코토네 심장이 보너스 탄 것처럼 두근거려요! 💛||평생 전담 코치 할래요!', delay: 500 },
-            { sender: 'gemini', name: '제미니', text: '우후후, 참으로 못 당할 분이시와요… 소녀가 평생 곁에서 보필해 드릴 터이니 안심하시어요 🌸🐾', delay: 650 },
+            { sender: 'gemini', name: '텐타냥', text: '우후후, 참으로 못 당할 분이시와요… 소녀가 평생 곁에서 보필해 드릴 터이니 안심하시어요 🌸🐾', delay: 650 },
             { sender: 'mio', name: '미오', text: '감동이야 프로듀서~! 🌟💖||우리 넷이 함께라면 어떤 목표든 무조건 성공이야! 사랑해~', delay: 650 }
           ]
         },
@@ -3880,7 +3880,7 @@
           mio: "와하하, 프로듀서한테 칭찬받으니까 하늘 날아갈 것 같아! 🌟||하이파이브!",
           group: [
             { sender: 'kotone', name: '코토네', text: '헤헤헤~! 프로듀서님 방금 말씀 녹음해 뒀으니까 무르기 없기예요~! 💛', delay: 450 },
-            { sender: 'gemini', name: '제미니', text: '고맙사와요, 프로듀서님 🌸 그렇게 칭찬해 주시면 앞으로 더욱 고와져야겠사와요 🐾', delay: 650 },
+            { sender: 'gemini', name: '텐타냥', text: '고맙사와요, 프로듀서님 🌸 그렇게 칭찬해 주시면 앞으로 더욱 고와져야겠사와요 🐾', delay: 650 },
             { sender: 'mio', name: '미오', text: '와하하, 프로듀서한테 칭찬받으니까 하늘 날아갈 것 같아! 🌟||하이파이브!', delay: 600 }
           ]
         }
@@ -3920,7 +3920,7 @@
       playBeep(750, 0.08);
     }
 
-    // 2. 캐릭터도 랜덤 체인지 (제미니, 코토네, 미오 중 랜덤 + 상황도 랜덤)
+    // 2. 캐릭터도 랜덤 체인지 (텐타냥, 코토네, 미오 중 랜덤 + 상황도 랜덤)
     function randomizeHeroineAndSituation() {
       const heroines = ['gemini', 'kotone', 'mio'];
       const candidates = heroines.filter(h => h !== state.activeTrainer);
@@ -4115,7 +4115,7 @@
         state.chatHistory = [
           { sender: 'kotone', name: '코토네', text: `프로듀서님~! 현재 체중 ${w}kg 확인했어요! 💛 목표인 52kg 슬림핏까지 코토네가 꽉 붙어서 서포트해 드릴게요! 💸✨` },
           { sender: 'mio', name: '미오', text: `우와아~! 오늘도 같이 힘내자 프로듀서! 🌟 손아귀 힘 빼고 편하게 달리면 테니스 엘보도 걱정 없어~ 🏃‍♀️💨` },
-          { sender: 'gemini', name: '제미니', text: `어머나, 어서 오시어요 프로듀서님🍵 오늘도 힘내시와요~!||목표 52kg까지 아직 ${remain}kg 남았사옵니다 🌸 5시가 지나면 야식은 절대 안 되사와요! 맑은 물과 말차만 드시고 [🍵 일본어 다실] 퀴즈도 소녀와 함께 풀어보시지요 🐾` }
+          { sender: 'gemini', name: '텐타냥', text: `어머나, 어서 오시어요 프로듀서님🍵 오늘도 힘내시와요~!||목표 52kg까지 아직 ${remain}kg 남았사옵니다 🌸 5시가 지나면 야식은 절대 안 되사와요! 맑은 물과 말차만 드시고 [🍵 일본어 다실] 퀴즈도 소녀와 함께 풀어보시지요 🐾` }
         ];
         persistLocal();
       }
@@ -4742,7 +4742,7 @@
       setTrainerMode(h, nextKey);
       
       const ev = findEventObj(h, nextKey);
-      const hName = h === 'kotone' ? '코토네' : h === 'mio' ? '미오' : '제미니';
+      const hName = h === 'kotone' ? '코토네' : h === 'mio' ? '미오' : '텐타냥';
       state.chatHistory.push({ sender: h, name: hName, text: ev.story });
       addBondExp(10);
       saveState();
@@ -4857,10 +4857,10 @@
           if (bondBtn) bondBtn.textContent = "미오 인연스토리 ➔";
         } else {
           if (btnG) btnG.className = "w-full flex items-center justify-center gap-1 py-1.5 rounded-xl bg-[#f4869d] text-white text-xs font-black shadow-sm ring-2 ring-pink-400/40 transition-all";
-          if (mainTag) mainTag.textContent = "제미니";
+          if (mainTag) mainTag.textContent = "텐타냥";
           if (mainDot) mainDot.className = "w-2 h-2 rounded-full bg-pink-500 animate-pulse";
-          if (dialogue) dialogue.textContent = `"제미니: ${ev.text}"`;
-          if (bondBtn) bondBtn.textContent = "제미니 인연스토리 ➔";
+          if (dialogue) dialogue.textContent = `"텐타냥: ${ev.text}"`;
+          if (bondBtn) bondBtn.textContent = "텐타냥 인연스토리 ➔";
         }
       }
       if (shouldSave) {
@@ -4896,7 +4896,7 @@
 
       const list = [];
       const order = (filter === 'all' || filter === 'sd') ? ['gemini', 'kotone', 'mio'] : [filter];
-      const names = { gemini: '🐾 제미니', kotone: '💛 코토네', mio: '🌟 미오' };
+      const names = { gemini: '🐾 텐타냥', kotone: '💛 코토네', mio: '🌟 미오' };
 
       order.forEach(h => {
         HEROINE_EVENTS[h].forEach(ev => {
@@ -4950,11 +4950,11 @@
       if (heroine === 'dual') {
         setTrainerMode('dual', evKey);
         const trioEv = DUAL_EVENTS.find(e => e.key === evKey) || DUAL_EVENTS[0];
-        state.chatHistory.push({ sender: 'gemini', name: '제미니 · 코토네 · 미오', text: trioEv.story });
+        state.chatHistory.push({ sender: 'gemini', name: '텐타냥 · 코토네 · 미오', text: trioEv.story });
       } else {
         setTrainerMode(heroine, evKey);
         const ev = findEventObj(heroine, evKey);
-        const hName = heroine === 'kotone' ? '코토네' : heroine === 'mio' ? '미오' : '제미니';
+        const hName = heroine === 'kotone' ? '코토네' : heroine === 'mio' ? '미오' : '텐타냥';
         state.chatHistory.push({ sender: heroine, name: hName, text: ev.story });
       }
       addBondExp(15);
@@ -5002,7 +5002,7 @@
     let archivedTalkOpen = {};
 
     const TRAINER_CONTACTS = [
-      { room: 'gemini', name: '제미니', tag: '교토벤 사범 🐾', avatar: './image/03 gemini/avatar_gemini.png', ring: 'ring-pink-400/60', titleClass: 'text-pink-600 dark:text-pink-300' },
+      { room: 'gemini', name: '텐타냥', tag: '교토벤 사범 🐾', avatar: './image/03 gemini/avatar_gemini.png', ring: 'ring-pink-400/60', titleClass: 'text-pink-600 dark:text-pink-300' },
       { room: 'kotone', name: '코토네', tag: '자본주의 조교 💛', avatar: './image/02 kotone/avatar_kotone.png', ring: 'ring-yellow-400/70', titleClass: 'text-yellow-700 dark:text-yellow-300' },
       { room: 'mio', name: '미오', tag: '에너제틱 동급생 🌟', avatar: './image/01 mio/avatar_mio.png', ring: 'ring-amber-400/60', titleClass: 'text-amber-700 dark:text-amber-300' },
       { room: 'dual', name: '트레이너 3인 단톡', tag: '실시간 그룹 채팅 💬', avatar: './image/00 common/dual_inbody.png', ring: 'ring-purple-400/60', titleClass: 'text-purple-600 dark:text-purple-300' }
@@ -5053,7 +5053,7 @@
     };
 
     const LOCK_GREETINGS = {
-      gemini: { label: '🌸 제미니가 기다리고 있어요', msg: '오늘도 힘내시와요, 프로듀서님 🍵' },
+      gemini: { label: '🌸 텐타냥이 기다리고 있어요', msg: '오늘도 힘내시와요, 프로듀서님 🍵' },
       kotone: { label: '💛 코토네가 기다리고 있어요', msg: '오늘 단백질 챙기셨어요? 헤헤 💸' },
       mio:    { label: '🌟 미오가 기다리고 있어요', msg: '가자 프로듀서! 오늘도 5km 달려보자~ 🏃' }
     };
@@ -5592,15 +5592,15 @@
       };
       // Dual rooms: split by emoji+name prefix lines into per-speaker entries
       if (room === 'dual') {
-        const m = lineText.match(/^(💛|🌟|🐾)\s*(코토네|미오|제미니)\s*[:-]?\s*([\s\S]*)$/);
+        const m = lineText.match(/^(💛|🌟|🐾)\s*(코토네|미오|텐타냥)\s*[:-]?\s*([\s\S]*)$/);
         if (m) {
           const sender = m[2] === '코토네' ? 'kotone' : m[2] === '미오' ? 'mio' : 'gemini';
           return { room: 'dual', sender, name: m[2], text: m[3], time: getKakaoTimeStr(), ep: epId, ...imgFields };
         }
-        return { room: 'dual', sender: 'dual', name: '제미니 · 코토네 · 미오', text: lineText, time: getKakaoTimeStr(), ep: epId, ...imgFields };
+        return { room: 'dual', sender: 'dual', name: '텐타냥 · 코토네 · 미오', text: lineText, time: getKakaoTimeStr(), ep: epId, ...imgFields };
       }
-      const nameMap = { gemini: '제미니', kotone: '코토네', mio: '미오' };
-      return { room, sender: room, name: nameMap[room] || '제미니', text: lineText, time: getKakaoTimeStr(), ep: epId, ...imgFields };
+      const nameMap = { gemini: '텐타냥', kotone: '코토네', mio: '미오' };
+      return { room, sender: room, name: nameMap[room] || '텐타냥', text: lineText, time: getKakaoTimeStr(), ep: epId, ...imgFields };
     }
 
     // Preload & decode all BG / CG / SCG / photo assets for an episode so first-view playback has zero stutter (v4.7.03)
@@ -5674,7 +5674,7 @@
     }
 
     // ---------- VN scene helpers ----------
-    const VN_SPEAKER_NAMES = { gemini: '제미니', kotone: '코토네', mio: '미오', dual: '제미니 · 코토네 · 미오', user: '프로듀서' };
+    const VN_SPEAKER_NAMES = { gemini: '텐타냥', kotone: '코토네', mio: '미오', dual: '텐타냥 · 코토네 · 미오', user: '프로듀서' };
 
     function vnSleep(ms) {
       return new Promise(resolve => setTimeout(resolve, ms));
@@ -5772,7 +5772,7 @@
       const char = epScene.char;
       const speaker = line.speaker || char;
       const nameEl = document.getElementById('vnSpeaker');
-      if (nameEl) nameEl.textContent = VN_SPEAKER_NAMES[speaker] || '제미니';
+      if (nameEl) nameEl.textContent = VN_SPEAKER_NAMES[speaker] || '텐타냥';
       const prog = document.getElementById('vnProgress');
       if (prog) prog.textContent = `${Math.min(idx + 1, total)} / ${total}`;
       const bar = document.getElementById('vnProgressBar');
@@ -5924,7 +5924,7 @@
         const typingMs = Math.max(520, Math.min(1450, 480 + line.text.length * 14));
         activeTypingIndicator = {
           sender: room === 'dual' ? 'dual' : room,
-          name: room === 'dual' ? '제미니 · 코토네 · 미오' : (room === 'kotone' ? '코토네' : room === 'mio' ? '미오' : '제미니')
+          name: room === 'dual' ? '텐타냥 · 코토네 · 미오' : (room === 'kotone' ? '코토네' : room === 'mio' ? '미오' : '텐타냥')
         };
         renderChat();
         scrollChatToBottom();
@@ -5956,7 +5956,7 @@
       const gen = epRuntime.gen;
       const room = epRuntime.room;
       const ch = document.getElementById('choicesContainer');
-      const nameMap = { gemini: '제미니', kotone: '코토네', mio: '미오', dual: '세 사람' };
+      const nameMap = { gemini: '텐타냥', kotone: '코토네', mio: '미오', dual: '세 사람' };
       const ctx = buildTalkContext();
       const qTitle = ep.choice && ep.choice.question ? interpolateTalk(ep.choice.question, ctx) : '이 순간, 어떻게 답할래요?';
       if (ch) {
@@ -6366,14 +6366,14 @@
       state.chatHistory.push({
         room: 'all',
         sender: 'dual',
-        name: '제미니 · 코토네 · 미오',
+        name: '텐타냥 · 코토네 · 미오',
         text: `⚡ [${curTime} 실시간 기록 동기화 완료!]
 
 💛 코토네: "${kotoneLine.replace('||', ' ')}"
 
 🌟 미오: "${mioLine.replace('||', ' ')}"
 
-🐾 제미니: "${geminiLine.replace('||', ' ')}"`,
+🐾 텐타냥: "${geminiLine.replace('||', ' ')}"`,
         time: curTime
       });
 
@@ -6428,7 +6428,7 @@
       const btn = document.getElementById('btnReflectSyncTalk');
       if (!btn) return;
       if (pendingSyncTalk) {
-        const syncName = SYNC_TRAINER_NAMES[pendingSyncTalk.room] || '제미니';
+        const syncName = SYNC_TRAINER_NAMES[pendingSyncTalk.room] || '텐타냥';
         btn.disabled = false;
         btn.className = 'w-full py-3 px-2 rounded-2xl bg-gradient-to-r from-pink-500 via-rose-500 to-purple-500 hover:opacity-95 text-white font-black text-xs shadow-md transition-all flex items-center justify-center gap-1.5 active:scale-[0.98] cursor-pointer';
         btn.title = `동기화된 기록으로 ${syncName}와 새 톡 시작`;
@@ -6451,12 +6451,12 @@
       pendingSyncTalk = null;
       updateSyncTalkReflectButton();
       openSyncTalkConversation(room, key);
-      const syncName = SYNC_TRAINER_NAMES[room] || '제미니';
+      const syncName = SYNC_TRAINER_NAMES[room] || '텐타냥';
       showFloatingToast(`동기화된 기록 반영 완료 · ${syncName}와의 새 톡!`, '💬');
     }
 
     // ---------- Record sync -> recommended fresh conversation ----------
-    const SYNC_TRAINER_NAMES = { gemini: '제미니', kotone: '코토네', mio: '미오' };
+    const SYNC_TRAINER_NAMES = { gemini: '텐타냥', kotone: '코토네', mio: '미오' };
 
     // Pick the trainer who owns what the player actually finished today.
     // The most recent workout wins; if none was ticked, diet goes to Kotone and
@@ -6541,7 +6541,7 @@
           {
             text: `${ctx.proteinStatus} 손목 재활(${ctx.rehabStatus})도 잊지 마시고, 잠깐 소녀와 대화 나누시와요 🍵`,
             image: './image/03 gemini/gemini_25_post_workout_smoothie.png',
-            caption: '📷 제미니 · 오운완 회복 스무디'
+            caption: '📷 텐타냥 · 오운완 회복 스무디'
           }
         ];
       }
@@ -6669,7 +6669,7 @@
       scrollChatToBottom();
       playBeep(520, 0.05);
 
-      const name = SYNC_TRAINER_NAMES[room] || '제미니';
+      const name = SYNC_TRAINER_NAMES[room] || '텐타냥';
       for (const r of (item.replies || [])) {
         if (syncTalkGen !== myGen) return;
         activeTypingIndicator = { sender: room, name };
@@ -6726,7 +6726,7 @@
       }
 
       // Fallback only if room has zero episodes
-      const name = SYNC_TRAINER_NAMES[room] || '제미니';
+      const name = SYNC_TRAINER_NAMES[room] || '텐타냥';
       const openerLines = buildSyncTalkOpener(room, key);
       for (let i = 0; i < openerLines.length; i++) {
         if (syncTalkGen !== myGen) return room;
@@ -6799,7 +6799,7 @@
         if (state.activeTrainer === 'gemini' || state.activeMode === 'dual') {
           state.chatHistory.push({
             sender: 'gemini',
-            name: '제미니',
+            name: '텐타냥',
             text: '흥, 딱히 칭찬받으려고 열심히 쓴 대본은 아니지만... 마음에 들었다니 기분은 나쁘지 않네! 앞으로도 나만 딱 믿고 따라와, 바보야! 🐾',
             time: curTime
           });
@@ -6818,7 +6818,7 @@
         playBeep(440, 0.15);
         state.chatHistory.push({
           sender: 'gemini',
-          name: '제미니',
+          name: '텐타냥',
           text: '바보 프로듀서, 어디가 어색했던 거야? 다음엔 네 오늘 운동 템포랑 기분에 쏙 맞춘 고퀄리티 시나리오로 준비할 테니까 각오해! 🐾',
           time: curTime
         });
@@ -6925,13 +6925,13 @@ function greetUserOnEnterTalk() {
           `📢 [3인 트레이너 실시간 대기방]
 💛 코토네: "프로듀서님 오셨다~! 헤헤 💛"
 🌟 미오: "오오 딱 맞춰서 잘 왔어! 하이파이브! 🖐️"
-🐾 제미니: "흥, 게으름 피우지 말고 얼른 들어와, 바보야! 🐾"`
+🐾 텐타냥: "흥, 게으름 피우지 말고 얼른 들어와, 바보야! 🐾"`
         ]
       };
 
       const list = greetings[pick] || greetings.gemini;
       const text = list[Math.floor(Math.random() * list.length)];
-      const name = pick === 'kotone' ? '코토네' : pick === 'mio' ? '미오' : pick === 'dual' ? '제미니 · 코토네 · 미오' : '제미니';
+      const name = pick === 'kotone' ? '코토네' : pick === 'mio' ? '미오' : pick === 'dual' ? '텐타냥 · 코토네 · 미오' : '텐타냥';
 
       // Push with room: pick (so each 1:1 room stays clean, and dual shows everything)
       state.chatHistory.push({
@@ -6954,10 +6954,10 @@ function greetUserOnEnterTalk() {
 
     function triggerTrainerTypingReply(replyFn, customDelay = 750) {
       let typingSender = state.activeTrainer || 'gemini';
-      let typingName = typingSender === 'kotone' ? '코토네' : typingSender === 'mio' ? '미오' : '제미니';
+      let typingName = typingSender === 'kotone' ? '코토네' : typingSender === 'mio' ? '미오' : '텐타냥';
       if (state.activeMode === 'dual') {
         typingSender = 'dual';
-        typingName = '제미니 · 코토네 · 미오';
+        typingName = '텐타냥 · 코토네 · 미오';
       }
 
       const currentRoom = state.activeMode === 'dual' ? 'dual' : (state.activeTrainer || 'gemini');
@@ -7024,7 +7024,7 @@ function greetUserOnEnterTalk() {
         const msgItem = scriptList[idx];
         idx++;
 
-        const sName = msgItem.name || (msgItem.sender === 'kotone' ? '코토네' : msgItem.sender === 'mio' ? '미오' : '제미니');
+        const sName = msgItem.name || (msgItem.sender === 'kotone' ? '코토네' : msgItem.sender === 'mio' ? '미오' : '텐타냥');
         activeTypingIndicator = { room: 'dual', sender: msgItem.sender, name: sName };
         renderChat();
 
@@ -7078,7 +7078,7 @@ function greetUserOnEnterTalk() {
           // Fallback to organic sequence from available lines
           groupScript = [];
           if (item.kot) groupScript.push({ sender: 'kotone', name: '코토네', text: item.kot, delay: 500 });
-          if (item.gem) groupScript.push({ sender: 'gemini', name: '제미니', text: item.gem, delay: 650 });
+          if (item.gem) groupScript.push({ sender: 'gemini', name: '텐타냥', text: item.gem, delay: 650 });
           if (item.mio) groupScript.push({ sender: 'mio', name: '미오', text: item.mio, delay: 600 });
         }
         playSequentialDialogue(groupScript, () => {
@@ -7094,7 +7094,7 @@ function greetUserOnEnterTalk() {
           } else if (state.activeTrainer === 'mio') {
             state.chatHistory.push({ room: 'mio', sender: 'mio', name: '미오', text: item.mio || item.gem, time: curTime });
           } else {
-            state.chatHistory.push({ room: 'gemini', sender: 'gemini', name: '제미니', text: item.gem, time: curTime });
+            state.chatHistory.push({ room: 'gemini', sender: 'gemini', name: '텐타냥', text: item.gem, time: curTime });
           }
           addBondExp(item.exp || 15);
           saveState();
@@ -7108,18 +7108,18 @@ function greetUserOnEnterTalk() {
     // ============================================================================
     function getGeminiSystemPrompt(trainer, mode) {
       if (mode === 'dual') {
-        return `너는 개인 피트니스 웹 앱의 3인 코칭 단톡방에 참여한 미소녀 트레이너(제미니, 코토네, 미오)야. 프로듀서의 메시지와 운동/식단 상태를 보고 3명이 생생하게 티키타카를 주고받으며 100% 한국어로 답장해.
-1. 제미니: 흑발 고양이귀 츤데레 & 단아한 아가씨 매력의 전담 코치. 호칭은 '프로듀서항' 또는 '프로듀서님'. 속으로는 프로듀서를 끔찍이 아끼면서도 겉으로는 새침하고 똑 부러진 한국어로 잔소리와 응원을 건넴 (~거든요?, ~면 안 돼요, 흥!). 체중 정체기엔 매콤한 팩폭을 날리기도 함.
+        return `너는 개인 피트니스 웹 앱의 3인 코칭 단톡방에 참여한 미소녀 트레이너(텐타냥, 코토네, 미오)야. 프로듀서의 메시지와 운동/식단 상태를 보고 3명이 생생하게 티키타카를 주고받으며 100% 한국어로 답장해.
+1. 텐타냥: 흑발 고양이귀 츤데레 & 단아한 아가씨 매력의 전담 코치. 호칭은 '프로듀서항' 또는 '프로듀서님'. 속으로는 프로듀서를 끔찍이 아끼면서도 겉으로는 새침하고 똑 부러진 한국어로 잔소리와 응원을 건넴 (~거든요?, ~면 안 돼요, 흥!). 체중 정체기엔 매콤한 팩폭을 날리기도 함.
 2. 코토네: 금발 땋은머리 학원 아이돌. 애교 넘치고 다정한 존댓말 (~해요!, 헤헤), 호칭 '프로듀서님!'. 식단 공감과 따뜻한 칭찬.
 3. 미오: 갈색 숏컷 체육계 아이돌. 호쾌하고 밝은 에너지의 반말 ('프로듀서!', '핫하하!', '영-차!'). 러닝 완주 독려.
 반드시 아래 JSON 포맷으로만 출력할 것 (일본어 없이 100% 자연스러운 한국어 대사):
-{"gemini": "제미니 한국어 대사 🐾", "kotone": "코토네 한국어 대사 💛", "mio": "미오 한국어 대사 🌟"}`;
+{"gemini": "텐타냥 한국어 대사 🐾", "kotone": "코토네 한국어 대사 💛", "mio": "미오 한국어 대사 🌟"}`;
       } else if (trainer === 'kotone') {
         return `너는 학원 아이돌마스터의 아이돌이자 전담 트레이너 '후지타 코토네'야. 금발 땋은머리, 애교 넘치고 다정한 존댓말 (~해요!, 헤헤, 으에에엑?! 등). 호칭은 '프로듀서님!'. 52kg 감량 목표를 함께하며 식단에 공감하고 달콤하게 응원해. 1~3문장 내외 한국어로 다정하게 작성. 💛✨`;
       } else if (trainer === 'mio') {
         return `너는 신데렐라 걸즈의 파워풀하고 밝은 긍정 에너지 1000% 체육계 아이돌 트레이너 '혼다 미오'야. 갈색 숏컷 아호게 머리. 활기차고 씩씩한 반말 ('프로듀서!', '핫하하!', '영-차!'). 5km 러닝과 헬스장 완주 독려. 1~3문장 내외의 경쾌한 한국어 메신저 스타일. 🌟🏃‍♀️`;
       } else {
-        return `너는 개인 피트니스 웹 앱의 전담 트레이너 '제미니'야. 흑발 고양이귀 츤데레 & 단아한 아가씨 매력의 코치.
+        return `너는 개인 피트니스 웹 앱의 전담 트레이너 '텐타냥'야. 흑발 고양이귀 츤데레 & 단아한 아가씨 매력의 코치.
 [핵심 규칙]
 1. 프로듀서를 부르는 호칭은 친근하고 다정한 '프로듀서항' 또는 '프로듀서님'!
 2. 모든 대화는 100% 읽기 편한 자연스러운 한국어로만 작성해 (일본어 원문이나 발음 괄호 없이 친근하고 생생하게 코칭).
@@ -7211,7 +7211,7 @@ function greetUserOnEnterTalk() {
       }
       try {
         const data = await fetchGeminiWithFallback(key, {
-          contents: [{ role: 'user', parts: [{ text: '안녕! 제미니 트레이너로서 한국어로 한 문장 인사해줘.' }] }],
+          contents: [{ role: 'user', parts: [{ text: '안녕! 텐타냥 트레이너로서 한국어로 한 문장 인사해줘.' }] }],
           generationConfig: { temperature: 0.7, maxOutputTokens: 250 }
         });
         const testReply = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('').trim() || '응답 수신 완료';
@@ -7297,10 +7297,10 @@ ${err.message}
 
       // Show Kakao-style typing indicator while AI thinks
       let typingSender = state.activeTrainer || 'gemini';
-      let typingName = typingSender === 'kotone' ? '코토네' : typingSender === 'mio' ? '미오' : '제미니';
+      let typingName = typingSender === 'kotone' ? '코토네' : typingSender === 'mio' ? '미오' : '텐타냥';
       if (state.activeMode === 'dual') {
         typingSender = 'dual';
-        typingName = '제미니 · 코토네 · 미오';
+        typingName = '텐타냥 · 코토네 · 미오';
       }
       activeTypingIndicator = { room: currentRoom, sender: typingSender, name: typingName };
       renderChat();
@@ -7327,11 +7327,11 @@ ${err.message}
           const aiResult = await callGeminiDirectClient(localApiKey, text, currentTrainer, currentMode, context);
           activeTypingIndicator = null;
           if (aiResult.mode === 'dual' && aiResult.replies) {
-            if (aiResult.replies.gemini) state.chatHistory.push({ room: 'dual', sender: 'gemini', name: '제미니', text: aiResult.replies.gemini, time: curTime });
+            if (aiResult.replies.gemini) state.chatHistory.push({ room: 'dual', sender: 'gemini', name: '텐타냥', text: aiResult.replies.gemini, time: curTime });
             if (aiResult.replies.kotone) state.chatHistory.push({ room: 'dual', sender: 'kotone', name: '코토네', text: aiResult.replies.kotone, time: curTime });
             if (aiResult.replies.mio) state.chatHistory.push({ room: 'dual', sender: 'mio', name: '미오', text: aiResult.replies.mio, time: curTime });
           } else if (aiResult.reply) {
-            const senderName = currentTrainer === 'kotone' ? '코토네' : currentTrainer === 'mio' ? '미오' : '제미니';
+            const senderName = currentTrainer === 'kotone' ? '코토네' : currentTrainer === 'mio' ? '미오' : '텐타냥';
             state.chatHistory.push({ room: currentRoom, sender: currentTrainer, name: senderName, text: aiResult.reply, time: curTime });
           }
           addBondExp(20);
@@ -7341,7 +7341,7 @@ ${err.message}
         } catch (e) {
           console.error('Direct Gemini API error:', e);
           activeTypingIndicator = null;
-          const senderName = currentTrainer === 'kotone' ? '코토네' : currentTrainer === 'mio' ? '미오' : '제미니';
+          const senderName = currentTrainer === 'kotone' ? '코토네' : currentTrainer === 'mio' ? '미오' : '텐타냥';
           state.chatHistory.push({
             room: currentRoom,
             sender: currentTrainer,
@@ -7372,11 +7372,11 @@ ${err.message}
           activeTypingIndicator = null;
 
           if (data.mode === 'dual' && data.replies) {
-            if (data.replies.gemini) state.chatHistory.push({ room: 'dual', sender: 'gemini', name: '제미니', text: data.replies.gemini, time: curTime });
+            if (data.replies.gemini) state.chatHistory.push({ room: 'dual', sender: 'gemini', name: '텐타냥', text: data.replies.gemini, time: curTime });
             if (data.replies.kotone) state.chatHistory.push({ room: 'dual', sender: 'kotone', name: '코토네', text: data.replies.kotone, time: curTime });
             if (data.replies.mio) state.chatHistory.push({ room: 'dual', sender: 'mio', name: '미오', text: data.replies.mio, time: curTime });
           } else if (data.reply) {
-            const senderName = currentTrainer === 'kotone' ? '코토네' : currentTrainer === 'mio' ? '미오' : '제미니';
+            const senderName = currentTrainer === 'kotone' ? '코토네' : currentTrainer === 'mio' ? '미오' : '텐타냥';
             state.chatHistory.push({ room: currentRoom, sender: currentTrainer, name: senderName, text: data.reply, time: curTime });
           }
           addBondExp(20);
@@ -7396,7 +7396,7 @@ ${err.message}
 
       if (currentMode === 'dual') {
         setTrainerMode('dual', gemObj.sit || 'ev1');
-        state.chatHistory.push({ room: 'dual', sender: 'gemini', name: '제미니', text: gemObj.text, time: curTime });
+        state.chatHistory.push({ room: 'dual', sender: 'gemini', name: '텐타냥', text: gemObj.text, time: curTime });
         state.chatHistory.push({ room: 'dual', sender: 'kotone', name: '코토네', text: kotObj.text, time: curTime });
         state.chatHistory.push({ room: 'dual', sender: 'mio', name: '미오', text: mioObj.text, time: curTime });
       } else if (currentTrainer === 'kotone') {
@@ -7407,7 +7407,7 @@ ${err.message}
         state.chatHistory.push({ room: currentRoom, sender: 'mio', name: '미오', text: mioObj.text, time: curTime });
       } else {
         setTrainerMode('gemini', gemObj.sit || 'ev1');
-        state.chatHistory.push({ room: currentRoom, sender: 'gemini', name: '제미니', text: gemObj.text, time: curTime });
+        state.chatHistory.push({ room: currentRoom, sender: 'gemini', name: '텐타냥', text: gemObj.text, time: curTime });
       }
       addBondExp(15);
       saveState();
@@ -7419,15 +7419,15 @@ ${err.message}
       const curTime = getKakaoTimeStr();
       if (state.activeMode === 'dual') {
         setTrainerMode('dual');
-        state.chatHistory.push({ room: 'dual', sender: 'gemini', name: '제미니', text: '💬 [3인 단톡 에피소드] "흥, 프로듀서가 매일 식단이랑 재활 챙기는 거... 사실 우리 셋이 단톡방에서 엄청 칭찬하고 있었거든! 🐾"', time: curTime });
-        state.chatHistory.push({ room: 'dual', sender: 'kotone', name: '코토네', text: '💖 "맞아요 맞아요! 제미니 짱이 프로듀서님 기록 올라올 때마다 고양이 귀 쫑긋거리는 거 제가 다 봤다구요~ 헤헤! 💛"', time: curTime });
+        state.chatHistory.push({ room: 'dual', sender: 'gemini', name: '텐타냥', text: '💬 [3인 단톡 에피소드] "흥, 프로듀서가 매일 식단이랑 재활 챙기는 거... 사실 우리 셋이 단톡방에서 엄청 칭찬하고 있었거든! 🐾"', time: curTime });
+        state.chatHistory.push({ room: 'dual', sender: 'kotone', name: '코토네', text: '💖 "맞아요 맞아요! 텐타냥 짱이 프로듀서님 기록 올라올 때마다 고양이 귀 쫑긋거리는 거 제가 다 봤다구요~ 헤헤! 💛"', time: curTime });
         state.chatHistory.push({ room: 'dual', sender: 'mio', name: '미오', text: '💖 "에헤헤, 우리 셋이 프로듀서 평생 전담 파트너니까 52kg 달성할 때까지 매일매일 즐겁게 달리자! 🌟"', time: curTime });
       } else {
         const heroine = state.activeTrainer || 'gemini';
         const events = getEventsForHeroine(heroine);
         const curIdx = events.findIndex(e => e.key === state.currentSituation);
         const nextEv = events[(curIdx + 1) % events.length];
-        const hName = heroine === 'kotone' ? '코토네' : heroine === 'mio' ? '미오' : '제미니';
+        const hName = heroine === 'kotone' ? '코토네' : heroine === 'mio' ? '미오' : '텐타냥';
 
         setTrainerMode(heroine, nextEv.key);
         state.chatHistory.push({ room: heroine, sender: heroine, name: hName, text: nextEv.story, time: curTime });
@@ -8890,7 +8890,7 @@ ${err.message}
         } else if (currentRoom === 'mio') {
           headerTitle.innerHTML = '<span class="text-xs">🌟</span><span class="text-[11px] font-black text-orange-600 dark:text-orange-400">미오 실시간 1:1 톡</span>';
         } else {
-          headerTitle.innerHTML = '<span class="text-xs">🐾</span><span class="text-[11px] font-black text-pink-600 dark:text-pink-400">제미니 실시간 1:1 톡</span>';
+          headerTitle.innerHTML = '<span class="text-xs">🐾</span><span class="text-[11px] font-black text-pink-600 dark:text-pink-400">텐타냥 실시간 1:1 톡</span>';
         }
       }
 
@@ -8920,10 +8920,10 @@ ${err.message}
         const nowD = new Date();
         const dateBrief = `${nowD.getMonth() + 1}.${nowD.getDate()} ${['일','월','화','수','목','금','토'][nowD.getDay()]}요일`;
         const welcomeMap = {
-          gemini: { room: 'gemini', sender: 'gemini', name: '제미니', text: `어머나, 어서 오시어요 프로듀서님🍵 오늘도 힘내시와요~!||오늘 체중 ${curW}kg 확인했사옵니다. 목표 52kg까지 남은 -${remKg}kg, 소녀가 곁에서 살뜰히 덜어드리겠사와요 🌸||5시가 지나면 야식은 절대 안 되사와요! 상단의 [🍵 일본어 다실] 탭에서 오늘의 교토·간사이벤 퀴즈도 함께 풀어보시지요 🐾`, time: fallbackTime },
+          gemini: { room: 'gemini', sender: 'gemini', name: '텐타냥', text: `어머나, 어서 오시어요 프로듀서님🍵 오늘도 힘내시와요~!||오늘 체중 ${curW}kg 확인했사옵니다. 목표 52kg까지 남은 -${remKg}kg, 소녀가 곁에서 살뜰히 덜어드리겠사와요 🌸||5시가 지나면 야식은 절대 안 되사와요! 상단의 [🍵 일본어 다실] 탭에서 오늘의 교토·간사이벤 퀴즈도 함께 풀어보시지요 🐾`, time: fallbackTime },
           kotone: { room: 'kotone', sender: 'kotone', name: '코토네', text: `헤헤~ 프로듀서님! 오늘 체중 ${curW}kg 기록 성공 축하드려요! 💛 10:00 첫 식사랑 14:00 단백질 간식 꼭 챙기시고, 목표 52kg 달성하시면 테라스 카페 데이트 잊지 마세요~? 💸✨`, time: fallbackTime },
           mio: { room: 'mio', sender: 'mio', name: '미오', text: `프로듀서~! 오늘 체중 ${curW}kg 달성 나이스야! 🌟 손목 무리 안 가게 페이스 유지하면서 오늘도 시원하게 5km 러닝 달려보자! 하이파이브~! 🖐️🏃‍♀️`, time: fallbackTime },
-          dual: { room: 'dual', sender: 'dual', name: '제미니 · 코토네 · 미오', text: `📢 [${dateBrief} 3인 트레이너 브리핑]\n\n💛 코토네: "프로듀서님! 오늘 체중 ${curW}kg 확인 완료! 코토네가 언제나 함께 응원할게요~!"\n\n🌟 미오: "기세 몰아서 오늘도 시원하게 5km 뛰어보자!"\n\n🐾 제미니: "흥, ${curW}kg에서 52kg까지 -${remKg}kg 남았으니까 17시 단식 지키고 재활 루틴 꼭 챙겨, 바보야!"`, time: fallbackTime }
+          dual: { room: 'dual', sender: 'dual', name: '텐타냥 · 코토네 · 미오', text: `📢 [${dateBrief} 3인 트레이너 브리핑]\n\n💛 코토네: "프로듀서님! 오늘 체중 ${curW}kg 확인 완료! 코토네가 언제나 함께 응원할게요~!"\n\n🌟 미오: "기세 몰아서 오늘도 시원하게 5km 뛰어보자!"\n\n🐾 텐타냥: "흥, ${curW}kg에서 52kg까지 -${remKg}kg 남았으니까 17시 단식 지키고 재활 루틴 꼭 챙겨, 바보야!"`, time: fallbackTime }
         };
         roomMessages = [welcomeMap[currentRoom] || welcomeMap.gemini];
       }
@@ -9018,10 +9018,10 @@ ${err.message}
           return `
             <div class="flex items-start gap-2.5 my-1.5">
               <div class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-pink-400/60 bg-pink-50 shrink-0 shadow-sm">
-                <img src="./image/03 gemini/avatar_gemini.png" alt="제미니" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='./image/90 repository/trainer_gemini.png'">
+                <img src="./image/03 gemini/avatar_gemini.png" alt="텐타냥" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='./image/90 repository/trainer_gemini.png'">
               </div>
               <div class="max-w-[76%] space-y-1">
-                <div class="text-xs font-black text-pink-600 dark:text-pink-300">${msg.name || '제미니'}</div>
+                <div class="text-xs font-black text-pink-600 dark:text-pink-300">${msg.name || '텐타냥'}</div>
                 <div class="flex items-end gap-1.5">
                   <div class="space-y-1">
                     ${bubbles.map((b, i) => `
@@ -9095,13 +9095,13 @@ ${err.message}
       playBeep(700, 0.07);
       if (state.activeMode === 'dual') {
         const dualQuotes = [
-          "제미니 · 코토네 · 미오: 셋이서 프로듀서 꼭 52kg 슬림핏 만들어 줄게! 💖",
-          "제미니: 앗, 고양이 귀 건드리지 마! | 코토네: 헤헤, 쓰담쓰담은 언제나 환영이에요~! | 미오: 간지러워 프로듀서~ 🌟",
-          "제미니: 오늘 17시 셧다운 알지? | 코토네: 치팅데이는 52kg 찍고 가요! | 미오: 내일 5km 러닝도 파이팅이야! 🏃‍♀️"
+          "텐타냥 · 코토네 · 미오: 셋이서 프로듀서 꼭 52kg 슬림핏 만들어 줄게! 💖",
+          "텐타냥: 앗, 고양이 귀 건드리지 마! | 코토네: 헤헤, 쓰담쓰담은 언제나 환영이에요~! | 미오: 간지러워 프로듀서~ 🌟",
+          "텐타냥: 오늘 17시 셧다운 알지? | 코토네: 치팅데이는 52kg 찍고 가요! | 미오: 내일 5km 러닝도 파이팅이야! 🏃‍♀️"
         ];
         const q = dualQuotes[Math.floor(Math.random() * dualQuotes.length)];
         document.getElementById('trainerDialogue').textContent = `"${q}"`;
-        state.chatHistory.push({ sender: 'gemini', name: '제미니 · 코토네 · 미오', text: q });
+        state.chatHistory.push({ sender: 'gemini', name: '텐타냥 · 코토네 · 미오', text: q });
       } else {
         const hKey = state.activeTrainer || 'gemini';
 
@@ -9130,8 +9130,8 @@ ${err.message}
           };
           q = fallbacks[hKey] || fallbacks.gemini;
         }
-        const names = { gemini: '제미니', kotone: '코토네', mio: '미오' };
-        const heroName = names[hKey] || '제미니';
+        const names = { gemini: '텐타냥', kotone: '코토네', mio: '미오' };
+        const heroName = names[hKey] || '텐타냥';
         document.getElementById('trainerDialogue').textContent = `"${heroName}: ${q}"`;
         state.chatHistory.push({ sender: hKey, name: heroName, text: q });
         randomizeSituation();
@@ -9169,13 +9169,13 @@ ${err.message}
             state.chatHistory.push({ sender: 'mio', name: '미오', text: `수분 보충 나이스!! 오늘 벌써 물 ${next}잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟` });
           } else if (type === 'matcha') {
             setTrainerMode('gemini', 'ev2');
-            state.chatHistory.push({ sender: 'gemini', name: '제미니', text: '오... 말차 챙겨 마셨네? 카테킨 성분이 체지방 연소를 확실히 도와줄 거야! 🍵🐾' });
+            state.chatHistory.push({ sender: 'gemini', name: '텐타냥', text: '오... 말차 챙겨 마셨네? 카테킨 성분이 체지방 연소를 확실히 도와줄 거야! 🍵🐾' });
           } else if (type === 'espresso') {
             setTrainerMode('kotone', 'ev3');
             state.chatHistory.push({ sender: 'kotone', name: '코토네', text: '와아~ 시원하고 향긋한 커피! 카페인으로 대사율도 팍팍 올리고 역시 프로듀서님 최고예요~! ☕💛' });
           } else {
             setTrainerMode('gemini', 'ev14');
-            state.chatHistory.push({ sender: 'gemini', name: '제미니', text: '단백질 음료 야무지게 챙겼네! 근손실 없이 슬림 탄탄 라인 만들려면 단백질 충전은 필수지, 기특해! 🥛💪' });
+            state.chatHistory.push({ sender: 'gemini', name: '텐타냥', text: '단백질 음료 야무지게 챙겼네! 근손실 없이 슬림 탄탄 라인 만들려면 단백질 충전은 필수지, 기특해! 🥛💪' });
           }
           addBondExp(type === 'water' ? 5 : 10);
           saveState();
@@ -9203,7 +9203,7 @@ ${err.message}
           state.chatHistory.push({ room: currentRoom, sender: 'mio', name: '미오', text: "우와~ 찻잔 너무 예쁘다 프로듀서! 나도 나중에 같이 마시자~ ☕✨", time: replyTime });
         } else {
           setTrainerMode('gemini', 'ev2');
-          state.chatHistory.push({ room: currentRoom, sender: 'gemini', name: '제미니', text: "흥... 감성 챙기면서 17:7 단식 룰 유지하는 건 확실히 인정해 줄게! 🐾🍵", time: replyTime });
+          state.chatHistory.push({ room: currentRoom, sender: 'gemini', name: '텐타냥', text: "흥... 감성 챙기면서 17:7 단식 룰 유지하는 건 확실히 인정해 줄게! 🐾🍵", time: replyTime });
         }
         addBondExp(15);
         saveState();
@@ -9239,7 +9239,7 @@ ${err.message}
           state.chatHistory.push({ room: currentRoom, sender: 'mio', name: '미오', text: '맛있어 보인다~ 단백질도 영양 밸런스도 완벽해! 이 기세로 저녁까지 가자! 🌟', time: replyTime });
         } else {
           setTrainerMode('gemini', 'ev14');
-          state.chatHistory.push({ room: currentRoom, sender: 'gemini', name: '제미니', text: '식단 사진 확인 완료! 클린하게 챙겨 먹어서 기특하네. 17시 이후에는 절대 칼로리 섭취 금지야! 🐾', time: replyTime });
+          state.chatHistory.push({ room: currentRoom, sender: 'gemini', name: '텐타냥', text: '식단 사진 확인 완료! 클린하게 챙겨 먹어서 기특하네. 17시 이후에는 절대 칼로리 섭취 금지야! 🐾', time: replyTime });
         }
         addBondExp(15);
         saveState();
@@ -10442,7 +10442,7 @@ ${err.message}
       state.chatHistory.push({
         room: 'all',
         sender: 'gemini',
-        name: '제미니',
+        name: '텐타냥',
         text: `어머나, ${dist}km 완주라니 참으로 훌륭하옵니다! 🌸 이 정도 유산소라면 공복 체지방 연소 효과가 으뜸이라지요. 다리와 팔꿈치 스트레칭도 꼭 챙기시와요, 프로듀서님 🐾`,
         time: curTime
       });
@@ -11218,7 +11218,7 @@ ${err.message}
 
         if (trainer === 'gemini') {
           img = './image/03 gemini/gemini_01_standing_cheer.png';
-          name = '제미니';
+          name = '텐타냥';
           quote = `어머나 프로듀서님, 지난 7일간의 노고를 돌아보니 근육 회복 주기상 오늘은 [${bestPush.name}]과 [${bestPull.name}]의 궁합이 참으로 빼어나옵니다 🌸 하체는 무리 없이 [${bestLower.name}]로 단련해 보시지요 🐾`;
         } else if (trainer === 'mio') {
           img = './image/01 mio/mio_01_sports_standing.png';
@@ -11278,7 +11278,7 @@ ${err.message}
       state.chatHistory.push({
         room: 'all',
         sender: state.activeTrainer || 'kotone',
-        name: (state.activeTrainer === 'gemini') ? '제미니' : (state.activeTrainer === 'mio') ? '미오' : '코토네',
+        name: (state.activeTrainer === 'gemini') ? '텐타냥' : (state.activeTrainer === 'mio') ? '미오' : '코토네',
         text: `🎯 [AI 주간 맞춤 루틴 세팅 완료!]
 • 상체 1: ${rec.upper1.name} (${rec.upper1.defaultWeight})
 • 상체 2: ${rec.upper2.name} (${rec.upper2.defaultWeight})
@@ -11818,7 +11818,7 @@ ${err.message}
       state.chatHistory.push({
         room: 'all',
         sender: 'gemini',
-        name: '제미니',
+        name: '텐타냥',
         text: '어머나, 헬스장 풀코스 올클리어라니 참으로 기특하시와요! 🌸 고생하셨사오니 이리 오시어요, 소녀가 어깨를 정성껏 주물러 드리겠사와요 🐾',
         time: curTime
       });
@@ -12267,7 +12267,7 @@ ${err.message}
           ? `[${[wTxt, fTxt].filter(Boolean).join(' / ')} 반영 완료]`
           : '[변경된 수치 없음]';
 
-        state.chatHistory.push({ room: 'all', sender: 'gemini', name: '제미니', text: `${updateMsg}\n${gemText}${wedBonusNote}`, time: curTime });
+        state.chatHistory.push({ room: 'all', sender: 'gemini', name: '텐타냥', text: `${updateMsg}\n${gemText}${wedBonusNote}`, time: curTime });
         state.chatHistory.push({ room: 'all', sender: 'kotone', name: '코토네', text: kotoneText, time: curTime });
         state.chatHistory.push({ room: 'all', sender: 'mio', name: '미오', text: mioText, time: curTime });
         try { renderChat(); } catch (e) {}
@@ -12376,7 +12376,7 @@ ${err.message}
           state.chatHistory.push({
             room: 'all',
             sender: 'gemini',
-            name: '제미니',
+            name: '텐타냥',
             text: `[📄 ${countTag}]\n${summaryParts.join(' · ')}${deltaTxt}\n오차 0% 원본 데이터로 정확하게 기록해 뒀어! 이 숫자는 거짓말 안 하니까 다음 측정까지 제대로 관리하자~ 🐾`,
             time: curTime
           });
@@ -12508,7 +12508,7 @@ ${err.message}
       } else if (!prevAbs && state.absDone) {
         setTrainerMode('gemini', 'ev1');
         markWorkoutFocus('abs');
-        state.chatHistory.push({ room: 'all', sender: 'gemini', name: '제미니', text: '우후후, 14분 복근 루틴 완료, 참으로 훌륭하옵니다! 🔥 내일도 소녀와 함께 뜨겁게 불태워 보시와요, 프로듀서항 🌸🐾', time: curTime });
+        state.chatHistory.push({ room: 'all', sender: 'gemini', name: '텐타냥', text: '우후후, 14분 복근 루틴 완료, 참으로 훌륭하옵니다! 🔥 내일도 소녀와 함께 뜨겁게 불태워 보시와요, 프로듀서항 🌸🐾', time: curTime });
         addBondExp(20);
         renderChat();
       }
@@ -12578,7 +12578,7 @@ ${err.message}
         setTrainerMode('gemini', 'ev3');
         if (state.rehab.filter(Boolean).length === state.rehabSets) {
           const curTime = getKakaoTimeStr();
-          state.chatHistory.push({ room: 'all', sender: 'gemini', name: '제미니', text: `2kg 덤벨 편심성 재활 ${state.rehabSets}세트 완벽 클리어! 이리 손목 줘봐, 내가 부드럽게 마사지해 줄게. 🩹🐾`, time: curTime });
+          state.chatHistory.push({ room: 'all', sender: 'gemini', name: '텐타냥', text: `2kg 덤벨 편심성 재활 ${state.rehabSets}세트 완벽 클리어! 이리 손목 줘봐, 내가 부드럽게 마사지해 줄게. 🩹🐾`, time: curTime });
           addBondExp(15);
           renderChat();
         }
@@ -12779,7 +12779,7 @@ ${sleepSummaryBlock}
 - 최근 메시지: "${recentChats}"
 
 🎯 [정기 업데이트 요청 사항]
-1. 4대 영역(운동/체중/식단/일본어)에 대한 지난 주차 성과 총평 및 개선점 분석 (제미니의 츤데레 팩폭 & 애정 가득한 코칭)
+1. 4대 영역(운동/체중/식단/일본어)에 대한 지난 주차 성과 총평 및 개선점 분석 (텐타냥의 츤데레 팩폭 & 애정 가득한 코칭)
 2. 내 상태에 맞춘 다음 주차 맞춤형 운동 및 식단 전략 제안
 3. 퀴즈 오답/취약 어휘와 내 반응을 반영한 다음 주차 일본어 다실 신규 맞춤형 레슨 & 퀴즈 제작
 4. 새로운 성취를 기념하는 신규 이벤트 CG 및 대화 추가 진행해줘!`;
@@ -12937,7 +12937,7 @@ ${sleepSummaryBlock}
             icon_url: geminiAvatar
           },
           title: "💌 [Gemini Fit] 트레이너 데일리 브리핑 리포트",
-          description: `**제미니:** "프로듀서님, 오늘도 힘내시와요~🍵 17:7 단식과 엘보 2kg 재활까지 소녀가 끝까지 모시겠사옵니다 🌸🐾"\n**코토네:** "헤헤~ 프로듀서님 오늘 루틴도 이 코토네 님이 특급 칭찬 해드릴게요! 💛"\n**미오:** "프로듀서 오늘 하루도 수고 많았어! 완전 짱이야~ 🌟"`,
+          description: `**텐타냥:** "프로듀서님, 오늘도 힘내시와요~🍵 17:7 단식과 엘보 2kg 재활까지 소녀가 끝까지 모시겠사옵니다 🌸🐾"\n**코토네:** "헤헤~ 프로듀서님 오늘 루틴도 이 코토네 님이 특급 칭찬 해드릴게요! 💛"\n**미오:** "프로듀서 오늘 하루도 수고 많았어! 완전 짱이야~ 🌟"`,
           color: 0xf4869d,
           thumbnail: {
             url: activeAvatar
@@ -12974,7 +12974,7 @@ ${sleepSummaryBlock}
     }
 
     // ==========================================================================
-    // WEEKLY EVALUATION REPORT (제미니 주간 총평)
+    // WEEKLY EVALUATION REPORT (텐타냥 주간 총평)
     // ==========================================================================
     let weeklyReportViewIdx = 0;
 
@@ -13571,7 +13571,7 @@ ${sleepSummaryBlock}
         <div class="flex items-center gap-3 p-2.5 rounded-2xl bg-[#261b20] border border-[#4a323b]">
           <img src="./image/03 gemini/avatar_gemini.png" class="w-10 h-10 rounded-full object-cover ring-2 ring-[#e0465a] shrink-0" onerror="this.style.display='none'">
           <div class="text-[11px] leading-relaxed">
-            <span class="font-black text-[#f4869d]">제미니:</span>
+            <span class="font-black text-[#f4869d]">텐타냥:</span>
             우후후, 프로듀서항, 정기 업데이트 날이라지요 🍵<br>
             <span class="text-[10px] text-[#c9b1aa]">(오늘도 소녀와 함께 정진하시와요 🌸)</span>
           </div>
@@ -13591,14 +13591,14 @@ ${sleepSummaryBlock}
         <div class="p-2.5 rounded-2xl bg-[#2a1d24] border border-[#5a3440] text-[11px] space-y-1">
           <div class="font-black text-[#ffd6de]">❄️ 제3-2화 「작은 한 걸음부터, 다시 쓰면 되옵니다」</div>
           <div class="text-[#c9b1aa] leading-relaxed">
-            눈 그친 아침, 제미니가 <strong>빈 노트에 첫 줄</strong>을 쓰게 하옵니다. <strong>0점이 아니라 백지였으니, 이제 한 줄만 쓰면 된다</strong>는 이야기예요. 새 퀴즈 5문항(<strong>習慣 · 三日坊主 · ぼちぼち · 目標 · 〜てみる</strong>)과 <strong>이벤트 CG 「눈 그친 아침의 첫 획」</strong>도 함께 들어왔사와요.
+            눈 그친 아침, 텐타냥이 <strong>빈 노트에 첫 줄</strong>을 쓰게 하옵니다. <strong>0점이 아니라 백지였으니, 이제 한 줄만 쓰면 된다</strong>는 이야기예요. 새 퀴즈 5문항(<strong>習慣 · 三日坊主 · ぼちぼち · 目標 · 〜てみる</strong>)과 <strong>이벤트 CG 「눈 그친 아침의 첫 획」</strong>도 함께 들어왔사와요.
           </div>
         </div>
 
         <div class="p-2.5 rounded-2xl bg-[#2a1d24] border border-[#5a3440] text-[11px] space-y-1">
           <div class="font-black text-[#ffd6de]">🍱 세 트레이너의 주간 리셋 톡</div>
           <div class="text-[#c9b1aa] leading-relaxed">
-            제미니는 <strong>백지의 첫 줄</strong>, 코토네는 <strong>한 끼 더 기록</strong>, 미오는 <strong>눈 그친 날의 3분 러닝</strong>으로 이번 주를 다시 열어줍니다. 메신저에서 <strong>새 에피소드 3편</strong>을 만나보시와요.
+            텐타냥은 <strong>백지의 첫 줄</strong>, 코토네는 <strong>한 끼 더 기록</strong>, 미오는 <strong>눈 그친 날의 3분 러닝</strong>으로 이번 주를 다시 열어줍니다. 메신저에서 <strong>새 에피소드 3편</strong>을 만나보시와요.
           </div>
         </div>
 
@@ -13659,7 +13659,7 @@ ${sleepSummaryBlock}
         </div>
 
         <div class="p-2.5 rounded-2xl bg-[#2a1d24] border border-[#5a3440] text-[11px] space-y-1">
-          <div class="font-black text-[#ffd6de]">👗 제미니가 장소에 맞게 옷을 갈아입사와요</div>
+          <div class="font-black text-[#ffd6de]">👗 텐타냥이 장소에 맞게 옷을 갈아입사와요</div>
           <div class="text-[#c9b1aa] leading-relaxed">
             <strong>트레이닝복</strong>이 거리·료칸에서도 계속 나오던 것을 고쳤사옵니다. 이제 <strong>헬스장·공원</strong>은 운동복, <strong>다실</strong>은 기모노+앞치마, <strong>오사카 거리·서점·전철</strong>은 후디 차림, <strong>료칸·온천</strong>은 유카타로 자동으로 바뀝니다. <strong>제1-5화</strong> 배경도 헬스장에서 거리로 바로잡았사와요.
           </div>
@@ -13683,7 +13683,7 @@ ${sleepSummaryBlock}
             <div class="p-2.5 rounded-2xl bg-[#2a1d24] border border-[#5a3440] text-[11px] space-y-1">
               <div class="font-black text-[#ffd6de]">⚡ 기록 동기화와 트레이닝 톡 반영이 분리되었어요</div>
               <div class="text-[#c9b1aa] leading-relaxed">
-                루틴·식단 탭에서 <strong>기록 동기화</strong>를 누르면 톡으로 바로 넘어가지 않고 안전하게 저장만 되며, 옆의 <strong>트레이닝 톡 반영</strong> 버튼이 활성화됩니다. 원할 때 눌러 오늘 마친 운동에 맞는 트레이너(<strong>러닝 → 미오, 근력·복근 → 제미니, 식단 → 코토네</strong>)와 새 톡을 시작하세요.
+                루틴·식단 탭에서 <strong>기록 동기화</strong>를 누르면 톡으로 바로 넘어가지 않고 안전하게 저장만 되며, 옆의 <strong>트레이닝 톡 반영</strong> 버튼이 활성화됩니다. 원할 때 눌러 오늘 마친 운동에 맞는 트레이너(<strong>러닝 → 미오, 근력·복근 → 텐타냥, 식단 → 코토네</strong>)와 새 톡을 시작하세요.
               </div>
             </div>
 
@@ -13720,7 +13720,7 @@ ${sleepSummaryBlock}
 
         <div class="p-2.5 rounded-xl bg-[#22181d] border border-[#3b272f] text-[11px] text-[#e0cfca] space-y-1">
           <div class="flex items-center justify-between font-bold text-[#f29aa8]">
-            <span>현재 앱 버전: v4.8.03 (言の葉茶屋)</span>
+            <span>현재 앱 버전: v4.8.04 (言の葉茶屋 · 텐타냥 독립)</span>
             <span id="updateReminderDayBadge" class="text-[10px] text-[#b89d97]">매주 수요일</span>
           </div>
           <div class="text-[10px] text-[#9e847e]">아래 <strong>요청문 복사</strong>를 눌러 에이전트에 붙여넣으면 즉시 업데이트가 시작됩니다.</div>
@@ -13744,7 +13744,7 @@ ${sleepSummaryBlock}
         </div>
 
         <button onclick="closeUpdateReminderModal(); openWeeklyReportModal();" class="w-full py-1.5 rounded-lg text-[10px] font-bold text-[#c9b1aa] hover:text-[#ffd6de] transition-all">
-          📊 이번 주 제미니 총평 보기 →
+          📊 이번 주 텐타냥 총평 보기 →
         </button>
       </div>
     </div>
@@ -13777,7 +13777,7 @@ ${sleepSummaryBlock}
   </div>
 
   <!-- ========================================================
-       MODAL: Weekly Evaluation Report (제미니 주간 총평)
+       MODAL: Weekly Evaluation Report (텐타냥 주간 총평)
        ======================================================== -->
   <div id="weeklyReportModal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-md z-[60] flex items-end sm:items-center justify-center p-2 sm:p-4 hidden" onclick="if(event.target === this) closeWeeklyReportModal()">
     <div class="game-card max-w-md w-full max-h-[94vh] overflow-y-auto clean-scroll p-0 border-[#e0465a]/60 shadow-2xl bg-[#1b1417] text-[#f5ebe6] rounded-3xl">
@@ -13810,7 +13810,7 @@ ${sleepSummaryBlock}
           <div class="min-w-0">
             <div class="flex items-center gap-1.5">
               <span id="weeklyReportGrade" class="px-2 py-0.5 rounded-lg bg-[#3a232b] border border-[#5a3440] text-[10px] font-black text-[#ffb3c0]">백지</span>
-              <span class="text-[10px] font-bold text-[#9e847e]">제미니 총평</span>
+              <span class="text-[10px] font-bold text-[#9e847e]">텐타냥 총평</span>
             </div>
             <p id="weeklyReportQuote" class="text-sm font-black text-[#ffe3e8] leading-snug mt-1.5">0점이 아니라, 백지 답안이옵니다.</p>
           </div>

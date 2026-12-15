@@ -15,7 +15,7 @@
 - `index.html` — 메인 앱(UI, 식단/운동/인바디 기록, GitHub `state.json` 동기화, `buildComprehensiveConsultPrompt` Gemini 코칭 프롬프트 추출 등)
 - `state.json` — 폰 ↔ PC 간 GitHub API로 실시간 동기화되는 사용자 상태 데이터
 - `kotonoha_engine.js` / `kotonoha_data.js` — 일본어/코토노하 학습 및 에피소드 엔진
-- `trainer_episodes.js` / `dialogue_pool.js` / `weekly_reports.js` — 3인 트레이너(제미니·코토네·미오) 대사, VN 에피소드, 주간 리포트
+- `trainer_episodes.js` / `dialogue_pool.js` / `weekly_reports.js` — 3인 트레이너(텐타냥[내부키 `gemini`]·코토네·미오) 대사, VN 에피소드, 주간 리포트
 - `ocr_pipeline.js` — 인바디/러닝 등 이미지 OCR 파이프라인
 - `sw.js` / `manifest.json` — PWA 서비스 워커 및 매니페스트 (캐시 버전 관리 주의)
 - `tools/` — TTS 생성 및 테스트 유틸리티
