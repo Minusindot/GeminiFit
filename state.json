@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T14:51:01.847Z",
+  "updatedAt": "2026-12-15T14:52:31.003Z",
   "lastActiveDate": "2026-12-15",
   "theme": "light",
-  "weight": 65.6,
-  "fat": 33.7,
+  "weight": 64.7,
+  "fat": 33.4,
   "bondRank": 61,
-  "bondExp": 55,
+  "bondExp": 95,
   "activeTrainer": "mio",
   "activeMode": "mio",
   "currentSituation": "ev1",
@@ -1833,25 +1833,25 @@
     "d_2026-12-15_work": true
   },
   "latestInbody": {
-    "date": "2026-12-03",
-    "time": "오후 01:57",
-    "measuredAt": "2026-12-03 13:57:53",
+    "date": "2026-12-15",
+    "time": "오후 10:27",
+    "measuredAt": "2026-12-15 22:27:44",
     "device": "InBody270",
-    "weight": 65.6,
-    "fat": 33.7,
+    "weight": 64.7,
+    "fat": 33.4,
     "skeletalMuscle": 24.1,
     "smm": 24.1,
-    "bodyFatMass": 22.1,
-    "fatMass": 22.1,
-    "inbodyScore": 61,
-    "score": 61,
-    "bmr": 1310,
-    "bmi": 25.3,
+    "bodyFatMass": 21.6,
+    "fatMass": 21.6,
+    "inbodyScore": 62,
+    "score": 62,
+    "bmr": 1300,
+    "bmi": 25,
     "visceralFatLevel": 9,
-    "whr": 0.89,
-    "bodyWater": 31.8,
+    "whr": 0.91,
+    "bodyWater": 31.5,
     "protein": 8.7,
-    "mineral": 3.02,
+    "mineral": 2.92,
     "source": "inbody-csv"
   },
   "inbodyHistory": [
@@ -1920,6 +1920,28 @@
       "bodyWater": 31.8,
       "protein": 8.7,
       "mineral": 3.02,
+      "source": "inbody-csv"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "오후 10:27",
+      "measuredAt": "2026-12-15 22:27:44",
+      "device": "InBody270",
+      "weight": 64.7,
+      "fat": 33.4,
+      "skeletalMuscle": 24.1,
+      "smm": 24.1,
+      "bodyFatMass": 21.6,
+      "fatMass": 21.6,
+      "inbodyScore": 62,
+      "score": 62,
+      "bmr": 1300,
+      "bmi": 25,
+      "visceralFatLevel": 9,
+      "whr": 0.91,
+      "bodyWater": 31.5,
+      "protein": 8.7,
+      "mineral": 2.92,
       "source": "inbody-csv"
     }
   ],
@@ -3226,8 +3248,8 @@
     },
     "2026-12-15": {
       "date": "2026-12-15",
-      "weight": 65.6,
-      "fat": 33.7,
+      "weight": 64.7,
+      "fat": 33.4,
       "mealsDone": 0,
       "mealPhotosCount": 0,
       "mealLogs": [],
@@ -3261,30 +3283,21 @@
       "conditionNote": "",
       "autoArchived": false,
       "latestRun": {
-        "id": "cardio-2026-12-15",
+        "id": "run-1797346261841",
         "date": "2026-12-15",
-        "distance": 6.6,
-        "duration": "1:00:00",
-        "pace": "09'00\"",
-        "calories": 480,
-        "heartRate": 132,
-        "steps": 8100,
-        "source": "야외 러닝",
+        "distance": 6.09,
+        "duration": "1:00:31",
+        "pace": "09'55\"",
+        "calories": 426,
+        "heartRate": 130,
+        "steps": 7246,
+        "source": "삼성헬스",
         "cardioMode": "outdoor"
       },
-      "lastUpdated": "2026-12-15T14:50:21.753Z"
+      "lastUpdated": "2026-12-15T14:52:31.002Z"
     }
   },
   "chatHistory": [
-    {
-      "sender": "mio",
-      "name": "미오",
-      "text": "수분 보충 나이스!! 오늘 벌써 물 2잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
-    },
-    {
-      "sender": "user",
-      "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
-    },
     {
       "sender": "mio",
       "name": "미오",
@@ -3420,6 +3433,18 @@
       "sender": "kotone",
       "name": "코토네",
       "text": "헉! 426kcal 소모에 7,246걸음이라니 코토네 알바 시급보다... 아니, 지방이 어마어마하게 탔어요! 시원한 물이랑 수건 여기 대령했습니다~! 💛",
+      "room": "all"
+    },
+    {
+      "sender": "gemini",
+      "name": "텐타냥",
+      "text": "[📄 인바디 CSV 반영 완료 (2026-12-15)]\n체중 64.7kg · 골격근 24.1kg · 체지방 33.4% · 62점 (직전 대비 -0.9kg)\n오차 0% 원본 데이터로 정확하게 기록해 뒀어! 이 숫자는 거짓말 안 하니까 다음 측정까지 제대로 관리하자~ 🐾",
+      "room": "all"
+    },
+    {
+      "sender": "dual",
+      "name": "텐타냥 · 코토네 · 미오",
+      "text": "⚡ [오후 11:52 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"6.09km 러닝 완주 확인! 🌟 땀 흠뻑 흘리고 진짜 멋있다 프로듀서! 수분 보충 꼭 챙겨줘!\"\n\n🐾 텐타냥: \"헬스장 풀코스 완주라니 참으로 훌륭하옵니다! 🌸 근성 하나는 정말 멋지시와요, 프로듀서님 🐾\"",
       "room": "all"
     }
   ]
