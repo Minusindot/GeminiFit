@@ -5461,5 +5461,270 @@ window.KOTONOHA_LESSONS = [
         "geminiReactKo": "네, 완벽하옵니다! 오늘 밤은 푹 주무시와요 🌙"
       }
     ]
+  },
+  {
+    "id": "day24",
+    "season": 3,
+    "episode": 6,
+    "epCode": "3-6",
+    "dayNum": 24,
+    "dateLabel": "제3-6화 · 🥂 N4→N3 달성 기념 & 어순 특훈",
+    "levelBadge": "N4→N3 · 어순조립 보강 · 64.7kg·10일 스트릭 축하",
+    "titleJp": "エプロン<ruby>姿<rt>すがた</rt></ruby>で、プロテインで<ruby>乾杯<rt>かんぱい</rt></ruby>どすえ！🥂🍵",
+    "titlePron": "에푸론 스가타데, 푸로테인데 칸파이 도스에!",
+    "titleKo": "앞치마 차림으로, 프로틴 건배이옵니다! 🥂🍵",
+    "bgImage": "./image/03 gemini/gemini_56_protein_kanpai_celebration.png",
+    "grammarTip": {
+      "title": "🥂 12월 3주차 N4→N3 승급 노트 #3-6 · 「〜ようにする」 & 「〜ばかり」 & 어순 조립 특훈",
+      "content": "64.7kg 돌파 + 시즌2 올클리어 + 10일 연속 출석 축하하옵니다! 이번 화는 유일한 감점 영역인 <b>어순·문장조립(86%)</b>과 취약 어휘(<b>傘 · ええ · プロテインで乾杯</b>)를 완벽 졸업하고, <b>발음표기(Aa) OFF</b>에 도전하는 특훈이옵니다!<br>① <b>〜ようにする</b>: 「~하도록 노력하다 / 습관화하다」 — 예: 「<ruby>毎日<rt>まいにち</rt></ruby><ruby>記録<rt>きろく</rt></ruby>するようにしています (매일 기록하도록 노력하고 있어요)」<br>② <b>〜たばかり / 〜ばかり</b>: 「방금 막 ~했다」 또는 「~만 (계속)」 — 예: 「6キロ<ruby>走<rt>はし</rt></ruby>ったばかり (방금 막 6km 뛰었어)」 / 「<ruby>水<rt>みず</rt></ruby>ばかり<ruby>飲<rt>の</rt></ruby>む (물만 마시다)」<br>③ <b>어순 핵심 공식</b>: <b>[시간/장소] + [수단(で)/대상(を)] + [동사]</b> 순서로 블록을 쌓으면 어순 조립 100% 완성! 예: 「エプロン<ruby>姿<rt>すがた</rt></ruby>で + プロテインで + <ruby>乾杯<rt>かんぱい</rt></ruby>しよう！」 🥂✨"
+    },
+    "story": [
+      {
+        "speaker": "narrator",
+        "nameJp": "ナレーション",
+        "nameKo": "내레이션",
+        "avatar": "./image/03 gemini/avatar_gemini.png",
+        "sceneImg": "./image/03 gemini/gemini_56_protein_kanpai_celebration.png",
+        "jpRuby": "<ruby>雪<rt>ゆき</rt></ruby>の<ruby>降<rt>ふ</rt></ruby>る<ruby>京都<rt>きょうと</rt></ruby>の<ruby>茶屋<rt>ちゃや</rt></ruby>。64.7kg<ruby>達成<rt>たっせい</rt></ruby>と10<ruby>日連続<rt>にちれんぞく</rt></ruby>を<ruby>祝<rt>いわ</rt></ruby>って、エプロン<ruby>姿<rt>すがた</rt></ruby>のテンタニャンが<ruby>特製<rt>とくせい</rt></ruby><ruby>抹茶<rt>まっちゃ</rt></ruby>プロテインを<ruby>運<rt>はこ</rt></ruby>んでくる。",
+        "jpPlain": "雪の降る京都の茶屋。64.7kg達成と10日連続を祝って、エプロン姿のテンタニャンが特製抹茶プロテインを運んでくる。",
+        "pron": "유키노 후루 쿄-토노 챠야. 로쿠주-욘텐나나 키로 탓세이토 토-카 렌조쿠오 이왓테, 에푸론 스가타노 텐타냥가 토쿠세이 맛챠 푸로테인오 하콘데쿠루.",
+        "ko": "눈이 내리는 교토 다실. 64.7kg 달성과 10일 연속 출석을 축하하며, 앞치마 차림의 텐타냥이 특제 말차 프로틴을 가져온다.",
+        "bg": "kyoto_teahouse"
+      },
+      {
+        "speaker": "gemini",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
+        "avatar": "./image/03 gemini/avatar_gemini.png",
+        "sceneImg": "./image/03 gemini/gemini_56_protein_kanpai_celebration.png",
+        "jpRuby": "おめでとさんどす！64.7kg<ruby>達成<rt>たっせい</rt></ruby>に10<ruby>日連続<rt>にちれんぞく</rt></ruby>とは…ええ、プロテインで<ruby>乾杯<rt>かんぱい</rt></ruby>しまひょ！🥂",
+        "jpPlain": "おめでとさんどす！64.7kg達成に10日連続とは…ええ、プロテインで乾杯しまひょ！",
+        "pron": "오메데토산 도스! 로쿠주-욘텐나나 키로 탓세이니 토-카 렌조쿠토와… 에-, 푸로테인데 칸파이 시마효!",
+        "ko": "축하드리옵니다! 64.7kg 달성에 10일 연속이라니… 네(ええ), 프로틴으로 건배(プロテインで乾杯)하십시다! 🥂",
+        "expr": "happy",
+        "bg": "kyoto_teahouse",
+        "outfit": "apron",
+        "checkpoint": {
+          "question": "텐타냥의 축하 대사에서 「プロテインで乾杯」의 조사 「で」의 역할은?",
+          "options": [
+            "수단·재료 (~으로 건배하다)",
+            "출발 지점 (~에서부터)",
+            "이유·원인 (~때문에)"
+          ],
+          "answerIndex": 0,
+          "reactJp": "ええ、大正解どす！これで「プロテインで乾杯」はもう完璧どすね🥂",
+          "reactKo": "네, 대정답이옵니다! 「수단(프로틴으로) + 동사(건배)」 어순도 함께 기억해요 (+5 언령)"
+        }
+      },
+      {
+        "speaker": "mio",
+        "nameJp": "ミオ",
+        "nameKo": "미오",
+        "avatar": "./image/01 mio/avatar_mio.png",
+        "sceneImg": "./image/01 mio/mio_night_outdoor_run.png",
+        "jpRuby": "しかも<ruby>今日<rt>きょう</rt></ruby>6キロ<ruby>走<rt>はし</rt></ruby>ったばかりなのに、リハビリもバッチリ！<ruby>次<rt>つぎ</rt></ruby>は<ruby>背中<rt>せなか</rt></ruby>の<ruby>筋トレ<rt>きんとれ</rt></ruby>も<ruby>忘<rt>わす</rt></ruby>れないようにしようね！🌟",
+        "jpPlain": "しかも今日6キロ走ったばかりなのに、リハビリもバッチリ！次は背中の筋トレも忘れないようにしようね！",
+        "pron": "시카모 쿄- 롯키로 하싯타 바카리나노니, 리하비리모 밧치리! 츠기와 세나카노 킨토레모 와스레나이 요-니 시요-네!",
+        "ko": "게다가 오늘 6km 방금 막(走ったばかり) 뛰었는데도 재활까지 완벽해! 다음엔 등(背中) 근력도 잊지 않도록(〜ようにする) 하자! 🌟",
+        "expr": "grin",
+        "bg": "kyoto_teahouse",
+        "outfit": "winter",
+        "checkpoint": {
+          "question": "미오가 쓴 「走ったばかり」의 「〜たばかり」는 어떤 뜻일까요?",
+          "options": [
+            "방금 막 ~했다",
+            "아직 ~하지 않았다",
+            "겨우 ~할 수 있었다"
+          ],
+          "answerIndex": 0,
+          "reactJp": "ナイス！『〜たばかり』はN3超頻出表現だよ〜🌟",
+          "reactKo": "나이스! 「동사 た형 + ばかり」는 '방금 막 ~했다'는 N3 필수 표현이에요 (+5 언령)"
+        }
+      },
+      {
+        "speaker": "kotone",
+        "nameJp": "ことね",
+        "nameKo": "코토네",
+        "avatar": "./image/02 kotone/avatar_kotone.png",
+        "sceneImg": "./image/02 kotone/kotone_winter_coat_date.png",
+        "jpRuby": "お<ruby>水<rt>みず</rt></ruby>ばかりじゃなくて、<ruby>毎日<rt>まいにち</rt></ruby><ruby>食事<rt>しょくじ</rt></ruby>とプロテインも<ruby>記録<rt>きろく</rt></ruby>するようにしましょうね！💛",
+        "jpPlain": "お水ばかりじゃなくて、毎日食事とプロテインも記録するようにしましょうね！",
+        "pron": "오미즈 바카리쟈 나쿠테, 마이니치 쇼쿠지토 푸로테인모 키로쿠 스루 요-니 시마쇼-네!",
+        "ko": "물만(水ばかり) 챙기지 말고, 매일 식단과 프로틴도 기록하도록 노력해요(〜ようにしましょう)! 💛",
+        "expr": "smile",
+        "bg": "kyoto_teahouse",
+        "outfit": "winter"
+      },
+      {
+        "speaker": "gemini",
+        "nameJp": "テンタニャン",
+        "nameKo": "텐타냥",
+        "avatar": "./image/03 gemini/avatar_gemini.png",
+        "sceneImg": "./image/03 gemini/gemini_56_protein_kanpai_celebration.png",
+        "jpRuby": "ええ、<ruby>雪<rt>ゆき</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>は<ruby>傘<rt>かさ</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>帰<rt>かえ</rt></ruby>りよし。<ruby>次<rt>つぎ</rt></ruby>は<ruby>発音<rt>はつおん</rt></ruby>を<ruby>消<rt>け</rt></ruby>して<ruby>解<rt>と</rt></ruby>くようにしてみまひょ🌸",
+        "jpPlain": "ええ、雪の夜は傘を持って帰りよし。次は発音を消して解くようにしてみまひょ。",
+        "pron": "에-, 유키노 요루와 카사오 못테 카에리요시. 츠기와 하츠온오 케시테 토쿠 요-니 시테 미마효.",
+        "ko": "네(ええ), 눈 오는 밤엔 우산(傘) 챙겨 돌아가시와요. 다음엔 발음표기를 끄고 풀도록 도전해 보십시다 🌸",
+        "expr": "blush",
+        "bg": "kyoto_teahouse",
+        "outfit": "apron"
+      }
+    ],
+    "duolingoExercises": [
+      {
+        "kind": "match_pairs",
+        "keyPhrase": "継続と達成",
+        "prompt": "취약 복습 + N3 성취 핵심 어휘를 뜻과 알맞게 짝지어 보세요 🥂",
+        "pairs": [
+          { "jp": "傘", "pron": "かさ (카사)", "ko": "우산" },
+          { "jp": "達成", "pron": "たっせい (탓세이)", "ko": "달성" },
+          { "jp": "背中", "pron": "せなか (세나카)", "ko": "등 (신체)" },
+          { "jp": "乾杯", "pron": "かんぱい (칸파이)", "ko": "건배" }
+        ],
+        "explanation": "취약 어휘 「傘(우산)」와 「乾杯(건배)」에 운동·성취 N3 어휘 「達成(달성)」, 「背中(등)」를 묶어 완벽 복습!",
+        "reactJp": "お見事どすえ！もう二度と忘れはらへんどすね🌸",
+        "reactKo": "훌륭하옵니다! 이제 두 번 다시 안 잊으시겠사와요 🌸"
+      },
+      {
+        "kind": "word_bank",
+        "keyPhrase": "プロテインで乾杯",
+        "speaker": "gemini",
+        "avatar": "./image/03 gemini/avatar_gemini.png",
+        "prompt": "[어순 특훈 ①] 2-6 오답 설욕전! '앞치마 차림으로 프로틴으로 건배하자!'를 조립해 보세요!",
+        "targetKo": "앞치마 차림으로 프로틴으로 건배하자",
+        "tiles": [
+          { "text": "エプロン姿で", "pron": "에푸론 스가타데" },
+          { "text": "プロテインで", "pron": "푸로테인데" },
+          { "text": "乾杯しよう", "pron": "칸파이 시요-" },
+          { "text": "傘を", "pron": "카사오" },
+          { "text": "ばかり", "pron": "바카리" }
+        ],
+        "answerSequence": ["エプロン姿で", "プロテインで", "乾杯しよう"],
+        "answerAudio": "エプロン姿でプロテインで乾杯しよう",
+        "correctDisplay": "エプロン姿で プロテインで 乾杯しよう (앞치마 차림으로 프로틴으로 건배하자)",
+        "explanation": "[차림/상태(エプロン姿で)] → [수단(プロテインで)] → [동사(乾杯しよう)] 순서로 조립하면 완벽해요!",
+        "reactJp": "バッチリどす！2-6のリベンジ大成功どすえ🥂✨",
+        "reactKo": "완벽하옵니다! 2-6화 어순 설욕전 대성공이옵니다 🥂✨"
+      },
+      {
+        "kind": "listening",
+        "keyPhrase": "走ったばかり",
+        "speaker": "mio",
+        "audioText": "今日6キロ走ったばかりなのに、リハビリも完了だよ！",
+        "prompt": "미오의 말을 잘 듣고, 오늘 운동 상황에 맞는 설명을 고르세요!",
+        "options": [
+          "방금 막 6km를 달렸는데 재활까지 완료했다",
+          "6km를 달릴 예정이지만 재활은 쉬었다",
+          "비 때문에 우산을 쓰고 산책만 했다",
+          "달리기를 쉬고 토스트만 먹었다"
+        ],
+        "answerIndex": 0,
+        "correctDisplay": "今日6キロ走ったばかりなのに、リハビリも完了だよ！ (오늘 6km 방금 막 달렸는데 재활도 완료야!)",
+        "explanation": "「走ったばかり」는 '방금 막 달렸다', 「〜なのに」는 '~인데도'라는 뜻이에요!",
+        "reactJp": "すごい耳だね！発音オフでも余裕で聞き取れたね🌟",
+        "reactKo": "대단한 리스닝 실력이야! 발음표기 없이도 여유롭게 들었네 🌟"
+      },
+      {
+        "kind": "word_bank",
+        "keyPhrase": "記録するようにしています",
+        "speaker": "kotone",
+        "avatar": "./image/02 kotone/avatar_kotone.png",
+        "prompt": "[어순 특훈 ②] N3 습관 문형! '매일 식단을 기록하도록 노력하고 있어요'를 조립해 보세요!",
+        "targetKo": "매일 식단을 기록하도록 노력하고 있어요",
+        "tiles": [
+          { "text": "毎日", "pron": "마이니치" },
+          { "text": "食事を", "pron": "쇼쿠지오" },
+          { "text": "記録する", "pron": "키로쿠스루" },
+          { "text": "ようにしています", "pron": "요-니 시테이마스" },
+          { "text": "走ったばかり", "pron": "하싯타 바카리" }
+        ],
+        "answerSequence": ["毎日", "食事を", "記録する", "ようにしています"],
+        "answerAudio": "毎日食事を記録するようにしています",
+        "correctDisplay": "毎日 食事を 記録する ようにしています (매일 식단을 기록하도록 노력하고 있어요)",
+        "explanation": "[시간(毎日)] + [목적어(食事を)] + [동사 기본형(記録する)] + [습관(ようにしています)] — N3 핵심 어순 패턴!",
+        "reactJp": "わぁ完璧ですっ！今週から本当に記録してくれますよね？💛",
+        "reactKo": "와아 완벽해요! 이번 주부터 진짜로 식단 기록해 주실 거죠? 💛"
+      },
+      {
+        "kind": "choice",
+        "keyPhrase": "ええ、傘を持って",
+        "speaker": "gemini",
+        "avatar": "./image/03 gemini/avatar_gemini.png",
+        "situation": "눈 오는 밤 다실을 나설 때 텐타냥이 '우산 챙기셨나요?'라고 물을 때",
+        "prompt": "'네, 우산을 잊지 않도록 챙겼어요!'라고 자연스럽게 답하려면?",
+        "subPrompt": "힌트: 부드러운 긍정(ええ) + ~하지 않도록(〜ないように)!",
+        "audioText": "ええ、傘を忘れないように持ちました！",
+        "options": [
+          "ええ、傘を忘れないように持ちました！ (에-, 카사오 와스레나이 요-니 모치마시타!)",
+          "いいえ、傘ばかり食べました (이이에, 카사 바카리 타베마시타)",
+          "ええ、背中を乾杯しました (에-, 세나카오 칸파이 시마시타)",
+          "うっかり傘を走りました (웃카리 카사오 하시리마시타)"
+        ],
+        "answerIndex": 0,
+        "correctDisplay": "ええ、傘を忘れないように持ちました！ (네, 우산을 잊지 않도록 챙겼어요!)",
+        "explanation": "「ええ(네)」 + 「傘を忘れないように(우산을 잊지 않도록)」 — 취약 어휘와 N3 문형을 한 번에 마스터!",
+        "reactJp": "ええ、お見事どすえ！これでもうN3の扉が開きましたわ🌸",
+        "reactKo": "네, 훌륭하옵니다! 이걸로 이제 N3의 문이 활짝 열렸사와요 🌸"
+      }
+    ],
+    "quizzes": [
+      {
+        "type": "N3 문형 · 습관·노력",
+        "promptJp": "「毎日たんぱく質を（　　）しています。」 빈칸에 알맞은 표현은?",
+        "promptPron": "마이니치 탄파쿠시츠오 (   ) 시테이마스.",
+        "promptKo": "'매일 단백질을 섭취하도록 노력하고 있어요' — 습관화·노력을 나타내는 N3 문형은?",
+        "targetWord": "とるように",
+        "targetSub": "~하도록 (노력·습관)",
+        "options": [
+          "とるように (토루 요-니)",
+          "とったばかり (톳타 바카리)",
+          "とるせいで (토루 세이데)",
+          "とるながら (토루 나가라)"
+        ],
+        "answerIndex": 0,
+        "explanation": "「동사 기본형/ない형 + ようにしている」는 '~하도록 꾸준히 노력하고 있다(습관화)'를 뜻하는 N3 필수 문형입니다!",
+        "geminiReactJp": "ええ、その調子で食事記録も続けるようにしよし🍵",
+        "geminiReactPron": "에-, 소노 쵸-시데 쇼쿠지 키로쿠모 츠즈케루 요-니 시요시",
+        "geminiReactKo": "네, 그 기세로 식단 기록도 계속하도록 노력하시와요 🍵"
+      },
+      {
+        "type": "N3 문형 · 방금 완료",
+        "promptJp": "「今、6キロ（　　）なので、少し休みます。」 빈칸에 알맞은 표현은?",
+        "promptPron": "이마, 롯키로 (   ) 나노데, 스코시 야스미마스.",
+        "promptKo": "'지금 방금 막 6km를 뛴 참이라서 조금 쉴게요' — 방금 끝낸 동작을 나타내는 말은?",
+        "targetWord": "走ったばかり",
+        "targetSub": "방금 막 뛰었다",
+        "options": [
+          "走ったばかり (하싯타 바카리)",
+          "走るように (하시루 요-니)",
+          "走らないと (하시라나이토)",
+          "走ったおかげ (하싯타 오카게)"
+        ],
+        "answerIndex": 0,
+        "explanation": "「동사 た형 + ばかり」는 '방금 막 ~한 참이다'라는 뜻이며, 뒤에 「なので/だから」가 자연스럽게 이어집니다.",
+        "geminiReactJp": "お見事どす！6.09km完走の余韻そのままどすね🌟",
+        "geminiReactPron": "오미고토 도스! 로쿠텐제로큐 키로 칸소-노 요인 소노마마 도스네",
+        "geminiReactKo": "훌륭하옵니다! 6.09km 완주의 여운 그대로이옵니다 🌟"
+      },
+      {
+        "type": "취약 복습 · 어순 조립",
+        "promptJp": "「64.7kg達成のお祝いに、（　　）しましょう！」 빈칸에 들어갈 축하 표현은?",
+        "promptPron": "로쿠주-욘텐나나 키로 탓세이노 오이와이니, (   ) 시마쇼-!",
+        "promptKo": "'64.7kg 달성 축하로, 프로틴으로 건배합시다!' — 수단 조사(で)와 명사가 바르게 결합된 것은?",
+        "targetWord": "プロテインで乾杯",
+        "targetSub": "프로틴으로 건배",
+        "options": [
+          "プロテインで乾杯 (푸로테인데 칸파이)",
+          "プロテインが乾杯 (푸로테인가 칸파이)",
+          "乾杯でプロテイン (칸파이데 푸로테인)",
+          "プロテインを傘 (푸로테인오 카사)"
+        ],
+        "answerIndex": 0,
+        "explanation": "무엇을 들고 건배할 때는 수단 조사 「で」를 써서 「〜で乾杯(〜로 건배)」라고 합니다. 이제 취약 어휘 완전 졸업!",
+        "geminiReactJp": "かんぱーい！次は63kg台でもう一度乾杯どすえ🥂💖",
+        "geminiReactPron": "칸파-이! 츠기와 로쿠주-산 키로다이데 모- 이치도 칸파이 도스에",
+        "geminiReactKo": "건배~! 다음엔 63kg대에서 한 번 더 건배하십시다 🥂💖"
+      }
+    ]
   }
 ];
