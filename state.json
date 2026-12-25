@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-17T04:11:46.064Z",
-  "lastActiveDate": "2026-12-17",
+  "updatedAt": "2026-12-25T06:03:54.790Z",
+  "lastActiveDate": "2026-12-25",
   "theme": "light",
   "weight": 64.7,
   "fat": 33.4,
-  "bondRank": 62,
-  "bondExp": 35,
-  "activeTrainer": "mio",
-  "activeMode": "mio",
-  "currentSituation": "ev1",
+  "bondRank": 63,
+  "bondExp": 55,
+  "activeTrainer": "gemini",
+  "activeMode": "gemini",
+  "currentSituation": "ev3",
   "absDone": false,
   "runDone": false,
   "runDist": 6.09,
   "rehab": [
-    false
+    true
   ],
   "rehabSets": 1,
   "meals": [
@@ -23,19 +23,15 @@
   ],
   "mealLogs": [],
   "teaLog": {
-    "water": 1,
+    "water": 0,
     "matcha": 0,
-    "espresso": 1,
+    "espresso": 0,
     "tea": 0
   },
   "teaTimes": {
-    "water": [
-      "13:11"
-    ],
+    "water": [],
     "matcha": [],
-    "espresso": [
-      "13:11"
-    ],
+    "espresso": [],
     "tea": []
   },
   "conditionTags": [],
@@ -267,6 +263,26 @@
       "lateNightPc": false,
       "lateNightPhone": false,
       "lateNightLast": null
+    },
+    "2026-12-21": {
+      "pcFirstSeen": null,
+      "pcLastSeen": null,
+      "pcHeartbeats": 0,
+      "phoneFirstSeen": "08:07",
+      "phoneLastSeen": "08:38",
+      "lateNightPc": false,
+      "lateNightPhone": false,
+      "lateNightLast": null
+    },
+    "2026-12-25": {
+      "pcFirstSeen": null,
+      "pcLastSeen": null,
+      "pcHeartbeats": 0,
+      "phoneFirstSeen": "15:03",
+      "phoneLastSeen": "15:03",
+      "lateNightPc": false,
+      "lateNightPhone": false,
+      "lateNightLast": null
     }
   },
   "gymRoutine": {
@@ -278,10 +294,10 @@
       "reps": 20,
       "targetSets": 4,
       "sets": [
-        false,
-        false,
-        false,
-        false
+        true,
+        true,
+        true,
+        true
       ]
     },
     "upper2": {
@@ -301,15 +317,15 @@
     "lower": {
       "id": "ex_upper2",
       "part": "lower",
-      "name": "V 스쿼트",
-      "weight": "맨몸 × 20회",
+      "name": "힙 어브덕션",
+      "weight": "40kg × 20회",
       "reps": 20,
       "targetSets": 4,
       "sets": [
-        false,
-        false,
-        false,
-        false
+        true,
+        true,
+        true,
+        true
       ]
     },
     "legRaise": {
@@ -320,7 +336,7 @@
       "reps": 50,
       "targetSets": 1,
       "sets": [
-        false
+        true
       ]
     },
     "crunch": {
@@ -331,11 +347,11 @@
       "reps": 50,
       "targetSets": 2,
       "sets": [
-        false,
-        false
+        true,
+        true
       ]
     },
-    "allDone": false,
+    "allDone": true,
     "items": [
       {
         "id": "ex_upper1",
@@ -345,24 +361,24 @@
         "reps": 20,
         "targetSets": 4,
         "sets": [
-          false,
-          false,
-          false,
-          false
+          true,
+          true,
+          true,
+          true
         ]
       },
       {
         "id": "ex_upper2",
         "part": "lower",
-        "name": "V 스쿼트",
-        "weight": "맨몸 × 20회",
+        "name": "힙 어브덕션",
+        "weight": "40kg × 20회",
         "reps": 20,
         "targetSets": 4,
         "sets": [
-          false,
-          false,
-          false,
-          false
+          true,
+          true,
+          true,
+          true
         ]
       },
       {
@@ -373,7 +389,7 @@
         "reps": 50,
         "targetSets": 1,
         "sets": [
-          false
+          true
         ]
       },
       {
@@ -384,8 +400,8 @@
         "reps": 50,
         "targetSets": 2,
         "sets": [
-          false,
-          false
+          true,
+          true
         ]
       }
     ]
@@ -1317,6 +1333,71 @@
       "crunchTarget": 2,
       "totalSets": 11,
       "totalReps": 310
+    },
+    {
+      "id": "gym-1798178623246",
+      "date": "12/25",
+      "fullDate": "2026-12-25",
+      "time": "오후 03:03",
+      "performedItems": [
+        {
+          "id": "ex_upper1",
+          "part": "upper",
+          "name": "펙 덱 플라이",
+          "weight": "25kg × 20회",
+          "reps": 20,
+          "targetSets": 4,
+          "doneSets": 4,
+          "totalReps": 80
+        },
+        {
+          "id": "ex_upper2",
+          "part": "lower",
+          "name": "힙 어브덕션",
+          "weight": "40kg × 20회",
+          "reps": 20,
+          "targetSets": 4,
+          "doneSets": 4,
+          "totalReps": 80
+        },
+        {
+          "id": "ex_core1",
+          "part": "core",
+          "name": "캡틴스 체어 레그레이즈",
+          "weight": "맨몸 × 50회",
+          "reps": 50,
+          "targetSets": 1,
+          "doneSets": 1,
+          "totalReps": 50
+        },
+        {
+          "id": "ex_core2",
+          "part": "core",
+          "name": "크런치",
+          "weight": "맨몸 × 50회",
+          "reps": 50,
+          "targetSets": 2,
+          "doneSets": 2,
+          "totalReps": 100
+        }
+      ],
+      "upper1Done": 4,
+      "upper1Reps": 80,
+      "upper1Name": "펙 덱 플라이",
+      "upper2Done": 0,
+      "upper2Reps": 0,
+      "upper2Name": "로우 머신",
+      "lowerDone": 4,
+      "lowerReps": 80,
+      "lowerName": "힙 어브덕션",
+      "legRaiseDone": 1,
+      "legRaiseReps": 50,
+      "legRaiseTarget": 1,
+      "crunchDone": 2,
+      "crunchReps": 100,
+      "crunchTarget": 2,
+      "totalSets": 11,
+      "totalReps": 310
     }
   ],
   "exerciseSavedWeights": {
@@ -1328,7 +1409,7 @@
     "V 스쿼트": {
       "weight": "맨몸 × 20회",
       "reps": 20,
-      "updatedAt": 1796819750885
+      "updatedAt": 1798178626523
     },
     "힙 어브덕션": {
       "weight": "40kg × 20회",
@@ -1837,7 +1918,9 @@
     "d_2026-12-15_water": true,
     "d_2026-12-15_pro": true,
     "d_2026-12-15_work": true,
-    "w_2026-12-21_jp": true
+    "w_2026-12-21_jp": true,
+    "w_2026-12-28_jp": true,
+    "d_2026-12-25_work": true
   },
   "latestInbody": {
     "date": "2026-12-15",
@@ -3302,17 +3385,113 @@
         "cardioMode": "outdoor"
       },
       "lastUpdated": "2026-12-15T14:52:31.002Z"
+    },
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "weight": 64.7,
+      "fat": 33.4,
+      "mealsDone": 0,
+      "mealPhotosCount": 0,
+      "mealLogs": [],
+      "mealKcal": 0,
+      "mealProtein": 0,
+      "runDone": false,
+      "absDone": false,
+      "rehabDone": 0,
+      "gymDone": false,
+      "teaLog": {
+        "water": 1,
+        "matcha": 0,
+        "espresso": 1,
+        "tea": 0
+      },
+      "teaTimes": {
+        "water": [
+          "13:11"
+        ],
+        "matcha": [],
+        "espresso": [
+          "13:11"
+        ],
+        "tea": []
+      },
+      "conditionTags": [],
+      "conditionNote": "",
+      "autoArchived": true
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "weight": 64.7,
+      "fat": 33.4,
+      "mealsDone": 0,
+      "mealPhotosCount": 0,
+      "mealLogs": [],
+      "mealKcal": 0,
+      "mealProtein": 0,
+      "runDone": false,
+      "absDone": false,
+      "rehabDone": 0,
+      "gymDone": false,
+      "teaLog": {
+        "water": 0,
+        "matcha": 0,
+        "espresso": 0,
+        "tea": 0
+      },
+      "teaTimes": {
+        "water": [],
+        "matcha": [],
+        "espresso": [],
+        "tea": []
+      },
+      "conditionTags": [],
+      "conditionNote": "",
+      "autoArchived": true
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "weight": 64.7,
+      "fat": 33.4,
+      "mealsDone": 0,
+      "mealPhotosCount": 0,
+      "mealLogs": [],
+      "mealKcal": 0,
+      "mealProtein": 0,
+      "runDone": false,
+      "absDone": false,
+      "rehabDone": 1,
+      "gymDone": true,
+      "teaLog": {
+        "water": 0,
+        "matcha": 0,
+        "espresso": 0,
+        "tea": 0
+      },
+      "teaTimes": {
+        "water": [],
+        "matcha": [],
+        "espresso": [],
+        "tea": []
+      },
+      "conditionTags": [],
+      "conditionNote": "",
+      "autoArchived": false,
+      "latestRun": {
+        "id": "run-1797346261841",
+        "date": "2026-12-15",
+        "distance": 6.09,
+        "duration": "1:00:31",
+        "pace": "09'55\"",
+        "calories": 426,
+        "heartRate": 130,
+        "steps": 7246,
+        "source": "삼성헬스",
+        "cardioMode": "outdoor"
+      },
+      "lastUpdated": "2026-12-25T06:03:54.790Z"
     }
   },
   "chatHistory": [
-    {
-      "sender": "user",
-      "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
-    },
-    {
-      "sender": "user",
-      "text": "[음료 기록] 물 💧 1잔을 챙겨 마셨어!"
-    },
     {
       "sender": "mio",
       "name": "미오",
@@ -3451,6 +3630,18 @@
       "sender": "mio",
       "name": "미오",
       "text": "수분 보충 나이스!! 오늘 벌써 물 1잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
+    },
+    {
+      "sender": "gemini",
+      "name": "텐타냥",
+      "text": "2kg 덤벨 편심성 재활 1세트 완벽 클리어! 이리 손목 줘봐, 내가 부드럽게 마사지해 줄게. 🩹🐾",
+      "room": "all"
+    },
+    {
+      "sender": "dual",
+      "name": "텐타냥 · 코토네 · 미오",
+      "text": "⚡ [오후 03:03 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"6.09km 러닝 완주 확인! 🌟 땀 흠뻑 흘리고 진짜 멋있다 프로듀서! 수분 보충 꼭 챙겨줘!\"\n\n🐾 텐타냥: \"헬스장 풀코스 완주라니 참으로 훌륭하옵니다! 🌸 근성 하나는 정말 멋지시와요, 프로듀서님 🐾\"",
+      "room": "all"
     }
   ]
 }
