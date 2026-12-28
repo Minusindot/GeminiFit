@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T06:03:54.790Z",
-  "lastActiveDate": "2026-12-25",
+  "updatedAt": "2026-12-28T14:49:21.399Z",
+  "lastActiveDate": "2026-12-28",
   "theme": "light",
   "weight": 64.7,
   "fat": 33.4,
-  "bondRank": 63,
-  "bondExp": 55,
+  "bondRank": 64,
+  "bondExp": 50,
   "activeTrainer": "gemini",
   "activeMode": "gemini",
   "currentSituation": "ev3",
@@ -283,6 +283,16 @@
       "lateNightPc": false,
       "lateNightPhone": false,
       "lateNightLast": null
+    },
+    "2026-12-28": {
+      "pcFirstSeen": null,
+      "pcLastSeen": null,
+      "pcHeartbeats": 0,
+      "phoneFirstSeen": "23:48",
+      "phoneLastSeen": "23:48",
+      "lateNightPc": false,
+      "lateNightPhone": false,
+      "lateNightLast": null
     }
   },
   "gymRoutine": {
@@ -317,8 +327,8 @@
     "lower": {
       "id": "ex_upper2",
       "part": "lower",
-      "name": "힙 어브덕션",
-      "weight": "40kg × 20회",
+      "name": "V 스쿼트",
+      "weight": "맨몸 × 20회",
       "reps": 20,
       "targetSets": 4,
       "sets": [
@@ -370,8 +380,8 @@
       {
         "id": "ex_upper2",
         "part": "lower",
-        "name": "힙 어브덕션",
-        "weight": "40kg × 20회",
+        "name": "V 스쿼트",
+        "weight": "맨몸 × 20회",
         "reps": 20,
         "targetSets": 4,
         "sets": [
@@ -1398,6 +1408,71 @@
       "crunchTarget": 2,
       "totalSets": 11,
       "totalReps": 310
+    },
+    {
+      "id": "gym-1798469349265",
+      "date": "12/28",
+      "fullDate": "2026-12-28",
+      "time": "오후 11:49",
+      "performedItems": [
+        {
+          "id": "ex_upper1",
+          "part": "upper",
+          "name": "펙 덱 플라이",
+          "weight": "25kg × 20회",
+          "reps": 20,
+          "targetSets": 4,
+          "doneSets": 4,
+          "totalReps": 80
+        },
+        {
+          "id": "ex_upper2",
+          "part": "lower",
+          "name": "V 스쿼트",
+          "weight": "맨몸 × 20회",
+          "reps": 20,
+          "targetSets": 4,
+          "doneSets": 4,
+          "totalReps": 80
+        },
+        {
+          "id": "ex_core1",
+          "part": "core",
+          "name": "캡틴스 체어 레그레이즈",
+          "weight": "맨몸 × 50회",
+          "reps": 50,
+          "targetSets": 1,
+          "doneSets": 1,
+          "totalReps": 50
+        },
+        {
+          "id": "ex_core2",
+          "part": "core",
+          "name": "크런치",
+          "weight": "맨몸 × 50회",
+          "reps": 50,
+          "targetSets": 2,
+          "doneSets": 2,
+          "totalReps": 100
+        }
+      ],
+      "upper1Done": 4,
+      "upper1Reps": 80,
+      "upper1Name": "펙 덱 플라이",
+      "upper2Done": 0,
+      "upper2Reps": 0,
+      "upper2Name": "로우 머신",
+      "lowerDone": 4,
+      "lowerReps": 80,
+      "lowerName": "V 스쿼트",
+      "legRaiseDone": 1,
+      "legRaiseReps": 50,
+      "legRaiseTarget": 1,
+      "crunchDone": 2,
+      "crunchReps": 100,
+      "crunchTarget": 2,
+      "totalSets": 11,
+      "totalReps": 310
     }
   ],
   "exerciseSavedWeights": {
@@ -1414,7 +1489,7 @@
     "힙 어브덕션": {
       "weight": "40kg × 20회",
       "reps": 20,
-      "updatedAt": 1797072025337
+      "updatedAt": 1798469353492
     },
     "시티드 레그 프레스": {
       "weight": "45kg 20회",
@@ -1920,7 +1995,8 @@
     "d_2026-12-15_work": true,
     "w_2026-12-21_jp": true,
     "w_2026-12-28_jp": true,
-    "d_2026-12-25_work": true
+    "d_2026-12-25_work": true,
+    "d_2026-12-28_work": true
   },
   "latestInbody": {
     "date": "2026-12-15",
@@ -3489,18 +3565,51 @@
         "cardioMode": "outdoor"
       },
       "lastUpdated": "2026-12-25T06:03:54.790Z"
+    },
+    "2026-12-28": {
+      "date": "2026-12-28",
+      "weight": 64.7,
+      "fat": 33.4,
+      "mealsDone": 0,
+      "mealPhotosCount": 0,
+      "mealLogs": [],
+      "mealKcal": 0,
+      "mealProtein": 0,
+      "runDone": false,
+      "absDone": false,
+      "rehabDone": 1,
+      "gymDone": true,
+      "teaLog": {
+        "water": 0,
+        "matcha": 0,
+        "espresso": 0,
+        "tea": 0
+      },
+      "teaTimes": {
+        "water": [],
+        "matcha": [],
+        "espresso": [],
+        "tea": []
+      },
+      "conditionTags": [],
+      "conditionNote": "",
+      "autoArchived": false,
+      "latestRun": {
+        "id": "run-1797346261841",
+        "date": "2026-12-15",
+        "distance": 6.09,
+        "duration": "1:00:31",
+        "pace": "09'55\"",
+        "calories": 426,
+        "heartRate": 130,
+        "steps": 7246,
+        "source": "삼성헬스",
+        "cardioMode": "outdoor"
+      },
+      "lastUpdated": "2026-12-28T14:49:21.399Z"
     }
   },
   "chatHistory": [
-    {
-      "sender": "mio",
-      "name": "미오",
-      "text": "수분 보충 나이스!! 오늘 벌써 물 1잔째야! 대사율 쭉쭉 올라간다 프로듀서! 💧🌟"
-    },
-    {
-      "sender": "user",
-      "text": "[음료 기록] 커피 ☕ 1잔을 챙겨 마셨어!"
-    },
     {
       "sender": "mio",
       "name": "미오",
@@ -3641,6 +3750,18 @@
       "sender": "dual",
       "name": "텐타냥 · 코토네 · 미오",
       "text": "⚡ [오후 03:03 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"6.09km 러닝 완주 확인! 🌟 땀 흠뻑 흘리고 진짜 멋있다 프로듀서! 수분 보충 꼭 챙겨줘!\"\n\n🐾 텐타냥: \"헬스장 풀코스 완주라니 참으로 훌륭하옵니다! 🌸 근성 하나는 정말 멋지시와요, 프로듀서님 🐾\"",
+      "room": "all"
+    },
+    {
+      "sender": "gemini",
+      "name": "텐타냥",
+      "text": "2kg 덤벨 편심성 재활 1세트 완벽 클리어! 이리 손목 줘봐, 내가 부드럽게 마사지해 줄게. 🩹🐾",
+      "room": "all"
+    },
+    {
+      "sender": "dual",
+      "name": "텐타냥 · 코토네 · 미오",
+      "text": "⚡ [오후 11:49 실시간 기록 동기화 완료!]\n\n💛 코토네: \"기록 업데이트 확인 완료! 💛 식사 드실 때 잊지 말고 사진 찰칵 남겨주세요~\"\n\n🌟 미오: \"6.09km 러닝 완주 확인! 🌟 땀 흠뻑 흘리고 진짜 멋있다 프로듀서! 수분 보충 꼭 챙겨줘!\"\n\n🐾 텐타냥: \"헬스장 풀코스 완주라니 참으로 훌륭하옵니다! 🌸 근성 하나는 정말 멋지시와요, 프로듀서님 🐾\"",
       "room": "all"
     }
   ]
